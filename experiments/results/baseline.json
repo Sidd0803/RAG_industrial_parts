@@ -1,0 +1,1291 @@
+{
+  "config": {
+    "chunk_size": 512,
+    "chunk_overlap": 50,
+    "embedding_model": "text-embedding-3-small",
+    "k": 5,
+    "search_type": "vector",
+    "collection_name": "parts_baseline"
+  },
+  "metrics": {
+    "recall_at_5": 0.28,
+    "faithfulness": null,
+    "answer_relevance": null,
+    "avg_latency_ms": 2096
+  },
+  "per_query_results": [
+    {
+      "query": "What is the pressure rating of VLV-1494?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "VLV-1494"
+      ],
+      "retrieved_skus": [
+        "PMP-1268",
+        "ELE-1386",
+        "PMP-1382",
+        "ELE-2374",
+        "VLV-1342"
+      ],
+      "retrieved_scores": [
+        0.579,
+        0.5747,
+        0.5721,
+        0.5691,
+        0.5662
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The pressure rating of VLV-1494 is Class 150.",
+      "latency_ms": 4476
+    },
+    {
+      "query": "What is the temperature range of PMP-2104?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "PMP-2104"
+      ],
+      "retrieved_skus": [
+        "ELE-2374",
+        "PLB-1578",
+        "HVC-1422",
+        "ELE-2526",
+        "ELE-1158"
+      ],
+      "retrieved_scores": [
+        0.4158,
+        0.4131,
+        0.4082,
+        0.4076,
+        0.4049
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The temperature range of PMP-2104 is -40\u00b0F to 300\u00b0F.",
+      "latency_ms": 1425
+    },
+    {
+      "query": "What is the material of VLV-1836?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "VLV-1836"
+      ],
+      "retrieved_skus": [
+        "HVC-1650",
+        "HVC-1878",
+        "HVC-2410",
+        "VLV-1380",
+        "VLV-1000"
+      ],
+      "retrieved_scores": [
+        0.4211,
+        0.4163,
+        0.4097,
+        0.4085,
+        0.406
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The material of VLV-1836 is 316 stainless steel.",
+      "latency_ms": 1651
+    },
+    {
+      "query": "What is the connection type of PLB-2528?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "PLB-2528"
+      ],
+      "retrieved_skus": [
+        "PLB-2262",
+        "ELE-1880",
+        "PLB-2528",
+        "PLB-1502",
+        "PLB-2490"
+      ],
+      "retrieved_scores": [
+        0.4269,
+        0.4162,
+        0.4129,
+        0.4085,
+        0.4083
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The connection type of PLB-2528 is plain end.",
+      "latency_ms": 1345
+    },
+    {
+      "query": "What is the size of HVC-1992?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "HVC-1992"
+      ],
+      "retrieved_skus": [
+        "HVC-1992",
+        "HVC-2410",
+        "HVC-1612",
+        "HVC-1650",
+        "HVC-1878"
+      ],
+      "retrieved_scores": [
+        0.4133,
+        0.4127,
+        0.4054,
+        0.4013,
+        0.3997
+      ],
+      "recall_at_5": 1,
+      "answer": "The size of SKU HVC-1992 is 6 inches.",
+      "ground_truth_answer": "The size of HVC-1992 is 6 inch.",
+      "latency_ms": 1261
+    },
+    {
+      "query": "What is the flow rate of VLV-2026?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "VLV-2026"
+      ],
+      "retrieved_skus": [
+        "VLV-1190",
+        "PMP-2256",
+        "VLV-1228",
+        "VLV-1000",
+        "VLV-1570"
+      ],
+      "retrieved_scores": [
+        0.5258,
+        0.5168,
+        0.5157,
+        0.5094,
+        0.506
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The flow rate of VLV-2026 is Not specified.",
+      "latency_ms": 1961
+    },
+    {
+      "query": "What is the lead time of VLV-1342?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "VLV-1342"
+      ],
+      "retrieved_skus": [
+        "VLV-1874",
+        "VLV-1912",
+        "PMP-1382",
+        "VLV-2064",
+        "PMP-1306"
+      ],
+      "retrieved_scores": [
+        0.4913,
+        0.4832,
+        0.481,
+        0.4793,
+        0.4716
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The lead time of VLV-1342 is 3-5 business days.",
+      "latency_ms": 1576
+    },
+    {
+      "query": "What is the minimum order quantity of HVC-1726?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "HVC-1726"
+      ],
+      "retrieved_skus": [
+        "VLV-1760",
+        "PMP-1230",
+        "PMP-1344",
+        "PMP-1078",
+        "PMP-1192"
+      ],
+      "retrieved_scores": [
+        0.5633,
+        0.5552,
+        0.5403,
+        0.5258,
+        0.5174
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The minimum order quantity of HVC-1726 is 12 units.",
+      "latency_ms": 3994
+    },
+    {
+      "query": "What is the certifications of ELE-1766?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "ELE-1766"
+      ],
+      "retrieved_skus": [
+        "PMP-1078",
+        "PMP-1192",
+        "VLV-2254",
+        "PMP-1154",
+        "PMP-1040"
+      ],
+      "retrieved_scores": [
+        0.4032,
+        0.3913,
+        0.3817,
+        0.3779,
+        0.3743
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The certifications of ELE-1766 is NEMA 4X, CSA.",
+      "latency_ms": 1843
+    },
+    {
+      "query": "What is the product category of ELE-1994?",
+      "query_type": "single_attribute_lookup",
+      "relevant_skus": [
+        "ELE-1994"
+      ],
+      "retrieved_skus": [
+        "ELE-1994",
+        "ELE-1918",
+        "ELE-2108",
+        "ELE-1196",
+        "VLV-2140"
+      ],
+      "retrieved_scores": [
+        0.4607,
+        0.4354,
+        0.432,
+        0.4309,
+        0.43
+      ],
+      "recall_at_5": 1,
+      "answer": "The product category of ELE-1994 is electrical.",
+      "ground_truth_answer": "The product category of ELE-1994 is electrical.",
+      "latency_ms": 1569
+    },
+    {
+      "query": "Which valve products are API 6D certified and made from carbon steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "VLV-1798"
+      ],
+      "retrieved_skus": [
+        "VLV-2330",
+        "VLV-2102",
+        "VLV-2254",
+        "VLV-1190",
+        "VLV-1570"
+      ],
+      "retrieved_scores": [
+        0.609,
+        0.5926,
+        0.5662,
+        0.5618,
+        0.56
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: VLV-1798.",
+      "latency_ms": 1504
+    },
+    {
+      "query": "Which pump products are CSA certified and made from duplex stainless steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "PMP-1420",
+        "PMP-1686",
+        "PMP-1838",
+        "PMP-2294"
+      ],
+      "retrieved_skus": [
+        "PMP-1078",
+        "PMP-1800",
+        "PMP-1306",
+        "PMP-1838",
+        "PMP-1306"
+      ],
+      "retrieved_scores": [
+        0.6206,
+        0.6161,
+        0.6135,
+        0.5981,
+        0.5951
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: PMP-1420, PMP-1686, PMP-1838, PMP-2294.",
+      "latency_ms": 1534
+    },
+    {
+      "query": "Which hvac products are AMCA certified and made from copper tube aluminum fin?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "HVC-1194",
+        "HVC-1536",
+        "HVC-1688",
+        "HVC-2068",
+        "HVC-2524"
+      ],
+      "retrieved_skus": [
+        "HVC-1422",
+        "HVC-2068",
+        "HVC-1194",
+        "HVC-1726",
+        "HVC-1232"
+      ],
+      "retrieved_scores": [
+        0.6718,
+        0.6447,
+        0.6426,
+        0.6377,
+        0.6357
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: HVC-1194, HVC-1536, HVC-1688, HVC-2068, HVC-2524.",
+      "latency_ms": 1628
+    },
+    {
+      "query": "Which electrical products are made from galvanized steel and use NEMA enclosure hubs connections?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "ELE-1500",
+        "ELE-2260"
+      ],
+      "retrieved_skus": [
+        "ELE-1500",
+        "ELE-2184",
+        "ELE-2602",
+        "ELE-2412",
+        "ELE-2260"
+      ],
+      "retrieved_scores": [
+        0.5951,
+        0.5794,
+        0.579,
+        0.578,
+        0.5688
+      ],
+      "recall_at_5": 1,
+      "answer": "The products made from galvanized steel and use NEMA enclosure hubs connections are:\n\n1. Contractor-grade cable tray - SKU: ELE-1500\n2. Product with pressure rating and other specifications - SKU: ELE-2260",
+      "ground_truth_answer": "Matching SKUs: ELE-1500, ELE-2260.",
+      "latency_ms": 2059
+    },
+    {
+      "query": "Which plumbing products are made from 304 stainless steel and use flanged connections?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "PLB-1464",
+        "PLB-1540"
+      ],
+      "retrieved_skus": [
+        "PLB-1540",
+        "PLB-1464",
+        "PLB-1312",
+        "PLB-2414",
+        "PLB-1540"
+      ],
+      "retrieved_scores": [
+        0.5908,
+        0.588,
+        0.5876,
+        0.5794,
+        0.5757
+      ],
+      "recall_at_5": 1,
+      "answer": "The plumbing products made from 304 stainless steel and use flanged connections are:\n\n1. 4 inch 304 Stainless Steel Pipe Coupling Series B (SKU: PLB-1540)\n2. 8 inch 304 Stainless Steel Repair Clamp Series C (SKU: PLB-1464)",
+      "ground_truth_answer": "Matching SKUs: PLB-1464, PLB-1540.",
+      "latency_ms": 2913
+    },
+    {
+      "query": "Which valve products are ATEX certified and made from carbon steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "VLV-1114",
+        "VLV-1494"
+      ],
+      "retrieved_skus": [
+        "VLV-1114",
+        "VLV-1494",
+        "VLV-1950",
+        "VLV-2254",
+        "VLV-1798"
+      ],
+      "retrieved_scores": [
+        0.5655,
+        0.5445,
+        0.5363,
+        0.5285,
+        0.5258
+      ],
+      "recall_at_5": 1,
+      "answer": "The valve products that are ATEX certified and made from carbon steel are:\n\n1. [SKU: VLV-1114]\n2. [SKU: VLV-1494]",
+      "ground_truth_answer": "Matching SKUs: VLV-1114, VLV-1494.",
+      "latency_ms": 1663
+    },
+    {
+      "query": "Which pump products are CE certified and made from 316 stainless steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "PMP-2370"
+      ],
+      "retrieved_skus": [
+        "PMP-1458",
+        "PMP-1344",
+        "PMP-2408",
+        "PMP-2446",
+        "PMP-1496"
+      ],
+      "retrieved_scores": [
+        0.6229,
+        0.6128,
+        0.612,
+        0.612,
+        0.5943
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: PMP-2370.",
+      "latency_ms": 1568
+    },
+    {
+      "query": "Which hvac products are ASHRAE 62.1 compliant certified and made from polymer blade?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "HVC-1384",
+        "HVC-1878"
+      ],
+      "retrieved_skus": [
+        "HVC-1878",
+        "HVC-1574",
+        "HVC-1384",
+        "HVC-1954",
+        "HVC-1384"
+      ],
+      "retrieved_scores": [
+        0.5986,
+        0.5828,
+        0.5642,
+        0.5286,
+        0.5179
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: HVC-1384, HVC-1878.",
+      "latency_ms": 1332
+    },
+    {
+      "query": "Which electrical products are RoHS certified and made from zinc-plated steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "ELE-1196",
+        "ELE-1614",
+        "ELE-1652",
+        "ELE-1690"
+      ],
+      "retrieved_skus": [
+        "ELE-1158",
+        "ELE-1880",
+        "ELE-1196",
+        "ELE-2602",
+        "ELE-1652"
+      ],
+      "retrieved_scores": [
+        0.4556,
+        0.4484,
+        0.4466,
+        0.4428,
+        0.4359
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Matching SKUs: ELE-1196, ELE-1614, ELE-1652, ELE-1690.",
+      "latency_ms": 1434
+    },
+    {
+      "query": "Which plumbing products are FM Approved certified and made from 304 stainless steel?",
+      "query_type": "multi_attribute",
+      "relevant_skus": [
+        "PLB-1312",
+        "PLB-1502",
+        "PLB-1540",
+        "PLB-2224",
+        "PLB-2452",
+        "PLB-2528"
+      ],
+      "retrieved_skus": [
+        "PLB-1540",
+        "PLB-1312",
+        "PLB-1312",
+        "PLB-1464",
+        "PLB-2528"
+      ],
+      "retrieved_scores": [
+        0.5535,
+        0.5521,
+        0.539,
+        0.5352,
+        0.5341
+      ],
+      "recall_at_5": 1,
+      "answer": "The following plumbing products are FM Approved certified and made from 304 stainless steel:\n\n1. SKU: PLB-1540\n2. SKU: PLB-1312\n3. SKU: PLB-2528",
+      "ground_truth_answer": "Matching SKUs: PLB-1312, PLB-1502, PLB-1540, PLB-2224, PLB-2452, PLB-2528.",
+      "latency_ms": 1976
+    },
+    {
+      "query": "Is VLV-2178 compatible with ISO 5211 actuator pad?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "VLV-2178"
+      ],
+      "retrieved_skus": [
+        "VLV-1000",
+        "VLV-1076",
+        "VLV-1760",
+        "VLV-1950",
+        "VLV-2292"
+      ],
+      "retrieved_scores": [
+        0.5754,
+        0.5708,
+        0.3756,
+        0.3711,
+        0.3668
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. VLV-2178 lists compatibility with ISO 5211 actuator pad.",
+      "latency_ms": 1607
+    },
+    {
+      "query": "Is HVC-2258 compatible with grooved pipe systems?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "HVC-2258"
+      ],
+      "retrieved_skus": [
+        "VLV-2102",
+        "VLV-1342",
+        "ELE-1234",
+        "HVC-2410",
+        "HVC-1612"
+      ],
+      "retrieved_scores": [
+        0.5238,
+        0.5213,
+        0.4859,
+        0.484,
+        0.4832
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. HVC-2258 lists compatibility with grooved pipe systems.",
+      "latency_ms": 1143
+    },
+    {
+      "query": "Is PLB-2604 compatible with ANSI Class 150 flanges?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "PLB-2604"
+      ],
+      "retrieved_skus": [
+        "VLV-1038",
+        "PMP-1268",
+        "VLV-2140",
+        "PMP-1382",
+        "PLB-2642"
+      ],
+      "retrieved_scores": [
+        0.5875,
+        0.5814,
+        0.5768,
+        0.5768,
+        0.5749
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. PLB-2604 lists compatibility with ANSI Class 150 flanges.",
+      "latency_ms": 2638
+    },
+    {
+      "query": "Is VLV-1836 compatible with BACnet MS/TP controllers?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "VLV-1836"
+      ],
+      "retrieved_skus": [
+        "VLV-1836",
+        "ELE-2298",
+        "ELE-1158",
+        "ELE-1728",
+        "HVC-1498"
+      ],
+      "retrieved_scores": [
+        0.6074,
+        0.4806,
+        0.4747,
+        0.4708,
+        0.4685
+      ],
+      "recall_at_5": 1,
+      "answer": "Yes, VLV-1836 is compatible with BACnet MS/TP controllers. [SKU: VLV-1836]",
+      "ground_truth_answer": "Yes. VLV-1836 lists compatibility with BACnet MS/TP controllers.",
+      "latency_ms": 1460
+    },
+    {
+      "query": "Is ELE-2336 compatible with ANSI Class 150 flanges?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "ELE-2336"
+      ],
+      "retrieved_skus": [
+        "ELE-1120",
+        "ELE-1956",
+        "VLV-2140",
+        "ELE-2564",
+        "PMP-1914"
+      ],
+      "retrieved_scores": [
+        0.6192,
+        0.5918,
+        0.5762,
+        0.576,
+        0.5691
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. ELE-2336 lists compatibility with ANSI Class 150 flanges.",
+      "latency_ms": 1323
+    },
+    {
+      "query": "Is HVC-1688 compatible with NPT threaded systems?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "HVC-1688"
+      ],
+      "retrieved_skus": [
+        "VLV-1038",
+        "VLV-1988",
+        "ELE-2108",
+        "ELE-1272",
+        "VLV-1342"
+      ],
+      "retrieved_scores": [
+        0.5189,
+        0.5171,
+        0.4894,
+        0.4704,
+        0.4668
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. HVC-1688 lists compatibility with NPT threaded systems.",
+      "latency_ms": 1422
+    },
+    {
+      "query": "Is PMP-1078 compatible with NSF potable water service?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "PMP-1078"
+      ],
+      "retrieved_skus": [
+        "VLV-2026",
+        "VLV-1152",
+        "PMP-1610",
+        "PLB-2452",
+        "ELE-2412"
+      ],
+      "retrieved_scores": [
+        0.5769,
+        0.5421,
+        0.5244,
+        0.5167,
+        0.5156
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. PMP-1078 lists compatibility with NSF potable water service.",
+      "latency_ms": 1242
+    },
+    {
+      "query": "Is VLV-2330 compatible with grooved pipe systems?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "VLV-2330"
+      ],
+      "retrieved_skus": [
+        "VLV-2102",
+        "VLV-1342",
+        "ELE-1234",
+        "VLV-1760",
+        "PMP-1724"
+      ],
+      "retrieved_scores": [
+        0.5194,
+        0.5056,
+        0.4916,
+        0.4853,
+        0.484
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. VLV-2330 lists compatibility with grooved pipe systems.",
+      "latency_ms": 1217
+    },
+    {
+      "query": "Is HVC-1080 compatible with ANSI Class 300 flanges?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "HVC-1080"
+      ],
+      "retrieved_skus": [
+        "VLV-1038",
+        "PMP-1268",
+        "PMP-1078",
+        "ELE-1234",
+        "PMP-1914"
+      ],
+      "retrieved_scores": [
+        0.5543,
+        0.5494,
+        0.5474,
+        0.5406,
+        0.5373
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. HVC-1080 lists compatibility with ANSI Class 300 flanges.",
+      "latency_ms": 2972
+    },
+    {
+      "query": "Is PLB-2186 compatible with ANSI Class 300 flanges?",
+      "query_type": "compatibility",
+      "relevant_skus": [
+        "PLB-2186"
+      ],
+      "retrieved_skus": [
+        "PMP-1078",
+        "VLV-2444",
+        "PLB-2642",
+        "VLV-2140",
+        "ELE-1234"
+      ],
+      "retrieved_scores": [
+        0.5667,
+        0.5628,
+        0.5621,
+        0.5587,
+        0.5526
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. PLB-2186 lists compatibility with ANSI Class 300 flanges.",
+      "latency_ms": 1489
+    },
+    {
+      "query": "What is the MOQ for HVC-2372 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "HVC-2372"
+      ],
+      "retrieved_skus": [
+        "VLV-1760",
+        "PMP-1344",
+        "PMP-1230",
+        "PMP-1154",
+        "VLV-1304"
+      ],
+      "retrieved_scores": [
+        0.5423,
+        0.5296,
+        0.5283,
+        0.5135,
+        0.4936
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 1 unit. Pricing is $1686.32 for 1-9 units, $1551.41 for 10-49 units, and $1416.51 for 50+ units.",
+      "latency_ms": 1477
+    },
+    {
+      "query": "What is the MOQ for VLV-1988 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-1988"
+      ],
+      "retrieved_skus": [
+        "PMP-1230",
+        "PMP-1344",
+        "VLV-1760",
+        "PMP-1040",
+        "PMP-1154"
+      ],
+      "retrieved_scores": [
+        0.5383,
+        0.5279,
+        0.5169,
+        0.4891,
+        0.4888
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 12 units. Pricing is $369.51 for 1-9 units, $339.95 for 10-49 units, and $310.39 for 50+ units.",
+      "latency_ms": 1666
+    },
+    {
+      "query": "What is the MOQ for VLV-1418 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-1418"
+      ],
+      "retrieved_skus": [
+        "PMP-1344",
+        "PMP-1230",
+        "VLV-1760",
+        "VLV-1912",
+        "VLV-2064"
+      ],
+      "retrieved_scores": [
+        0.5493,
+        0.544,
+        0.536,
+        0.4973,
+        0.4944
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 24 units. Pricing is $1587.7 for 1-9 units, $1460.68 for 10-49 units, and $1333.67 for 50+ units.",
+      "latency_ms": 1307
+    },
+    {
+      "query": "What is the MOQ for VLV-1874 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-1874"
+      ],
+      "retrieved_skus": [
+        "PMP-1230",
+        "PMP-1344",
+        "VLV-1760",
+        "PMP-1040",
+        "PMP-1154"
+      ],
+      "retrieved_scores": [
+        0.5394,
+        0.5384,
+        0.5268,
+        0.4926,
+        0.4759
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 6 units. Pricing is $1732.45 for 1-9 units, $1593.86 for 10-49 units, and $1455.26 for 50+ units.",
+      "latency_ms": 1423
+    },
+    {
+      "query": "What is the MOQ for PLB-1540 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "PLB-1540"
+      ],
+      "retrieved_skus": [
+        "PMP-1344",
+        "VLV-1760",
+        "PMP-1230",
+        "VLV-2064",
+        "VLV-2140"
+      ],
+      "retrieved_scores": [
+        0.5217,
+        0.5094,
+        0.5071,
+        0.4999,
+        0.4998
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 4 units. Pricing is $239.59 for 1-9 units, $220.42 for 10-49 units, and $201.26 for 50+ units.",
+      "latency_ms": 1107
+    },
+    {
+      "query": "What is the MOQ for VLV-2368 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-2368"
+      ],
+      "retrieved_skus": [
+        "PMP-1230",
+        "PMP-1344",
+        "VLV-1760",
+        "PMP-1154",
+        "PMP-1040"
+      ],
+      "retrieved_scores": [
+        0.5615,
+        0.556,
+        0.5544,
+        0.5227,
+        0.5163
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 2 units. Pricing is $196.8 for 1-9 units, $181.06 for 10-49 units, and $165.32 for 50+ units.",
+      "latency_ms": 1461
+    },
+    {
+      "query": "What is the MOQ for VLV-2216 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-2216"
+      ],
+      "retrieved_skus": [
+        "VLV-1760",
+        "PMP-1230",
+        "PMP-1344",
+        "PMP-1040",
+        "PMP-1154"
+      ],
+      "retrieved_scores": [
+        0.5366,
+        0.5358,
+        0.535,
+        0.5012,
+        0.4983
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 1 unit. Pricing is $269.39 for 1-9 units, $247.84 for 10-49 units, and $226.29 for 50+ units.",
+      "latency_ms": 1435
+    },
+    {
+      "query": "What is the MOQ for VLV-1190 and what is the bulk pricing?",
+      "query_type": "pricing_logistics",
+      "relevant_skus": [
+        "VLV-1190"
+      ],
+      "retrieved_skus": [
+        "PMP-1230",
+        "PMP-1344",
+        "VLV-1760",
+        "VLV-2064",
+        "PMP-1154"
+      ],
+      "retrieved_scores": [
+        0.5291,
+        0.5223,
+        0.5219,
+        0.4868,
+        0.4829
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "MOQ is 6 units. Pricing is $2156.61 for 1-9 units, $1984.08 for 10-49 units, and $1811.56 for 50+ units.",
+      "latency_ms": 1429
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1000?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1000"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2406",
+        "VLV-2216",
+        "VLV-1190",
+        "VLV-2330"
+      ],
+      "retrieved_scores": [
+        0.4819,
+        0.4654,
+        0.4637,
+        0.4584,
+        0.4556
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1000 is: must be paired only with ISO 5211 actuator pad; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1254
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1038?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1038"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2406",
+        "VLV-2216",
+        "VLV-2254",
+        "VLV-2330"
+      ],
+      "retrieved_scores": [
+        0.5019,
+        0.4904,
+        0.4863,
+        0.4809,
+        0.4756
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1038 is: must be paired only with NPT threaded systems; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1138
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1076?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1076"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2406",
+        "VLV-2216",
+        "VLV-2254",
+        "VLV-2330"
+      ],
+      "retrieved_scores": [
+        0.5109,
+        0.496,
+        0.4892,
+        0.4858,
+        0.4801
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1076 is: must be paired only with ISO 5211 actuator pad; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1247
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1114?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1114"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2216",
+        "VLV-1190",
+        "VLV-2406",
+        "VLV-2330"
+      ],
+      "retrieved_scores": [
+        0.4778,
+        0.4771,
+        0.4676,
+        0.466,
+        0.464
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1114 is: must be paired only with ANSI Class 300; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 21956
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1152?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1152"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2216",
+        "VLV-1190",
+        "VLV-2406",
+        "VLV-2254"
+      ],
+      "retrieved_scores": [
+        0.4786,
+        0.4714,
+        0.4667,
+        0.4662,
+        0.4585
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1152 is: must be paired only with NSF potable-water lines; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1479
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1190?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1190"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2216",
+        "VLV-2406",
+        "VLV-2330",
+        "VLV-1190"
+      ],
+      "retrieved_scores": [
+        0.4653,
+        0.46,
+        0.458,
+        0.453,
+        0.4507
+      ],
+      "recall_at_5": 1,
+      "answer": "The critical compatibility constraint for SKU VLV-1190 is that it must be paired only with ANSI Class 300 and do not substitute field-drilled adapters. This constraint supersedes the Compatibility field above.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1190 is: must be paired only with ANSI Class 300; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1959
+    },
+    {
+      "query": "What is the critical compatibility constraint for VLV-1228?",
+      "query_type": "buried_info",
+      "relevant_skus": [
+        "VLV-1228"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2216",
+        "VLV-2406",
+        "VLV-2254",
+        "VLV-1190"
+      ],
+      "retrieved_scores": [
+        0.4861,
+        0.4811,
+        0.4808,
+        0.4728,
+        0.4679
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "The critical compatibility constraint for VLV-1228 is: must be paired only with UL wet-location installations; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
+      "latency_ms": 1236
+    },
+    {
+      "query": "Compare VLV-1000 and VLV-1380. What spec differences matter for deduplication?",
+      "query_type": "ambiguous_hard",
+      "relevant_skus": [
+        "VLV-1000",
+        "VLV-1380"
+      ],
+      "retrieved_skus": [
+        "VLV-2140",
+        "VLV-2368",
+        "VLV-2330",
+        "VLV-2482",
+        "VLV-2254"
+      ],
+      "retrieved_scores": [
+        0.344,
+        0.3369,
+        0.3321,
+        0.3279,
+        0.3244
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Temperature range: VLV-1000 has -40\u00b0F to 300\u00b0F, while VLV-1380 has 32\u00b0F to 180\u00b0F; Flow rate: VLV-1000 has 85 GPM, while VLV-1380 has 120 GPM.",
+      "latency_ms": 2283
+    },
+    {
+      "query": "Compare VLV-1038 and VLV-1418. What spec differences matter for deduplication?",
+      "query_type": "ambiguous_hard",
+      "relevant_skus": [
+        "VLV-1038",
+        "VLV-1418"
+      ],
+      "retrieved_skus": [
+        "VLV-2140",
+        "VLV-2368",
+        "VLV-2292",
+        "VLV-2482",
+        "VLV-2330"
+      ],
+      "retrieved_scores": [
+        0.363,
+        0.3603,
+        0.3524,
+        0.3505,
+        0.3495
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Pressure rating: VLV-1038 has Class 150, while VLV-1418 has 600 PSI; Temperature range: VLV-1038 has -40\u00b0F to 300\u00b0F, while VLV-1418 has 0\u00b0F to 200\u00b0F.",
+      "latency_ms": 1326
+    },
+    {
+      "query": "Compare VLV-1076 and VLV-1456. What spec differences matter for deduplication?",
+      "query_type": "ambiguous_hard",
+      "relevant_skus": [
+        "VLV-1076",
+        "VLV-1456"
+      ],
+      "retrieved_skus": [
+        "VLV-2368",
+        "VLV-2140",
+        "VLV-2330",
+        "VLV-2482",
+        "VLV-2292"
+      ],
+      "retrieved_scores": [
+        0.3732,
+        0.3696,
+        0.3694,
+        0.3594,
+        0.349
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Temperature range: VLV-1076 has -10\u00b0F to 400\u00b0F, while VLV-1456 has 0\u00b0F to 200\u00b0F; Flow rate: VLV-1076 has 42 GPM, while VLV-1456 has 120 GPM.",
+      "latency_ms": 1457
+    },
+    {
+      "query": "Find products where certification status and compatibility wording could be confused for CSA.",
+      "query_type": "ambiguous_hard",
+      "relevant_skus": [
+        "PMP-1040",
+        "PMP-1230"
+      ],
+      "retrieved_skus": [
+        "VLV-2216",
+        "VLV-2254",
+        "VLV-2254",
+        "VLV-2330",
+        "VLV-2406"
+      ],
+      "retrieved_scores": [
+        0.5069,
+        0.4989,
+        0.496,
+        0.4935,
+        0.4932
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "PMP-1040 has no certifications listed, but its compatibility constraints reference CSA. Do not treat it as certified unless separate documentation is supplied. By contrast, PMP-1230 explicitly lists CSA.",
+      "latency_ms": 1496
+    },
+    {
+      "query": "For PMP-1230, should I trust the 600 PSI claim in the description or the formal pressure specification?",
+      "query_type": "ambiguous_hard",
+      "relevant_skus": [
+        "PMP-1230"
+      ],
+      "retrieved_skus": [
+        "PMP-1344",
+        "PMP-1230",
+        "PMP-1306",
+        "PMP-1268",
+        "PMP-1382"
+      ],
+      "retrieved_scores": [
+        0.5494,
+        0.5486,
+        0.5397,
+        0.5391,
+        0.5211
+      ],
+      "recall_at_5": 1,
+      "answer": "You should trust the formal pressure specification. The pressure rating for SKU: PMP-1230 is Class 150, not 600 PSI.",
+      "ground_truth_answer": "Trust the formal specification: PMP-1230 lists Class 150 in the Specifications section. The Notes field warns that the description and specifications do not fully agree.",
+      "latency_ms": 1423
+    }
+  ]
+}

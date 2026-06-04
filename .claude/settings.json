@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/siddharthsaha/Desktop/RAG_industrial_parts/data/raw /Users/siddharthsaha/Desktop/RAG_industrial_parts/src /Users/siddharthsaha/Desktop/RAG_industrial_parts/experiments/results)",
+      "Bash(curl -s http://localhost:6333/healthz)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(/Users/siddharthsaha/Desktop/RAG_industrial_parts/.venv/bin/python -m pip install -r /Users/siddharthsaha/Desktop/RAG_industrial_parts/requirements.txt)",
+      "Read(//opt/homebrew/Cellar/python@3.14/3.14.5/Frameworks/Python.framework/Versions/3.14/bin/**)",
+      "Bash(xargs cat)",
+      "Bash(find /opt/homebrew/opt/python@3.14 -name \"EXTERNALLY-MANAGED\" 2>/dev/null && which uv 2>/dev/null && which python3 && python3 --version)",
+      "Read(//opt/homebrew/Cellar/python@3.14/3.14.5/**)",
+      "Bash(uv pip *)",
+      "Bash(uv venv *)",
+      "Bash(/Users/siddharthsaha/Desktop/RAG_industrial_parts/.venv/bin/python -m pip install openai qdrant-client langchain-text-splitters python-dotenv)"
+    ],
+    "additionalDirectories": [
+      "/Users/siddharthsaha/Desktop/RAG_industrial_parts/data"
+    ]
+  }
+}

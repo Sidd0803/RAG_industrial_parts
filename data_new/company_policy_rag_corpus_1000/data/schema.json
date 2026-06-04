@@ -1,0 +1,46 @@
+{
+  "schema_version": "2.0",
+  "primary_id": "doc_id",
+  "backward_compatible_id": "sku",
+  "fields": {
+    "doc_id": "unique policy document id",
+    "sku": "alias of doc_id",
+    "title": "policy title",
+    "product_name": "alias of title",
+    "department": "owning department",
+    "category": "normalized department",
+    "topic": "policy topic",
+    "document_type": "policy/FAQ/SOP/addendum/memo/workflow/reference/register",
+    "status": "current/deprecated/draft/superseded",
+    "policy_level": "global/regional/department/site/temporary",
+    "audience": "intended audiences",
+    "worker_types": "affected populations",
+    "region": "applicable regions",
+    "effective_date": "effective date",
+    "last_reviewed": "review date",
+    "owner": "policy owner",
+    "system_of_record": "system where approvals/records live",
+    "summary": "short overview",
+    "body": "main text",
+    "policy_details": "structured policy facts",
+    "approval_matrix": "condition/approver/SLA rows",
+    "threshold_table": "threshold/value/rule rows",
+    "examples": "scenario/outcome rows",
+    "related_documents": "cross-document dependencies",
+    "superseded_by_doc_ids": "newer controlling docs",
+    "notes": "optional notes, sometimes critical",
+    "messiness_flags": "evaluation labels; do not index",
+    "document_text": "rendered chunking text"
+  },
+  "golden_test_set": {
+    "path": "data/golden_test_set.json",
+    "count": 150,
+    "fields": [
+      "query",
+      "ground_truth_answer",
+      "relevant_doc_ids",
+      "relevant_skus",
+      "query_type"
+    ]
+  }
+}

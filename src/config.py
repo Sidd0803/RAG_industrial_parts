@@ -22,3 +22,23 @@ BASELINE_CONFIG = {
     "llm_model": "gpt-4o",
     "collection_name": "policy_baseline",
 }
+
+CHUNK_256_CONFIG = {
+    **BASELINE_CONFIG,
+    "chunk_size": 256,
+    "chunk_overlap": 25,
+    "collection_name": "policy_chunk_256",
+}
+
+CHUNK_1024_CONFIG = {
+    **BASELINE_CONFIG,
+    "chunk_size": 1024,
+    "chunk_overlap": 100,
+    "collection_name": "policy_chunk_1024",
+}
+
+CONFIGS = {
+    "baseline": BASELINE_CONFIG,
+    "chunk_256": CHUNK_256_CONFIG,
+    "chunk_1024": CHUNK_1024_CONFIG,
+}

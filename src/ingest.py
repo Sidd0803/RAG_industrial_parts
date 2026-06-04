@@ -1,3 +1,4 @@
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -10,9 +11,9 @@ from openai import OpenAI
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, VectorParams, PointStruct
 
-from config import BASELINE_CONFIG, QDRANT_URL, QDRANT_API_KEY
+from config import BASELINE_CONFIG, CONFIGS, QDRANT_URL, QDRANT_API_KEY
 
-CORPUS_PATH = Path(__file__).parent.parent / "data" / "raw" / "corpus.jsonl"
+CORPUS_PATH = Path(__file__).parent.parent / "data_new" / "company_policy_rag_corpus_1000" / "data" / "corpus.jsonl"
 
 
 def load_documents(path: Path) -> list[dict]:
@@ -90,7 +91,11 @@ def upsert_to_qdrant(chunks: list[dict], embeddings: list[list[float]], config: 
 
 
 def main():
-    config = BASELINE_CONFIG
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", choices=CONFIGS.keys(), default="baseline")
+    args = parser.parse_args()
+    config = CONFIGS[args.config]
+    print(f"Config: {args.config}  (chunk_size={config['chunk_size']}, overlap={config['chunk_overlap']})")
 
     if not CORPUS_PATH.exists():
         print(f"Corpus not found at {CORPUS_PATH}", file=sys.stderr)

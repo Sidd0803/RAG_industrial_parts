@@ -1,3 +1,4 @@
+import argparse
 import json
 import time
 from pathlib import Path
@@ -5,10 +6,10 @@ from pathlib import Path
 from dotenv import load_dotenv
 load_dotenv()
 
-from config import BASELINE_CONFIG
+from config import BASELINE_CONFIG, CONFIGS
 from pipeline import run as pipeline_run
 
-GOLDEN_SET_PATH = Path(__file__).parent.parent / "data" / "golden_test_set.json"
+GOLDEN_SET_PATH = Path(__file__).parent.parent / "data_new" / "company_policy_golden_test_set_150.json"
 RESULTS_DIR = Path(__file__).parent.parent / "experiments" / "results"
 
 
@@ -115,4 +116,11 @@ def _print_failure_summary(results: list[dict]):
 
 
 if __name__ == "__main__":
-    evaluate()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--config", choices=CONFIGS.keys(), default="baseline")
+    parser.add_argument("--output", default=None)
+    args = parser.parse_args()
+    config = CONFIGS[args.config]
+    output_name = args.output or args.config
+    print(f"Config: {args.config}  (chunk_size={config['chunk_size']}, overlap={config['chunk_overlap']})")
+    evaluate(config=config, output_name=output_name)

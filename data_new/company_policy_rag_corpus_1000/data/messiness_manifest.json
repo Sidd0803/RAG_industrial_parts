@@ -1,0 +1,61 @@
+{
+  "company": "Meridian Dynamics",
+  "document_count": 1000,
+  "department_counts": {
+    "Human Resources": 120,
+    "Information Technology": 120,
+    "Finance": 110,
+    "Legal & Compliance": 110,
+    "Security": 100,
+    "Procurement": 90,
+    "Facilities": 80,
+    "Engineering & Product": 110,
+    "Sales & Customer Success": 80,
+    "Data Governance & Privacy": 80
+  },
+  "messiness_counts": {
+    "missing_approval_metadata": 35,
+    "threshold_table_required": 81,
+    "role_specific_applicability": 79,
+    "region_specific_override": 87,
+    "cross_document_dependency": 106,
+    "buried_exception": 60,
+    "near_duplicate": 70,
+    "superseded_but_relevant": 45,
+    "short_sparse_memo": 50,
+    "conflicting_or_ambiguous": 45,
+    "long_verbose_policy": 50,
+    "synonym_heavy_language": 40
+  },
+  "schema_version": "2.0",
+  "structural_nuance_added": [
+    "policy hierarchy",
+    "status and supersession",
+    "audience/worker/region applicability",
+    "approval matrices",
+    "threshold tables",
+    "examples that can conflict with formal details",
+    "cross-document dependencies",
+    "buried notes exceptions",
+    "backward-compatible sku/product_name/category aliases"
+  ],
+  "messiness_definitions": {
+    "buried_exception": "intentional RAG stress-test condition",
+    "near_duplicate": "intentional RAG stress-test condition",
+    "short_sparse_memo": "intentional RAG stress-test condition",
+    "long_verbose_policy": "intentional RAG stress-test condition",
+    "missing_approval_metadata": "intentional RAG stress-test condition",
+    "conflicting_or_ambiguous": "intentional RAG stress-test condition",
+    "superseded_but_relevant": "intentional RAG stress-test condition",
+    "cross_document_dependency": "intentional RAG stress-test condition",
+    "region_specific_override": "intentional RAG stress-test condition",
+    "threshold_table_required": "intentional RAG stress-test condition",
+    "role_specific_applicability": "intentional RAG stress-test condition",
+    "synonym_heavy_language": "intentional RAG stress-test condition"
+  },
+  "backward_compatibility": {
+    "sku": "alias of doc_id",
+    "product_name": "alias of title",
+    "category": "normalized department"
+  }
+}

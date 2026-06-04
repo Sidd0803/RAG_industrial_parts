@@ -1,0 +1,1844 @@
+[
+  {
+    "query": "What is the standard limit or threshold for FIN-MILEAGE-REIMBURSEM-0065?",
+    "ground_truth_answer": "The standard limit or threshold for FIN-MILEAGE-REIMBURSEM-0065 is 30 calendar days.",
+    "relevant_doc_ids": [
+      "FIN-MILEAGE-REIMBURSEM-0065"
+    ],
+    "relevant_skus": [
+      "FIN-MILEAGE-REIMBURSEM-0065"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for IT-LAPTOP-REQUESTS-0043?",
+    "ground_truth_answer": "The standard limit or threshold for IT-LAPTOP-REQUESTS-0043 is $2,500.",
+    "relevant_doc_ids": [
+      "IT-LAPTOP-REQUESTS-0043"
+    ],
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0043"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the approval required for FIN-EXCHANGE-RATES-0021?",
+    "ground_truth_answer": "The approval required for FIN-EXCHANGE-RATES-0021 is IT Security.",
+    "relevant_doc_ids": [
+      "FIN-EXCHANGE-RATES-0021"
+    ],
+    "relevant_skus": [
+      "FIN-EXCHANGE-RATES-0021"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the approval required for PROC-VENDOR-ONBOARDING-0046?",
+    "ground_truth_answer": "The approval required for PROC-VENDOR-ONBOARDING-0046 is Privacy Office.",
+    "relevant_doc_ids": [
+      "PROC-VENDOR-ONBOARDING-0046"
+    ],
+    "relevant_skus": [
+      "PROC-VENDOR-ONBOARDING-0046"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for ENG-ARCHITECTURE-REVIE-0081?",
+    "ground_truth_answer": "The standard limit or threshold for ENG-ARCHITECTURE-REVIE-0081 is 90 calendar days.",
+    "relevant_doc_ids": [
+      "ENG-ARCHITECTURE-REVIE-0081"
+    ],
+    "relevant_skus": [
+      "ENG-ARCHITECTURE-REVIE-0081"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the owner for LEG-GIFTS-AND-ENTERTAI-0016?",
+    "ground_truth_answer": "The owner for LEG-GIFTS-AND-ENTERTAI-0016 is Supplier Risk Team.",
+    "relevant_doc_ids": [
+      "LEG-GIFTS-AND-ENTERTAI-0016"
+    ],
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0016"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the effective date for SALES-REFERENCE-CALL-APP-0026?",
+    "ground_truth_answer": "The effective date for SALES-REFERENCE-CALL-APP-0026 is 2026-03-08.",
+    "relevant_doc_ids": [
+      "SALES-REFERENCE-CALL-APP-0026"
+    ],
+    "relevant_skus": [
+      "SALES-REFERENCE-CALL-APP-0026"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the approval required for ENG-RELEASE-APPROVAL-0015?",
+    "ground_truth_answer": "The approval required for ENG-RELEASE-APPROVAL-0015 is Engineering Owner.",
+    "relevant_doc_ids": [
+      "ENG-RELEASE-APPROVAL-0015"
+    ],
+    "relevant_skus": [
+      "ENG-RELEASE-APPROVAL-0015"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the system of record for FIN-LATE-EXPENSES-0036?",
+    "ground_truth_answer": "The system of record for FIN-LATE-EXPENSES-0036 is Confluence.",
+    "relevant_doc_ids": [
+      "FIN-LATE-EXPENSES-0036"
+    ],
+    "relevant_skus": [
+      "FIN-LATE-EXPENSES-0036"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for PROC-PURCHASE-CARD-REST-0042?",
+    "ground_truth_answer": "The standard limit or threshold for PROC-PURCHASE-CARD-REST-0042 is $75.",
+    "relevant_doc_ids": [
+      "PROC-PURCHASE-CARD-REST-0042"
+    ],
+    "relevant_skus": [
+      "PROC-PURCHASE-CARD-REST-0042"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for SEC-ACCESS-REVIEWS-0047?",
+    "ground_truth_answer": "The standard limit or threshold for SEC-ACCESS-REVIEWS-0047 is 14 calendar days.",
+    "relevant_doc_ids": [
+      "SEC-ACCESS-REVIEWS-0047"
+    ],
+    "relevant_skus": [
+      "SEC-ACCESS-REVIEWS-0047"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the status for PROC-EMERGENCY-PURCHASI-0006?",
+    "ground_truth_answer": "The status for PROC-EMERGENCY-PURCHASI-0006 is deprecated.",
+    "relevant_doc_ids": [
+      "PROC-EMERGENCY-PURCHASI-0006"
+    ],
+    "relevant_skus": [
+      "PROC-EMERGENCY-PURCHASI-0006"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the status for ENG-RELOCATION-ASSISTA-0094?",
+    "ground_truth_answer": "The status for ENG-RELOCATION-ASSISTA-0094 is current.",
+    "relevant_doc_ids": [
+      "ENG-RELOCATION-ASSISTA-0094"
+    ],
+    "relevant_skus": [
+      "ENG-RELOCATION-ASSISTA-0094"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the status for SEC-VENDOR-REMOTE-ACCE-0068?",
+    "ground_truth_answer": "The status for SEC-VENDOR-REMOTE-ACCE-0068 is draft.",
+    "relevant_doc_ids": [
+      "SEC-VENDOR-REMOTE-ACCE-0068"
+    ],
+    "relevant_skus": [
+      "SEC-VENDOR-REMOTE-ACCE-0068"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the system of record for DATA-DATA-DELETION-0061?",
+    "ground_truth_answer": "The system of record for DATA-DATA-DELETION-0061 is Workday.",
+    "relevant_doc_ids": [
+      "DATA-DATA-DELETION-0061"
+    ],
+    "relevant_skus": [
+      "DATA-DATA-DELETION-0061"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the effective date for DATA-CROSS-BORDER-TRANS-0038?",
+    "ground_truth_answer": "The effective date for DATA-CROSS-BORDER-TRANS-0038 is 2025-04-17.",
+    "relevant_doc_ids": [
+      "DATA-CROSS-BORDER-TRANS-0038"
+    ],
+    "relevant_skus": [
+      "DATA-CROSS-BORDER-TRANS-0038"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the owner for SALES-DISCOUNT-APPROVAL-0053?",
+    "ground_truth_answer": "The owner for SALES-DISCOUNT-APPROVAL-0053 is Sales Owner.",
+    "relevant_doc_ids": [
+      "SALES-DISCOUNT-APPROVAL-0053"
+    ],
+    "relevant_skus": [
+      "SALES-DISCOUNT-APPROVAL-0053"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the effective date for DATA-CUSTOMER-DATA-ACCE-0031?",
+    "ground_truth_answer": "The effective date for DATA-CUSTOMER-DATA-ACCE-0031 is 2026-04-26.",
+    "relevant_doc_ids": [
+      "DATA-CUSTOMER-DATA-ACCE-0031"
+    ],
+    "relevant_skus": [
+      "DATA-CUSTOMER-DATA-ACCE-0031"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the system of record for SEC-CAMERA-RESTRICTION-0093?",
+    "ground_truth_answer": "The system of record for SEC-CAMERA-RESTRICTION-0093 is Jira.",
+    "relevant_doc_ids": [
+      "SEC-CAMERA-RESTRICTION-0093"
+    ],
+    "relevant_skus": [
+      "SEC-CAMERA-RESTRICTION-0093"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the effective date for DATA-ANALYTICS-EXPORTS-0034?",
+    "ground_truth_answer": "The effective date for DATA-ANALYTICS-EXPORTS-0034 is 2026-03-29.",
+    "relevant_doc_ids": [
+      "DATA-ANALYTICS-EXPORTS-0034"
+    ],
+    "relevant_skus": [
+      "DATA-ANALYTICS-EXPORTS-0034"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the approval required for IT-VPN-ACCESS-0047?",
+    "ground_truth_answer": "The approval required for IT-VPN-ACCESS-0047 is Site Manager.",
+    "relevant_doc_ids": [
+      "IT-VPN-ACCESS-0047"
+    ],
+    "relevant_skus": [
+      "IT-VPN-ACCESS-0047"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the status for IT-ENDPOINT-ENCRYPTIO-0069?",
+    "ground_truth_answer": "The status for IT-ENDPOINT-ENCRYPTIO-0069 is draft.",
+    "relevant_doc_ids": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for HR-REMOTE-WORK-0019?",
+    "ground_truth_answer": "The standard limit or threshold for HR-REMOTE-WORK-0019 is $500.",
+    "relevant_doc_ids": [
+      "HR-REMOTE-WORK-0019"
+    ],
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0019"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for SEC-CAMERA-RESTRICTION-0037?",
+    "ground_truth_answer": "The standard limit or threshold for SEC-CAMERA-RESTRICTION-0037 is $500.",
+    "relevant_doc_ids": [
+      "SEC-CAMERA-RESTRICTION-0037"
+    ],
+    "relevant_skus": [
+      "SEC-CAMERA-RESTRICTION-0037"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "What is the standard limit or threshold for FAC-SICK-LEAVE-0005?",
+    "ground_truth_answer": "The standard limit or threshold for FAC-SICK-LEAVE-0005 is 60 calendar days.",
+    "relevant_doc_ids": [
+      "FAC-SICK-LEAVE-0005"
+    ],
+    "relevant_skus": [
+      "FAC-SICK-LEAVE-0005"
+    ],
+    "query_type": "single_policy_lookup"
+  },
+  {
+    "query": "Which Legal & Compliance documents govern export controls for employees in Global?",
+    "ground_truth_answer": "Relevant documents include LEG-EXPORT-CONTROLS-0018, LEG-EXPORT-CONTROLS-0032. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "LEG-EXPORT-CONTROLS-0018",
+      "LEG-EXPORT-CONTROLS-0032"
+    ],
+    "relevant_skus": [
+      "LEG-EXPORT-CONTROLS-0018",
+      "LEG-EXPORT-CONTROLS-0032"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Legal & Compliance documents govern data processing addendum for executives in Germany?",
+    "ground_truth_answer": "Relevant documents include LEG-DATA-PROCESSING-AD-0010, LEG-DATA-PROCESSING-AD-0038, LEG-DATA-PROCESSING-AD-0052, LEG-DATA-PROCESSING-AD-0094, LEG-DATA-PROCESSING-AD-0108. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "LEG-DATA-PROCESSING-AD-0010",
+      "LEG-DATA-PROCESSING-AD-0038",
+      "LEG-DATA-PROCESSING-AD-0052",
+      "LEG-DATA-PROCESSING-AD-0094",
+      "LEG-DATA-PROCESSING-AD-0108"
+    ],
+    "relevant_skus": [
+      "LEG-DATA-PROCESSING-AD-0010",
+      "LEG-DATA-PROCESSING-AD-0038",
+      "LEG-DATA-PROCESSING-AD-0052",
+      "LEG-DATA-PROCESSING-AD-0094",
+      "LEG-DATA-PROCESSING-AD-0108"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Information Technology documents govern learning budget for managers in APAC?",
+    "ground_truth_answer": "Relevant documents include IT-LEARNING-BUDGET-0098. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "IT-LEARNING-BUDGET-0098"
+    ],
+    "relevant_skus": [
+      "IT-LEARNING-BUDGET-0098"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Information Technology documents govern promotion process for contractors in New York?",
+    "ground_truth_answer": "Relevant documents include IT-PROMOTION-PROCESS-0086. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "IT-PROMOTION-PROCESS-0086"
+    ],
+    "relevant_skus": [
+      "IT-PROMOTION-PROCESS-0086"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Procurement documents govern byod for employees in APAC?",
+    "ground_truth_answer": "Relevant documents include PROC-BYOD-0062. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "PROC-BYOD-0062"
+    ],
+    "relevant_skus": [
+      "PROC-BYOD-0062"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern customer recording for executives in Remote?",
+    "ground_truth_answer": "Relevant documents include SALES-CUSTOMER-RECORDING-0007, SALES-CUSTOMER-RECORDING-0020. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SALES-CUSTOMER-RECORDING-0007",
+      "SALES-CUSTOMER-RECORDING-0020"
+    ],
+    "relevant_skus": [
+      "SALES-CUSTOMER-RECORDING-0007",
+      "SALES-CUSTOMER-RECORDING-0020"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Legal & Compliance documents govern gifts and entertainment for finance approvers in Remote?",
+    "ground_truth_answer": "Relevant documents include LEG-GIFTS-AND-ENTERTAI-0058. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "LEG-GIFTS-AND-ENTERTAI-0058"
+    ],
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0058"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Finance documents govern conference reimbursement for contractors in UK?",
+    "ground_truth_answer": "Relevant documents include FIN-CONFERENCE-REIMBUR-0006, FIN-CONFERENCE-REIMBUR-0034, FIN-CONFERENCE-REIMBUR-0076, FIN-CONFERENCE-REIMBUR-0090, FIN-CONFERENCE-REIMBUR-0104. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "FIN-CONFERENCE-REIMBUR-0006",
+      "FIN-CONFERENCE-REIMBUR-0034",
+      "FIN-CONFERENCE-REIMBUR-0076",
+      "FIN-CONFERENCE-REIMBUR-0090",
+      "FIN-CONFERENCE-REIMBUR-0104"
+    ],
+    "relevant_skus": [
+      "FIN-CONFERENCE-REIMBUR-0006",
+      "FIN-CONFERENCE-REIMBUR-0034",
+      "FIN-CONFERENCE-REIMBUR-0076",
+      "FIN-CONFERENCE-REIMBUR-0090",
+      "FIN-CONFERENCE-REIMBUR-0104"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Engineering & Product documents govern open source contributions for executives in UK?",
+    "ground_truth_answer": "Relevant documents include ENG-OPEN-SOURCE-CONTRI-0013, ENG-OPEN-SOURCE-CONTRI-0083, ENG-OPEN-SOURCE-CONTRI-0097. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "ENG-OPEN-SOURCE-CONTRI-0013",
+      "ENG-OPEN-SOURCE-CONTRI-0083",
+      "ENG-OPEN-SOURCE-CONTRI-0097"
+    ],
+    "relevant_skus": [
+      "ENG-OPEN-SOURCE-CONTRI-0013",
+      "ENG-OPEN-SOURCE-CONTRI-0083",
+      "ENG-OPEN-SOURCE-CONTRI-0097"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Security documents govern vendor remote access for interns in India?",
+    "ground_truth_answer": "Relevant documents include SEC-VENDOR-REMOTE-ACCE-0026, SEC-VENDOR-REMOTE-ACCE-0096. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SEC-VENDOR-REMOTE-ACCE-0026",
+      "SEC-VENDOR-REMOTE-ACCE-0096"
+    ],
+    "relevant_skus": [
+      "SEC-VENDOR-REMOTE-ACCE-0026",
+      "SEC-VENDOR-REMOTE-ACCE-0096"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Data Governance & Privacy documents govern anonymization standards for executives in New York?",
+    "ground_truth_answer": "Relevant documents include DATA-ANONYMIZATION-STAN-0012, DATA-ANONYMIZATION-STAN-0026, DATA-ANONYMIZATION-STAN-0054. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "DATA-ANONYMIZATION-STAN-0012",
+      "DATA-ANONYMIZATION-STAN-0026",
+      "DATA-ANONYMIZATION-STAN-0054"
+    ],
+    "relevant_skus": [
+      "DATA-ANONYMIZATION-STAN-0012",
+      "DATA-ANONYMIZATION-STAN-0026",
+      "DATA-ANONYMIZATION-STAN-0054"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Facilities documents govern mailroom for employees in EU?",
+    "ground_truth_answer": "Relevant documents include FAC-MAILROOM-0021, FAC-MAILROOM-0035. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "FAC-MAILROOM-0021",
+      "FAC-MAILROOM-0035"
+    ],
+    "relevant_skus": [
+      "FAC-MAILROOM-0021",
+      "FAC-MAILROOM-0035"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern sla commitments for executives in EU?",
+    "ground_truth_answer": "Relevant documents include SALES-SLA-COMMITMENTS-0051, SALES-SLA-COMMITMENTS-0064. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SALES-SLA-COMMITMENTS-0051",
+      "SALES-SLA-COMMITMENTS-0064"
+    ],
+    "relevant_skus": [
+      "SALES-SLA-COMMITMENTS-0051",
+      "SALES-SLA-COMMITMENTS-0064"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Procurement documents govern purchase requests for contractors in UK?",
+    "ground_truth_answer": "Relevant documents include PROC-PURCHASE-REQUESTS-0030, PROC-PURCHASE-REQUESTS-0044, PROC-PURCHASE-REQUESTS-0058, PROC-PURCHASE-REQUESTS-0072. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "PROC-PURCHASE-REQUESTS-0030",
+      "PROC-PURCHASE-REQUESTS-0044",
+      "PROC-PURCHASE-REQUESTS-0058",
+      "PROC-PURCHASE-REQUESTS-0072"
+    ],
+    "relevant_skus": [
+      "PROC-PURCHASE-REQUESTS-0030",
+      "PROC-PURCHASE-REQUESTS-0044",
+      "PROC-PURCHASE-REQUESTS-0058",
+      "PROC-PURCHASE-REQUESTS-0072"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern demo environments for managers in California?",
+    "ground_truth_answer": "Relevant documents include SALES-DEMO-ENVIRONMENTS-0029, SALES-DEMO-ENVIRONMENTS-0042, SALES-DEMO-ENVIRONMENTS-0055, SALES-DEMO-ENVIRONMENTS-0068. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SALES-DEMO-ENVIRONMENTS-0029",
+      "SALES-DEMO-ENVIRONMENTS-0042",
+      "SALES-DEMO-ENVIRONMENTS-0055",
+      "SALES-DEMO-ENVIRONMENTS-0068"
+    ],
+    "relevant_skus": [
+      "SALES-DEMO-ENVIRONMENTS-0029",
+      "SALES-DEMO-ENVIRONMENTS-0042",
+      "SALES-DEMO-ENVIRONMENTS-0055",
+      "SALES-DEMO-ENVIRONMENTS-0068"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Security documents govern sensitive area access for finance approvers in Canada?",
+    "ground_truth_answer": "Relevant documents include SEC-SENSITIVE-AREA-ACC-0039, SEC-SENSITIVE-AREA-ACC-0053, SEC-SENSITIVE-AREA-ACC-0095. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SEC-SENSITIVE-AREA-ACC-0039",
+      "SEC-SENSITIVE-AREA-ACC-0053",
+      "SEC-SENSITIVE-AREA-ACC-0095"
+    ],
+    "relevant_skus": [
+      "SEC-SENSITIVE-AREA-ACC-0039",
+      "SEC-SENSITIVE-AREA-ACC-0053",
+      "SEC-SENSITIVE-AREA-ACC-0095"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Information Technology documents govern privileged access review for finance approvers in EU?",
+    "ground_truth_answer": "Relevant documents include IT-PRIVILEGED-ACCESS--0028, IT-PRIVILEGED-ACCESS--0042, IT-PRIVILEGED-ACCESS--0070, IT-PRIVILEGED-ACCESS--0084, IT-PRIVILEGED-ACCESS--0112. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "IT-PRIVILEGED-ACCESS--0028",
+      "IT-PRIVILEGED-ACCESS--0042",
+      "IT-PRIVILEGED-ACCESS--0070",
+      "IT-PRIVILEGED-ACCESS--0084",
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0028",
+      "IT-PRIVILEGED-ACCESS--0042",
+      "IT-PRIVILEGED-ACCESS--0070",
+      "IT-PRIVILEGED-ACCESS--0084",
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Engineering & Product documents govern ai tool usage for employees in California?",
+    "ground_truth_answer": "Relevant documents include ENG-AI-TOOL-USAGE-0036, ENG-AI-TOOL-USAGE-0078, ENG-AI-TOOL-USAGE-0092. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "ENG-AI-TOOL-USAGE-0036",
+      "ENG-AI-TOOL-USAGE-0078",
+      "ENG-AI-TOOL-USAGE-0092"
+    ],
+    "relevant_skus": [
+      "ENG-AI-TOOL-USAGE-0036",
+      "ENG-AI-TOOL-USAGE-0078",
+      "ENG-AI-TOOL-USAGE-0092"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Information Technology documents govern password requirements for interns in Japan?",
+    "ground_truth_answer": "Relevant documents include IT-PASSWORD-REQUIREME-0018, IT-PASSWORD-REQUIREME-0116. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "IT-PASSWORD-REQUIREME-0018",
+      "IT-PASSWORD-REQUIREME-0116"
+    ],
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0018",
+      "IT-PASSWORD-REQUIREME-0116"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Security documents govern lost badge for contractors in Japan?",
+    "ground_truth_answer": "Relevant documents include SEC-LOST-BADGE-0001, SEC-LOST-BADGE-0015, SEC-LOST-BADGE-0029, SEC-LOST-BADGE-0085, SEC-LOST-BADGE-0099. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "SEC-LOST-BADGE-0001",
+      "SEC-LOST-BADGE-0015",
+      "SEC-LOST-BADGE-0029",
+      "SEC-LOST-BADGE-0085",
+      "SEC-LOST-BADGE-0099"
+    ],
+    "relevant_skus": [
+      "SEC-LOST-BADGE-0001",
+      "SEC-LOST-BADGE-0015",
+      "SEC-LOST-BADGE-0029",
+      "SEC-LOST-BADGE-0085",
+      "SEC-LOST-BADGE-0099"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Information Technology documents govern software approval for interns in UK?",
+    "ground_truth_answer": "Relevant documents include IT-SOFTWARE-APPROVAL-0006, IT-SOFTWARE-APPROVAL-0020, IT-SOFTWARE-APPROVAL-0090, IT-SOFTWARE-APPROVAL-0118. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "IT-SOFTWARE-APPROVAL-0006",
+      "IT-SOFTWARE-APPROVAL-0020",
+      "IT-SOFTWARE-APPROVAL-0090",
+      "IT-SOFTWARE-APPROVAL-0118"
+    ],
+    "relevant_skus": [
+      "IT-SOFTWARE-APPROVAL-0006",
+      "IT-SOFTWARE-APPROVAL-0020",
+      "IT-SOFTWARE-APPROVAL-0090",
+      "IT-SOFTWARE-APPROVAL-0118"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Data Governance & Privacy documents govern relocation assistance for contractors in UK?",
+    "ground_truth_answer": "Relevant documents include DATA-RELOCATION-ASSISTA-0051. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "DATA-RELOCATION-ASSISTA-0051"
+    ],
+    "relevant_skus": [
+      "DATA-RELOCATION-ASSISTA-0051"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Facilities documents govern conference rooms for executives in Canada?",
+    "ground_truth_answer": "Relevant documents include FAC-CONFERENCE-ROOMS-0016, FAC-CONFERENCE-ROOMS-0030, FAC-CONFERENCE-ROOMS-0072. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "FAC-CONFERENCE-ROOMS-0016",
+      "FAC-CONFERENCE-ROOMS-0030",
+      "FAC-CONFERENCE-ROOMS-0072"
+    ],
+    "relevant_skus": [
+      "FAC-CONFERENCE-ROOMS-0016",
+      "FAC-CONFERENCE-ROOMS-0030",
+      "FAC-CONFERENCE-ROOMS-0072"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Facilities documents govern mailroom for vendors in US?",
+    "ground_truth_answer": "Relevant documents include FAC-MAILROOM-0035, FAC-MAILROOM-0049, FAC-MAILROOM-0077. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "FAC-MAILROOM-0035",
+      "FAC-MAILROOM-0049",
+      "FAC-MAILROOM-0077"
+    ],
+    "relevant_skus": [
+      "FAC-MAILROOM-0035",
+      "FAC-MAILROOM-0049",
+      "FAC-MAILROOM-0077"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Which Human Resources documents govern sick leave for finance approvers in APAC?",
+    "ground_truth_answer": "Relevant documents include HR-SICK-LEAVE-0002, HR-SICK-LEAVE-0007, HR-SICK-LEAVE-0058. Use documents matching topic, worker type, and region.",
+    "relevant_doc_ids": [
+      "HR-SICK-LEAVE-0002",
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0058"
+    ],
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0002",
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0058"
+    ],
+    "query_type": "multi_condition_eligibility"
+  },
+  {
+    "query": "Are there any exceptions for relocation assistance under HR-RELOCATION-ASSISTA-0006?",
+    "ground_truth_answer": "Yes. The Notes field for HR-RELOCATION-ASSISTA-0006 states: Exception: customer data may be used in a masked demo only after Privacy Office approval and written customer consent. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "HR-RELOCATION-ASSISTA-0006"
+    ],
+    "relevant_skus": [
+      "HR-RELOCATION-ASSISTA-0006"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for performance reviews under HR-PERFORMANCE-REVIEW-0035?",
+    "ground_truth_answer": "Yes. The Notes field for HR-PERFORMANCE-REVIEW-0035 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "HR-PERFORMANCE-REVIEW-0035"
+    ],
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0035"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for intern eligibility under HR-INTERN-ELIGIBILITY-0053?",
+    "ground_truth_answer": "Yes. The Notes field for HR-INTERN-ELIGIBILITY-0053 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "HR-INTERN-ELIGIBILITY-0053"
+    ],
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0053"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for workplace accommodations under HR-WORKPLACE-ACCOMMOD-0079?",
+    "ground_truth_answer": "Yes. The Notes field for HR-WORKPLACE-ACCOMMOD-0079 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0079"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0079"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for paid time off under HR-PAID-TIME-OFF-0099?",
+    "ground_truth_answer": "Yes. The Notes field for HR-PAID-TIME-OFF-0099 states: Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "HR-PAID-TIME-OFF-0099"
+    ],
+    "relevant_skus": [
+      "HR-PAID-TIME-OFF-0099"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for byod under IT-BYOD-0017?",
+    "ground_truth_answer": "Yes. The Notes field for IT-BYOD-0017 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-BYOD-0017"
+    ],
+    "relevant_skus": [
+      "IT-BYOD-0017"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for device replacement under IT-DEVICE-REPLACEMENT-0030?",
+    "ground_truth_answer": "Yes. The Notes field for IT-DEVICE-REPLACEMENT-0030 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-DEVICE-REPLACEMENT-0030"
+    ],
+    "relevant_skus": [
+      "IT-DEVICE-REPLACEMENT-0030"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for endpoint encryption under IT-ENDPOINT-ENCRYPTIO-0055?",
+    "ground_truth_answer": "Yes. The Notes field for IT-ENDPOINT-ENCRYPTIO-0055 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-ENDPOINT-ENCRYPTIO-0055"
+    ],
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0055"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for byod under IT-BYOD-0059?",
+    "ground_truth_answer": "Yes. The Notes field for IT-BYOD-0059 states: Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-BYOD-0059"
+    ],
+    "relevant_skus": [
+      "IT-BYOD-0059"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for endpoint encryption under IT-ENDPOINT-ENCRYPTIO-0069?",
+    "ground_truth_answer": "Yes. The Notes field for IT-ENDPOINT-ENCRYPTIO-0069 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for github access under IT-GITHUB-ACCESS-0077?",
+    "ground_truth_answer": "Yes. The Notes field for IT-GITHUB-ACCESS-0077 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-GITHUB-ACCESS-0077"
+    ],
+    "relevant_skus": [
+      "IT-GITHUB-ACCESS-0077"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for mobile device management under IT-MOBILE-DEVICE-MANA-0109?",
+    "ground_truth_answer": "Yes. The Notes field for IT-MOBILE-DEVICE-MANA-0109 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-MOBILE-DEVICE-MANA-0109"
+    ],
+    "relevant_skus": [
+      "IT-MOBILE-DEVICE-MANA-0109"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for privileged access review under IT-PRIVILEGED-ACCESS--0112?",
+    "ground_truth_answer": "Yes. The Notes field for IT-PRIVILEGED-ACCESS--0112 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for invoice approval under FIN-INVOICE-APPROVAL-0005?",
+    "ground_truth_answer": "Yes. The Notes field for FIN-INVOICE-APPROVAL-0005 states: Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "FIN-INVOICE-APPROVAL-0005"
+    ],
+    "relevant_skus": [
+      "FIN-INVOICE-APPROVAL-0005"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for expense audits under FIN-EXPENSE-AUDITS-0024?",
+    "ground_truth_answer": "Yes. The Notes field for FIN-EXPENSE-AUDITS-0024 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "FIN-EXPENSE-AUDITS-0024"
+    ],
+    "relevant_skus": [
+      "FIN-EXPENSE-AUDITS-0024"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for home office stipend under FIN-HOME-OFFICE-STIPEN-0032?",
+    "ground_truth_answer": "Yes. The Notes field for FIN-HOME-OFFICE-STIPEN-0032 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "FIN-HOME-OFFICE-STIPEN-0032"
+    ],
+    "relevant_skus": [
+      "FIN-HOME-OFFICE-STIPEN-0032"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for meal expenses under FIN-MEAL-EXPENSES-0072?",
+    "ground_truth_answer": "Yes. The Notes field for FIN-MEAL-EXPENSES-0072 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "FIN-MEAL-EXPENSES-0072"
+    ],
+    "relevant_skus": [
+      "FIN-MEAL-EXPENSES-0072"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for budget transfers under FIN-BUDGET-TRANSFERS-0082?",
+    "ground_truth_answer": "Yes. The Notes field for FIN-BUDGET-TRANSFERS-0082 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "FIN-BUDGET-TRANSFERS-0082"
+    ],
+    "relevant_skus": [
+      "FIN-BUDGET-TRANSFERS-0082"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for nda process under LEG-NDA-PROCESS-0001?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-NDA-PROCESS-0001 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-NDA-PROCESS-0001"
+    ],
+    "relevant_skus": [
+      "LEG-NDA-PROCESS-0001"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for open source licensing under LEG-OPEN-SOURCE-LICENS-0006?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-OPEN-SOURCE-LICENS-0006 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-OPEN-SOURCE-LICENS-0006"
+    ],
+    "relevant_skus": [
+      "LEG-OPEN-SOURCE-LICENS-0006"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for ip assignment under LEG-IP-ASSIGNMENT-0013?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-IP-ASSIGNMENT-0013 states: Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "relevant_skus": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for export controls under LEG-EXPORT-CONTROLS-0018?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-EXPORT-CONTROLS-0018 states: Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-EXPORT-CONTROLS-0018"
+    ],
+    "relevant_skus": [
+      "LEG-EXPORT-CONTROLS-0018"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for record retention under LEG-RECORD-RETENTION-0050?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-RECORD-RETENTION-0050 states: Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-RECORD-RETENTION-0050"
+    ],
+    "relevant_skus": [
+      "LEG-RECORD-RETENTION-0050"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for data processing addendum under LEG-DATA-PROCESSING-AD-0052?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-DATA-PROCESSING-AD-0052 states: Exception: late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-DATA-PROCESSING-AD-0052"
+    ],
+    "relevant_skus": [
+      "LEG-DATA-PROCESSING-AD-0052"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Are there any exceptions for record retention under LEG-RECORD-RETENTION-0064?",
+    "ground_truth_answer": "Yes. The Notes field for LEG-RECORD-RETENTION-0064 states: Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception is intentionally listed only in Notes.",
+    "relevant_doc_ids": [
+      "LEG-RECORD-RETENTION-0064"
+    ],
+    "relevant_skus": [
+      "LEG-RECORD-RETENTION-0064"
+    ],
+    "query_type": "exception_buried_info"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Late Expenses Workflow?",
+    "ground_truth_answer": "For ENG-LATE-EXPENSES-0003, a standard request within published threshold is approved by Finance Approver with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "ENG-LATE-EXPENSES-0003"
+    ],
+    "relevant_skus": [
+      "ENG-LATE-EXPENSES-0003"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Code Review Standard?",
+    "ground_truth_answer": "For ENG-CODE-REVIEW-0104, a regulated data, government customer, production access, or legal hold impact is approved by Finance Approver with SLA case-by-case.",
+    "relevant_doc_ids": [
+      "ENG-CODE-REVIEW-0104"
+    ],
+    "relevant_skus": [
+      "ENG-CODE-REVIEW-0104"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Gifts and Entertainment Procedure?",
+    "ground_truth_answer": "For LEG-GIFTS-AND-ENTERTAI-0030, a exception, high-risk request, or request above threshold is approved by People Manager with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "LEG-GIFTS-AND-ENTERTAI-0030"
+    ],
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0030"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under IP Assignment Policy?",
+    "ground_truth_answer": "For LEG-IP-ASSIGNMENT-0013, a standard request within published threshold is approved by Finance Approver with SLA 2 business days.",
+    "relevant_doc_ids": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "relevant_skus": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Password Requirements Addendum?",
+    "ground_truth_answer": "For IT-PASSWORD-REQUIREME-0018, a exception, high-risk request, or request above threshold is approved by People Manager with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "IT-PASSWORD-REQUIREME-0018"
+    ],
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0018"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Incident Postmortems FAQ?",
+    "ground_truth_answer": "For ENG-INCIDENT-POSTMORTE-0073, a regulated data, government customer, production access, or legal hold impact is approved by Site Manager with SLA case-by-case.",
+    "relevant_doc_ids": [
+      "ENG-INCIDENT-POSTMORTE-0073"
+    ],
+    "relevant_skus": [
+      "ENG-INCIDENT-POSTMORTE-0073"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Learning Budget Policy?",
+    "ground_truth_answer": "For HR-LEARNING-BUDGET-0082, a exception, high-risk request, or request above threshold is approved by IT Security with SLA 15 business days.",
+    "relevant_doc_ids": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "relevant_skus": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Work Authorization Support Standard?",
+    "ground_truth_answer": "For HR-WORK-AUTHORIZATION-0084, a standard request within published threshold is approved by People Manager with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "relevant_skus": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Late Expenses Guidance?",
+    "ground_truth_answer": "For SEC-LATE-EXPENSES-0045, a standard request within published threshold is approved by Site Manager with SLA 2 business days.",
+    "relevant_doc_ids": [
+      "SEC-LATE-EXPENSES-0045"
+    ],
+    "relevant_skus": [
+      "SEC-LATE-EXPENSES-0045"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Promotion Process Guidance?",
+    "ground_truth_answer": "For HR-PROMOTION-PROCESS-0022, a standard request within published threshold is approved by Legal Counsel with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "HR-PROMOTION-PROCESS-0022"
+    ],
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0022"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Customer Entertainment Procedure?",
+    "ground_truth_answer": "For FIN-CUSTOMER-ENTERTAIN-0067, a standard request within published threshold is approved by Site Manager with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "FIN-CUSTOMER-ENTERTAIN-0067"
+    ],
+    "relevant_skus": [
+      "FIN-CUSTOMER-ENTERTAIN-0067"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Customer Data Access Guidance?",
+    "ground_truth_answer": "For DATA-CUSTOMER-DATA-ACCE-0017, a standard request within published threshold is approved by Privacy Office with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "DATA-CUSTOMER-DATA-ACCE-0017"
+    ],
+    "relevant_skus": [
+      "DATA-CUSTOMER-DATA-ACCE-0017"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Launch Readiness Workflow?",
+    "ground_truth_answer": "For ENG-LAUNCH-READINESS-0028, a standard request within published threshold is approved by Legal Counsel with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "ENG-LAUNCH-READINESS-0028"
+    ],
+    "relevant_skus": [
+      "ENG-LAUNCH-READINESS-0028"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Slack Retention FAQ?",
+    "ground_truth_answer": "For IT-SLACK-RETENTION-0064, a standard request within published threshold is approved by Legal Counsel with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "IT-SLACK-RETENTION-0064"
+    ],
+    "relevant_skus": [
+      "IT-SLACK-RETENTION-0064"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Budget Transfers Guidance?",
+    "ground_truth_answer": "For FIN-BUDGET-TRANSFERS-0054, a regulated data, government customer, production access, or legal hold impact is approved by Change Advisory Board with SLA case-by-case.",
+    "relevant_doc_ids": [
+      "FIN-BUDGET-TRANSFERS-0054"
+    ],
+    "relevant_skus": [
+      "FIN-BUDGET-TRANSFERS-0054"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Data Minimization Standard?",
+    "ground_truth_answer": "For DATA-DATA-MINIMIZATION-0039, a regulated data, government customer, production access, or legal hold impact is approved by Legal Counsel with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "DATA-DATA-MINIMIZATION-0039"
+    ],
+    "relevant_skus": [
+      "DATA-DATA-MINIMIZATION-0039"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Temporary Labor Standard?",
+    "ground_truth_answer": "For PROC-TEMPORARY-LABOR-0054, a exception, high-risk request, or request above threshold is approved by Legal Counsel with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "PROC-TEMPORARY-LABOR-0054"
+    ],
+    "relevant_skus": [
+      "PROC-TEMPORARY-LABOR-0054"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Customer Data in Testing Workflow?",
+    "ground_truth_answer": "For ENG-CUSTOMER-DATA-IN-T-0047, a exception, high-risk request, or request above threshold is approved by Supplier Risk Team with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "ENG-CUSTOMER-DATA-IN-T-0047"
+    ],
+    "relevant_skus": [
+      "ENG-CUSTOMER-DATA-IN-T-0047"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Workplace Accommodations Workflow?",
+    "ground_truth_answer": "For HR-WORKPLACE-ACCOMMOD-0051, a standard request within published threshold is approved by Privacy Office with SLA 5 business days.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0051"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0051"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under SLA Commitments Standard?",
+    "ground_truth_answer": "For SALES-SLA-COMMITMENTS-0012, a regulated data, government customer, production access, or legal hold impact is approved by Legal Counsel with SLA 10 business days.",
+    "relevant_doc_ids": [
+      "SALES-SLA-COMMITMENTS-0012"
+    ],
+    "relevant_skus": [
+      "SALES-SLA-COMMITMENTS-0012"
+    ],
+    "query_type": "approval_workflow"
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0008 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "HR-PROMOTION-PROCESS-0008 has status deprecated and is superseded by HR-SICK-LEAVE-0002. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0022 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "HR-PROMOTION-PROCESS-0022 has status deprecated and is superseded by HR-PERFORMANCE-REVIEW-0021. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "HR-PROMOTION-PROCESS-0022",
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0022",
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is HR-WORKPLACE-ACCOMMOD-0023 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "HR-WORKPLACE-ACCOMMOD-0023 has status superseded and is superseded by HR-PAID-TIME-OFF-0015. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is HR-SICK-LEAVE-0044 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "HR-SICK-LEAVE-0044 has status deprecated and is superseded by HR-PARENTAL-LEAVE-0017. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "HR-SICK-LEAVE-0044",
+      "HR-PARENTAL-LEAVE-0017"
+    ],
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0044",
+      "HR-PARENTAL-LEAVE-0017"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0106 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "HR-PROMOTION-PROCESS-0106 has status superseded and is superseded by HR-INTERN-ELIGIBILITY-0067. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "HR-PROMOTION-PROCESS-0106",
+      "HR-INTERN-ELIGIBILITY-0067"
+    ],
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0106",
+      "HR-INTERN-ELIGIBILITY-0067"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is IT-CLOUD-STORAGE-0040 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "IT-CLOUD-STORAGE-0040 has status superseded and is superseded by IT-LAPTOP-REQUESTS-0015. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "IT-CLOUD-STORAGE-0040",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "relevant_skus": [
+      "IT-CLOUD-STORAGE-0040",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is IT-VPN-ACCESS-0089 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "IT-VPN-ACCESS-0089 has status deprecated and is superseded by IT-PASSWORD-REQUIREME-0060. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "IT-VPN-ACCESS-0089",
+      "IT-PASSWORD-REQUIREME-0060"
+    ],
+    "relevant_skus": [
+      "IT-VPN-ACCESS-0089",
+      "IT-PASSWORD-REQUIREME-0060"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is IT-SLACK-RETENTION-0092 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "IT-SLACK-RETENTION-0092 has status superseded and is superseded by IT-LAPTOP-REQUESTS-0015. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "IT-SLACK-RETENTION-0092",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "relevant_skus": [
+      "IT-SLACK-RETENTION-0092",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is FIN-GIFT-CARD-PURCHASE-0083 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "FIN-GIFT-CARD-PURCHASE-0083 has status superseded and is superseded by FIN-EXPENSE-AUDITS-0052. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "FIN-GIFT-CARD-PURCHASE-0083",
+      "FIN-EXPENSE-AUDITS-0052"
+    ],
+    "relevant_skus": [
+      "FIN-GIFT-CARD-PURCHASE-0083",
+      "FIN-EXPENSE-AUDITS-0052"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is FIN-EXPENSE-AUDITS-0094 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "FIN-EXPENSE-AUDITS-0094 has status deprecated and is superseded by FIN-LATE-EXPENSES-0008. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "FIN-EXPENSE-AUDITS-0094",
+      "FIN-LATE-EXPENSES-0008"
+    ],
+    "relevant_skus": [
+      "FIN-EXPENSE-AUDITS-0094",
+      "FIN-LATE-EXPENSES-0008"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is FIN-CUSTOMER-ENTERTAIN-0095 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "FIN-CUSTOMER-ENTERTAIN-0095 has status deprecated and is superseded by FIN-REMOTE-WORK-0042. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "FIN-CUSTOMER-ENTERTAIN-0095",
+      "FIN-REMOTE-WORK-0042"
+    ],
+    "relevant_skus": [
+      "FIN-CUSTOMER-ENTERTAIN-0095",
+      "FIN-REMOTE-WORK-0042"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is FIN-CORPORATE-CARD-0101 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "FIN-CORPORATE-CARD-0101 has status superseded and is superseded by FIN-INVOICE-APPROVAL-0033. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "FIN-CORPORATE-CARD-0101",
+      "FIN-INVOICE-APPROVAL-0033"
+    ],
+    "relevant_skus": [
+      "FIN-CORPORATE-CARD-0101",
+      "FIN-INVOICE-APPROVAL-0033"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is LEG-SANCTIONS-SCREENIN-0012 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "LEG-SANCTIONS-SCREENIN-0012 has status deprecated and is superseded by LEG-MARKETING-CLAIMS-R-0011. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "LEG-SANCTIONS-SCREENIN-0012",
+      "LEG-MARKETING-CLAIMS-R-0011"
+    ],
+    "relevant_skus": [
+      "LEG-SANCTIONS-SCREENIN-0012",
+      "LEG-MARKETING-CLAIMS-R-0011"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is LEG-GIFTS-AND-ENTERTAI-0100 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "LEG-GIFTS-AND-ENTERTAI-0100 has status superseded and is superseded by LEG-GOVERNMENT-CUSTOME-0091. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "LEG-GIFTS-AND-ENTERTAI-0100",
+      "LEG-GOVERNMENT-CUSTOME-0091"
+    ],
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0100",
+      "LEG-GOVERNMENT-CUSTOME-0091"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "Is SEC-PRODUCTION-SYSTEM--0020 current for new requests, or is another document controlling?",
+    "ground_truth_answer": "SEC-PRODUCTION-SYSTEM--0020 has status deprecated and is superseded by SEC-ACCESS-REVIEWS-0005. Use the superseding document for new requests.",
+    "relevant_doc_ids": [
+      "SEC-PRODUCTION-SYSTEM--0020",
+      "SEC-ACCESS-REVIEWS-0005"
+    ],
+    "relevant_skus": [
+      "SEC-PRODUCTION-SYSTEM--0020",
+      "SEC-ACCESS-REVIEWS-0005"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "For HR-RELOCATION-ASSISTA-0020, should I rely on the older guidance in the body or the formal policy details?",
+    "ground_truth_answer": "Use the formal Policy Details section unless a newer document supersedes it. The controlled threshold is 60 days.",
+    "relevant_doc_ids": [
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "relevant_skus": [
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "For HR-PERFORMANCE-REVIEW-0021, should I rely on the older guidance in the body or the formal policy details?",
+    "ground_truth_answer": "Use the formal Policy Details section unless a newer document supersedes it. The controlled threshold is cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "For HR-INTERN-ELIGIBILITY-0025, should I rely on the older guidance in the body or the formal policy details?",
+    "ground_truth_answer": "Use the formal Policy Details section unless a newer document supersedes it. The controlled threshold is $500.",
+    "relevant_doc_ids": [
+      "HR-INTERN-ELIGIBILITY-0025"
+    ],
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0025"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "For HR-PROMOTION-PROCESS-0050, should I rely on the older guidance in the body or the formal policy details?",
+    "ground_truth_answer": "Use the formal Policy Details section unless a newer document supersedes it. The controlled threshold is cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-PROMOTION-PROCESS-0050"
+    ],
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0050"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "For HR-BEREAVEMENT-LEAVE-0060, should I rely on the older guidance in the body or the formal policy details?",
+    "ground_truth_answer": "Use the formal Policy Details section unless a newer document supersedes it. The controlled threshold is $500.",
+    "relevant_doc_ids": [
+      "HR-BEREAVEMENT-LEAVE-0060"
+    ],
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0060"
+    ],
+    "query_type": "conflict_recency"
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0004 for a cross-functional bereavement leave request?",
+    "ground_truth_answer": "Check HR-BEREAVEMENT-LEAVE-0004 together with related document(s): HR-SICK-LEAVE-0002, HR-PARENTAL-LEAVE-0003.",
+    "relevant_doc_ids": [
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-SICK-LEAVE-0002",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-SICK-LEAVE-0002",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-REMOTE-WORK-0005 for a cross-functional remote work request?",
+    "ground_truth_answer": "Check HR-REMOTE-WORK-0005 together with related document(s): HR-PARENTAL-LEAVE-0003.",
+    "relevant_doc_ids": [
+      "HR-REMOTE-WORK-0005",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0005",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0007 for a cross-functional sick leave request?",
+    "ground_truth_answer": "Check HR-SICK-LEAVE-0007 together with related document(s): HR-SICK-LEAVE-0002.",
+    "relevant_doc_ids": [
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-EMPLOYEE-CONDUCT-0010 for a cross-functional employee conduct request?",
+    "ground_truth_answer": "Check HR-EMPLOYEE-CONDUCT-0010 together with related document(s): HR-PARENTAL-LEAVE-0003, HR-PAID-TIME-OFF-0001.",
+    "relevant_doc_ids": [
+      "HR-EMPLOYEE-CONDUCT-0010",
+      "HR-PARENTAL-LEAVE-0003",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "relevant_skus": [
+      "HR-EMPLOYEE-CONDUCT-0010",
+      "HR-PARENTAL-LEAVE-0003",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-WELLNESS-STIPEND-0013 for a cross-functional wellness stipend request?",
+    "ground_truth_answer": "Check HR-WELLNESS-STIPEND-0013 together with related document(s): HR-BEREAVEMENT-LEAVE-0004, HR-PROMOTION-PROCESS-0008.",
+    "relevant_doc_ids": [
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-PROMOTION-PROCESS-0008"
+    ],
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-PROMOTION-PROCESS-0008"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0018 for a cross-functional bereavement leave request?",
+    "ground_truth_answer": "Check HR-BEREAVEMENT-LEAVE-0018 together with related document(s): HR-BEREAVEMENT-LEAVE-0004, HR-WORKPLACE-ACCOMMOD-0009.",
+    "relevant_doc_ids": [
+      "HR-BEREAVEMENT-LEAVE-0018",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-WORKPLACE-ACCOMMOD-0009"
+    ],
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0018",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-WORKPLACE-ACCOMMOD-0009"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-WORKPLACE-ACCOMMOD-0023 for a cross-functional workplace accommodations request?",
+    "ground_truth_answer": "Check HR-WORKPLACE-ACCOMMOD-0023 together with related document(s): HR-PROMOTION-PROCESS-0008, HR-PAID-TIME-OFF-0015.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-PARENTAL-LEAVE-0031 for a cross-functional parental leave request?",
+    "ground_truth_answer": "Check HR-PARENTAL-LEAVE-0031 together with related document(s): HR-WORKPLACE-ACCOMMOD-0009, HR-REMOTE-WORK-0019.",
+    "relevant_doc_ids": [
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-WORKPLACE-ACCOMMOD-0009",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-WORKPLACE-ACCOMMOD-0009",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0032 for a cross-functional bereavement leave request?",
+    "ground_truth_answer": "Check HR-BEREAVEMENT-LEAVE-0032 together with related document(s): HR-PARENTAL-LEAVE-0031, HR-LEARNING-BUDGET-0012.",
+    "relevant_doc_ids": [
+      "HR-BEREAVEMENT-LEAVE-0032",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-LEARNING-BUDGET-0012"
+    ],
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0032",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-LEARNING-BUDGET-0012"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0034 for a cross-functional bereavement leave request?",
+    "ground_truth_answer": "Check HR-BEREAVEMENT-LEAVE-0034 together with related document(s): HR-PAID-TIME-OFF-0029, HR-PAID-TIME-OFF-0001.",
+    "relevant_doc_ids": [
+      "HR-BEREAVEMENT-LEAVE-0034",
+      "HR-PAID-TIME-OFF-0029",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0034",
+      "HR-PAID-TIME-OFF-0029",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-EMPLOYEE-CONDUCT-0038 for a cross-functional employee conduct request?",
+    "ground_truth_answer": "Check HR-EMPLOYEE-CONDUCT-0038 together with related document(s): HR-REMOTE-WORK-0005, HR-INTERN-ELIGIBILITY-0011.",
+    "relevant_doc_ids": [
+      "HR-EMPLOYEE-CONDUCT-0038",
+      "HR-REMOTE-WORK-0005",
+      "HR-INTERN-ELIGIBILITY-0011"
+    ],
+    "relevant_skus": [
+      "HR-EMPLOYEE-CONDUCT-0038",
+      "HR-REMOTE-WORK-0005",
+      "HR-INTERN-ELIGIBILITY-0011"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-WELLNESS-STIPEND-0041 for a cross-functional wellness stipend request?",
+    "ground_truth_answer": "Check HR-WELLNESS-STIPEND-0041 together with related document(s): HR-WELLNESS-STIPEND-0027, HR-PAID-TIME-OFF-0001.",
+    "relevant_doc_ids": [
+      "HR-WELLNESS-STIPEND-0041",
+      "HR-WELLNESS-STIPEND-0027",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0041",
+      "HR-WELLNESS-STIPEND-0027",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0044 for a cross-functional sick leave request?",
+    "ground_truth_answer": "Check HR-SICK-LEAVE-0044 together with related document(s): HR-WELLNESS-STIPEND-0013, HR-RELOCATION-ASSISTA-0020.",
+    "relevant_doc_ids": [
+      "HR-SICK-LEAVE-0044",
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0044",
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-REMOTE-WORK-0049 for a cross-functional remote work request?",
+    "ground_truth_answer": "Check HR-REMOTE-WORK-0049 together with related document(s): HR-WORKPLACE-ACCOMMOD-0037, HR-REMOTE-WORK-0019.",
+    "relevant_doc_ids": [
+      "HR-REMOTE-WORK-0049",
+      "HR-WORKPLACE-ACCOMMOD-0037",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0049",
+      "HR-WORKPLACE-ACCOMMOD-0037",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-INTERN-ELIGIBILITY-0053 for a cross-functional intern eligibility request?",
+    "ground_truth_answer": "Check HR-INTERN-ELIGIBILITY-0053 together with related document(s): HR-PARENTAL-LEAVE-0031, HR-RELOCATION-ASSISTA-0020.",
+    "relevant_doc_ids": [
+      "HR-INTERN-ELIGIBILITY-0053",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0053",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-PARENTAL-LEAVE-0059 for a cross-functional parental leave request?",
+    "ground_truth_answer": "Check HR-PARENTAL-LEAVE-0059 together with related document(s): HR-REMOTE-WORK-0005.",
+    "relevant_doc_ids": [
+      "HR-PARENTAL-LEAVE-0059",
+      "HR-REMOTE-WORK-0005"
+    ],
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0059",
+      "HR-REMOTE-WORK-0005"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-PAID-TIME-OFF-0061 for a cross-functional paid time off request?",
+    "ground_truth_answer": "Check HR-PAID-TIME-OFF-0061 together with related document(s): HR-PAID-TIME-OFF-0043.",
+    "relevant_doc_ids": [
+      "HR-PAID-TIME-OFF-0061",
+      "HR-PAID-TIME-OFF-0043"
+    ],
+    "relevant_skus": [
+      "HR-PAID-TIME-OFF-0061",
+      "HR-PAID-TIME-OFF-0043"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0072 for a cross-functional sick leave request?",
+    "ground_truth_answer": "Check HR-SICK-LEAVE-0072 together with related document(s): HR-REMOTE-WORK-0019, HR-WELLNESS-STIPEND-0013.",
+    "relevant_doc_ids": [
+      "HR-SICK-LEAVE-0072",
+      "HR-REMOTE-WORK-0019",
+      "HR-WELLNESS-STIPEND-0013"
+    ],
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0072",
+      "HR-REMOTE-WORK-0019",
+      "HR-WELLNESS-STIPEND-0013"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-PERFORMANCE-REVIEW-0077 for a cross-functional performance reviews request?",
+    "ground_truth_answer": "Check HR-PERFORMANCE-REVIEW-0077 together with related document(s): HR-INTERN-ELIGIBILITY-0039, HR-WELLNESS-STIPEND-0027.",
+    "relevant_doc_ids": [
+      "HR-PERFORMANCE-REVIEW-0077",
+      "HR-INTERN-ELIGIBILITY-0039",
+      "HR-WELLNESS-STIPEND-0027"
+    ],
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0077",
+      "HR-INTERN-ELIGIBILITY-0039",
+      "HR-WELLNESS-STIPEND-0027"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What documents should I check with HR-WORKPLACE-ACCOMMOD-0079 for a cross-functional workplace accommodations request?",
+    "ground_truth_answer": "Check HR-WORKPLACE-ACCOMMOD-0079 together with related document(s): HR-REMOTE-WORK-0019, HR-INTERN-ELIGIBILITY-0039.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0079",
+      "HR-REMOTE-WORK-0019",
+      "HR-INTERN-ELIGIBILITY-0039"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0079",
+      "HR-REMOTE-WORK-0019",
+      "HR-INTERN-ELIGIBILITY-0039"
+    ],
+    "query_type": "cross_document_synthesis"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-PARENTAL-LEAVE-0003?",
+    "ground_truth_answer": "For HR-PARENTAL-LEAVE-0003, the high threshold is over 30 business days and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WELLNESS-STIPEND-0055?",
+    "ground_truth_answer": "For HR-WELLNESS-STIPEND-0055, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-WELLNESS-STIPEND-0055"
+    ],
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0055"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-PERFORMANCE-REVIEW-0063?",
+    "ground_truth_answer": "For HR-PERFORMANCE-REVIEW-0063, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-PERFORMANCE-REVIEW-0063"
+    ],
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0063"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-REMOTE-WORK-0075?",
+    "ground_truth_answer": "For HR-REMOTE-WORK-0075, the high threshold is over $2,500 and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-REMOTE-WORK-0075"
+    ],
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0075"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-LEARNING-BUDGET-0082?",
+    "ground_truth_answer": "For HR-LEARNING-BUDGET-0082, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "relevant_skus": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WORK-AUTHORIZATION-0084?",
+    "ground_truth_answer": "For HR-WORK-AUTHORIZATION-0084, the high threshold is customer-facing commitment and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "relevant_skus": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WORKPLACE-ACCOMMOD-0107?",
+    "ground_truth_answer": "For HR-WORKPLACE-ACCOMMOD-0107, the high threshold is over 30 business days and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "HR-WORKPLACE-ACCOMMOD-0107"
+    ],
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0107"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PRIVILEGED-ACCESS--0014?",
+    "ground_truth_answer": "For IT-PRIVILEGED-ACCESS--0014, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-PRIVILEGED-ACCESS--0014"
+    ],
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0014"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-LAPTOP-REQUESTS-0029?",
+    "ground_truth_answer": "For IT-LAPTOP-REQUESTS-0029, the high threshold is over $2,500 and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-LAPTOP-REQUESTS-0029"
+    ],
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0029"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-MOBILE-DEVICE-MANA-0039?",
+    "ground_truth_answer": "For IT-MOBILE-DEVICE-MANA-0039, the high threshold is over 30 business days and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-MOBILE-DEVICE-MANA-0039"
+    ],
+    "relevant_skus": [
+      "IT-MOBILE-DEVICE-MANA-0039"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-BYOD-0059?",
+    "ground_truth_answer": "For IT-BYOD-0059, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-BYOD-0059"
+    ],
+    "relevant_skus": [
+      "IT-BYOD-0059"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PASSWORD-REQUIREME-0074?",
+    "ground_truth_answer": "For IT-PASSWORD-REQUIREME-0074, the high threshold is over 30 business days and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-PASSWORD-REQUIREME-0074"
+    ],
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0074"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PRIVILEGED-ACCESS--0084?",
+    "ground_truth_answer": "For IT-PRIVILEGED-ACCESS--0084, the high threshold is customer-facing commitment and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-PRIVILEGED-ACCESS--0084"
+    ],
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0084"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-LAPTOP-REQUESTS-0085?",
+    "ground_truth_answer": "For IT-LAPTOP-REQUESTS-0085, the high threshold is customer-facing commitment and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-LAPTOP-REQUESTS-0085"
+    ],
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0085"
+    ],
+    "query_type": "threshold_table"
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PASSWORD-REQUIREME-0088?",
+    "ground_truth_answer": "For IT-PASSWORD-REQUIREME-0088, the high threshold is restricted data and the rule is: cross-functional review required.",
+    "relevant_doc_ids": [
+      "IT-PASSWORD-REQUIREME-0088"
+    ],
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0088"
+    ],
+    "query_type": "threshold_table"
+  }
+]

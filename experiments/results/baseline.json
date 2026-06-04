@@ -5,1287 +5,1274 @@
     "embedding_model": "text-embedding-3-small",
     "k": 5,
     "search_type": "vector",
-    "collection_name": "parts_baseline"
+    "collection_name": "policy_baseline"
   },
   "metrics": {
-    "recall_at_5": 0.28,
+    "recall_at_5": 0.92,
     "faithfulness": null,
     "answer_relevance": null,
-    "avg_latency_ms": 2096
+    "avg_latency_ms": 5483
   },
   "per_query_results": [
     {
-      "query": "What is the pressure rating of VLV-1494?",
-      "query_type": "single_attribute_lookup",
+      "query": "For SEC-PRODUCTION-SYSTEM--018, what approval is required?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "VLV-1494"
+        "SEC-PRODUCTION-SYSTEM--018"
       ],
       "retrieved_skus": [
-        "PMP-1268",
-        "ELE-1386",
-        "PMP-1382",
-        "ELE-2374",
-        "VLV-1342"
+        "SEC-PRODUCTION-SYSTEM--018",
+        "SEC-PRODUCTION-SYSTEM--006",
+        "IT-BYOD-015",
+        "IT-MOBILE-DEVICE-MANA-011",
+        "PROC-SOFTWARE-PROCUREME-019"
       ],
       "retrieved_scores": [
-        0.579,
-        0.5747,
-        0.5721,
-        0.5691,
-        0.5662
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The pressure rating of VLV-1494 is Class 150.",
-      "latency_ms": 4476
-    },
-    {
-      "query": "What is the temperature range of PMP-2104?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "PMP-2104"
-      ],
-      "retrieved_skus": [
-        "ELE-2374",
-        "PLB-1578",
-        "HVC-1422",
-        "ELE-2526",
-        "ELE-1158"
-      ],
-      "retrieved_scores": [
-        0.4158,
-        0.4131,
-        0.4082,
-        0.4076,
-        0.4049
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The temperature range of PMP-2104 is -40\u00b0F to 300\u00b0F.",
-      "latency_ms": 1425
-    },
-    {
-      "query": "What is the material of VLV-1836?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "VLV-1836"
-      ],
-      "retrieved_skus": [
-        "HVC-1650",
-        "HVC-1878",
-        "HVC-2410",
-        "VLV-1380",
-        "VLV-1000"
-      ],
-      "retrieved_scores": [
-        0.4211,
-        0.4163,
-        0.4097,
-        0.4085,
-        0.406
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The material of VLV-1836 is 316 stainless steel.",
-      "latency_ms": 1651
-    },
-    {
-      "query": "What is the connection type of PLB-2528?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "PLB-2528"
-      ],
-      "retrieved_skus": [
-        "PLB-2262",
-        "ELE-1880",
-        "PLB-2528",
-        "PLB-1502",
-        "PLB-2490"
-      ],
-      "retrieved_scores": [
-        0.4269,
-        0.4162,
-        0.4129,
-        0.4085,
-        0.4083
+        0.6467,
+        0.6153,
+        0.6075,
+        0.5679,
+        0.5622
       ],
       "recall_at_5": 1,
       "answer": "I don't have that information.",
-      "ground_truth_answer": "The connection type of PLB-2528 is plain end.",
-      "latency_ms": 1345
+      "ground_truth_answer": "For SEC-PRODUCTION-SYSTEM--018, the approval is required is: Site Security Lead.",
+      "latency_ms": 16156
     },
     {
-      "query": "What is the size of HVC-1992?",
-      "query_type": "single_attribute_lookup",
+      "query": "For IT-LAPTOP-REQUESTS-025, what standard limit or threshold?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "HVC-1992"
+        "IT-LAPTOP-REQUESTS-025"
       ],
       "retrieved_skus": [
-        "HVC-1992",
-        "HVC-2410",
-        "HVC-1612",
-        "HVC-1650",
-        "HVC-1878"
+        "IT-LAPTOP-REQUESTS-001",
+        "IT-LAPTOP-REQUESTS-025",
+        "IT-LAPTOP-REQUESTS-013",
+        "IT-ADMIN-PRIVILEGES-009",
+        "IT-VPN-ACCESS-005"
       ],
       "retrieved_scores": [
-        0.4133,
-        0.4127,
-        0.4054,
-        0.4013,
-        0.3997
-      ],
-      "recall_at_5": 1,
-      "answer": "The size of SKU HVC-1992 is 6 inches.",
-      "ground_truth_answer": "The size of HVC-1992 is 6 inch.",
-      "latency_ms": 1261
-    },
-    {
-      "query": "What is the flow rate of VLV-2026?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "VLV-2026"
-      ],
-      "retrieved_skus": [
-        "VLV-1190",
-        "PMP-2256",
-        "VLV-1228",
-        "VLV-1000",
-        "VLV-1570"
-      ],
-      "retrieved_scores": [
-        0.5258,
-        0.5168,
-        0.5157,
-        0.5094,
-        0.506
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The flow rate of VLV-2026 is Not specified.",
-      "latency_ms": 1961
-    },
-    {
-      "query": "What is the lead time of VLV-1342?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "VLV-1342"
-      ],
-      "retrieved_skus": [
-        "VLV-1874",
-        "VLV-1912",
-        "PMP-1382",
-        "VLV-2064",
-        "PMP-1306"
-      ],
-      "retrieved_scores": [
-        0.4913,
-        0.4832,
-        0.481,
-        0.4793,
-        0.4716
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The lead time of VLV-1342 is 3-5 business days.",
-      "latency_ms": 1576
-    },
-    {
-      "query": "What is the minimum order quantity of HVC-1726?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "HVC-1726"
-      ],
-      "retrieved_skus": [
-        "VLV-1760",
-        "PMP-1230",
-        "PMP-1344",
-        "PMP-1078",
-        "PMP-1192"
-      ],
-      "retrieved_scores": [
-        0.5633,
-        0.5552,
-        0.5403,
-        0.5258,
-        0.5174
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The minimum order quantity of HVC-1726 is 12 units.",
-      "latency_ms": 3994
-    },
-    {
-      "query": "What is the certifications of ELE-1766?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "ELE-1766"
-      ],
-      "retrieved_skus": [
-        "PMP-1078",
-        "PMP-1192",
-        "VLV-2254",
-        "PMP-1154",
-        "PMP-1040"
-      ],
-      "retrieved_scores": [
-        0.4032,
-        0.3913,
-        0.3817,
-        0.3779,
-        0.3743
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The certifications of ELE-1766 is NEMA 4X, CSA.",
-      "latency_ms": 1843
-    },
-    {
-      "query": "What is the product category of ELE-1994?",
-      "query_type": "single_attribute_lookup",
-      "relevant_skus": [
-        "ELE-1994"
-      ],
-      "retrieved_skus": [
-        "ELE-1994",
-        "ELE-1918",
-        "ELE-2108",
-        "ELE-1196",
-        "VLV-2140"
-      ],
-      "retrieved_scores": [
-        0.4607,
-        0.4354,
-        0.432,
-        0.4309,
-        0.43
-      ],
-      "recall_at_5": 1,
-      "answer": "The product category of ELE-1994 is electrical.",
-      "ground_truth_answer": "The product category of ELE-1994 is electrical.",
-      "latency_ms": 1569
-    },
-    {
-      "query": "Which valve products are API 6D certified and made from carbon steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "VLV-1798"
-      ],
-      "retrieved_skus": [
-        "VLV-2330",
-        "VLV-2102",
-        "VLV-2254",
-        "VLV-1190",
-        "VLV-1570"
-      ],
-      "retrieved_scores": [
-        0.609,
-        0.5926,
-        0.5662,
-        0.5618,
-        0.56
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: VLV-1798.",
-      "latency_ms": 1504
-    },
-    {
-      "query": "Which pump products are CSA certified and made from duplex stainless steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "PMP-1420",
-        "PMP-1686",
-        "PMP-1838",
-        "PMP-2294"
-      ],
-      "retrieved_skus": [
-        "PMP-1078",
-        "PMP-1800",
-        "PMP-1306",
-        "PMP-1838",
-        "PMP-1306"
-      ],
-      "retrieved_scores": [
-        0.6206,
-        0.6161,
-        0.6135,
-        0.5981,
-        0.5951
+        0.5836,
+        0.5533,
+        0.5214,
+        0.4855,
+        0.4852
       ],
       "recall_at_5": 1,
       "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: PMP-1420, PMP-1686, PMP-1838, PMP-2294.",
-      "latency_ms": 1534
+      "ground_truth_answer": "For IT-LAPTOP-REQUESTS-025, the standard limit or threshold is: 90 days maximum.",
+      "latency_ms": 12354
     },
     {
-      "query": "Which hvac products are AMCA certified and made from copper tube aluminum fin?",
-      "query_type": "multi_attribute",
+      "query": "For HR-WORKPLACE-ACCOMMOD-009, what submission or review deadline?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "HVC-1194",
-        "HVC-1536",
-        "HVC-1688",
-        "HVC-2068",
-        "HVC-2524"
+        "HR-WORKPLACE-ACCOMMOD-009"
       ],
       "retrieved_skus": [
-        "HVC-1422",
-        "HVC-2068",
-        "HVC-1194",
-        "HVC-1726",
-        "HVC-1232"
+        "HR-REMOTE-WORK-017",
+        "HR-PERFORMANCE-REVIEW-019",
+        "HR-PERFORMANCE-REVIEW-019",
+        "HR-WORKPLACE-ACCOMMOD-009",
+        "HR-WORKPLACE-ACCOMMOD-009"
       ],
       "retrieved_scores": [
-        0.6718,
-        0.6447,
-        0.6426,
-        0.6377,
-        0.6357
+        0.6356,
+        0.6352,
+        0.5997,
+        0.5831,
+        0.5763
       ],
       "recall_at_5": 1,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: HVC-1194, HVC-1536, HVC-1688, HVC-2068, HVC-2524.",
-      "latency_ms": 1628
+      "answer": "The submission or review deadline for HR-WORKPLACE-ACCOMMOD-009 is within 24 hours. (Document ID: HR-WORKPLACE-ACCOMMOD-009)",
+      "ground_truth_answer": "For HR-WORKPLACE-ACCOMMOD-009, the submission or review deadline is: within 24 hours.",
+      "latency_ms": 4625
     },
     {
-      "query": "Which electrical products are made from galvanized steel and use NEMA enclosure hubs connections?",
-      "query_type": "multi_attribute",
+      "query": "For LEG-GIFTS-AND-ENTERTAI-002, what eligibility rule?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "ELE-1500",
-        "ELE-2260"
+        "LEG-GIFTS-AND-ENTERTAI-002"
       ],
       "retrieved_skus": [
-        "ELE-1500",
-        "ELE-2184",
-        "ELE-2602",
-        "ELE-2412",
-        "ELE-2260"
-      ],
-      "retrieved_scores": [
-        0.5951,
-        0.5794,
-        0.579,
-        0.578,
-        0.5688
-      ],
-      "recall_at_5": 1,
-      "answer": "The products made from galvanized steel and use NEMA enclosure hubs connections are:\n\n1. Contractor-grade cable tray - SKU: ELE-1500\n2. Product with pressure rating and other specifications - SKU: ELE-2260",
-      "ground_truth_answer": "Matching SKUs: ELE-1500, ELE-2260.",
-      "latency_ms": 2059
-    },
-    {
-      "query": "Which plumbing products are made from 304 stainless steel and use flanged connections?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "PLB-1464",
-        "PLB-1540"
-      ],
-      "retrieved_skus": [
-        "PLB-1540",
-        "PLB-1464",
-        "PLB-1312",
-        "PLB-2414",
-        "PLB-1540"
-      ],
-      "retrieved_scores": [
-        0.5908,
-        0.588,
-        0.5876,
-        0.5794,
-        0.5757
-      ],
-      "recall_at_5": 1,
-      "answer": "The plumbing products made from 304 stainless steel and use flanged connections are:\n\n1. 4 inch 304 Stainless Steel Pipe Coupling Series B (SKU: PLB-1540)\n2. 8 inch 304 Stainless Steel Repair Clamp Series C (SKU: PLB-1464)",
-      "ground_truth_answer": "Matching SKUs: PLB-1464, PLB-1540.",
-      "latency_ms": 2913
-    },
-    {
-      "query": "Which valve products are ATEX certified and made from carbon steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "VLV-1114",
-        "VLV-1494"
-      ],
-      "retrieved_skus": [
-        "VLV-1114",
-        "VLV-1494",
-        "VLV-1950",
-        "VLV-2254",
-        "VLV-1798"
-      ],
-      "retrieved_scores": [
-        0.5655,
-        0.5445,
-        0.5363,
-        0.5285,
-        0.5258
-      ],
-      "recall_at_5": 1,
-      "answer": "The valve products that are ATEX certified and made from carbon steel are:\n\n1. [SKU: VLV-1114]\n2. [SKU: VLV-1494]",
-      "ground_truth_answer": "Matching SKUs: VLV-1114, VLV-1494.",
-      "latency_ms": 1663
-    },
-    {
-      "query": "Which pump products are CE certified and made from 316 stainless steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "PMP-2370"
-      ],
-      "retrieved_skus": [
-        "PMP-1458",
-        "PMP-1344",
-        "PMP-2408",
-        "PMP-2446",
-        "PMP-1496"
-      ],
-      "retrieved_scores": [
-        0.6229,
-        0.6128,
-        0.612,
-        0.612,
-        0.5943
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: PMP-2370.",
-      "latency_ms": 1568
-    },
-    {
-      "query": "Which hvac products are ASHRAE 62.1 compliant certified and made from polymer blade?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "HVC-1384",
-        "HVC-1878"
-      ],
-      "retrieved_skus": [
-        "HVC-1878",
-        "HVC-1574",
-        "HVC-1384",
-        "HVC-1954",
-        "HVC-1384"
-      ],
-      "retrieved_scores": [
-        0.5986,
-        0.5828,
-        0.5642,
-        0.5286,
-        0.5179
-      ],
-      "recall_at_5": 1,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: HVC-1384, HVC-1878.",
-      "latency_ms": 1332
-    },
-    {
-      "query": "Which electrical products are RoHS certified and made from zinc-plated steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "ELE-1196",
-        "ELE-1614",
-        "ELE-1652",
-        "ELE-1690"
-      ],
-      "retrieved_skus": [
-        "ELE-1158",
-        "ELE-1880",
-        "ELE-1196",
-        "ELE-2602",
-        "ELE-1652"
-      ],
-      "retrieved_scores": [
-        0.4556,
-        0.4484,
-        0.4466,
-        0.4428,
-        0.4359
-      ],
-      "recall_at_5": 1,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Matching SKUs: ELE-1196, ELE-1614, ELE-1652, ELE-1690.",
-      "latency_ms": 1434
-    },
-    {
-      "query": "Which plumbing products are FM Approved certified and made from 304 stainless steel?",
-      "query_type": "multi_attribute",
-      "relevant_skus": [
-        "PLB-1312",
-        "PLB-1502",
-        "PLB-1540",
-        "PLB-2224",
-        "PLB-2452",
-        "PLB-2528"
-      ],
-      "retrieved_skus": [
-        "PLB-1540",
-        "PLB-1312",
-        "PLB-1312",
-        "PLB-1464",
-        "PLB-2528"
-      ],
-      "retrieved_scores": [
-        0.5535,
-        0.5521,
-        0.539,
-        0.5352,
-        0.5341
-      ],
-      "recall_at_5": 1,
-      "answer": "The following plumbing products are FM Approved certified and made from 304 stainless steel:\n\n1. SKU: PLB-1540\n2. SKU: PLB-1312\n3. SKU: PLB-2528",
-      "ground_truth_answer": "Matching SKUs: PLB-1312, PLB-1502, PLB-1540, PLB-2224, PLB-2452, PLB-2528.",
-      "latency_ms": 1976
-    },
-    {
-      "query": "Is VLV-2178 compatible with ISO 5211 actuator pad?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "VLV-2178"
-      ],
-      "retrieved_skus": [
-        "VLV-1000",
-        "VLV-1076",
-        "VLV-1760",
-        "VLV-1950",
-        "VLV-2292"
-      ],
-      "retrieved_scores": [
-        0.5754,
-        0.5708,
-        0.3756,
-        0.3711,
-        0.3668
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. VLV-2178 lists compatibility with ISO 5211 actuator pad.",
-      "latency_ms": 1607
-    },
-    {
-      "query": "Is HVC-2258 compatible with grooved pipe systems?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "HVC-2258"
-      ],
-      "retrieved_skus": [
-        "VLV-2102",
-        "VLV-1342",
-        "ELE-1234",
-        "HVC-2410",
-        "HVC-1612"
-      ],
-      "retrieved_scores": [
-        0.5238,
-        0.5213,
-        0.4859,
-        0.484,
-        0.4832
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. HVC-2258 lists compatibility with grooved pipe systems.",
-      "latency_ms": 1143
-    },
-    {
-      "query": "Is PLB-2604 compatible with ANSI Class 150 flanges?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "PLB-2604"
-      ],
-      "retrieved_skus": [
-        "VLV-1038",
-        "PMP-1268",
-        "VLV-2140",
-        "PMP-1382",
-        "PLB-2642"
+        "LEG-GIFTS-AND-ENTERTAI-002",
+        "LEG-GIFTS-AND-ENTERTAI-014",
+        "LEG-GIFTS-AND-ENTERTAI-014",
+        "LEG-GIFTS-AND-ENTERTAI-002",
+        "LEG-GIFTS-AND-ENTERTAI-014"
       ],
       "retrieved_scores": [
         0.5875,
-        0.5814,
-        0.5768,
-        0.5768,
-        0.5749
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. PLB-2604 lists compatibility with ANSI Class 150 flanges.",
-      "latency_ms": 2638
-    },
-    {
-      "query": "Is VLV-1836 compatible with BACnet MS/TP controllers?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "VLV-1836"
-      ],
-      "retrieved_skus": [
-        "VLV-1836",
-        "ELE-2298",
-        "ELE-1158",
-        "ELE-1728",
-        "HVC-1498"
-      ],
-      "retrieved_scores": [
-        0.6074,
-        0.4806,
-        0.4747,
-        0.4708,
-        0.4685
+        0.5804,
+        0.5114,
+        0.4825,
+        0.4807
       ],
       "recall_at_5": 1,
-      "answer": "Yes, VLV-1836 is compatible with BACnet MS/TP controllers. [SKU: VLV-1836]",
-      "ground_truth_answer": "Yes. VLV-1836 lists compatibility with BACnet MS/TP controllers.",
-      "latency_ms": 1460
-    },
-    {
-      "query": "Is ELE-2336 compatible with ANSI Class 150 flanges?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "ELE-2336"
-      ],
-      "retrieved_skus": [
-        "ELE-1120",
-        "ELE-1956",
-        "VLV-2140",
-        "ELE-2564",
-        "PMP-1914"
-      ],
-      "retrieved_scores": [
-        0.6192,
-        0.5918,
-        0.5762,
-        0.576,
-        0.5691
-      ],
-      "recall_at_5": 0,
       "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. ELE-2336 lists compatibility with ANSI Class 150 flanges.",
-      "latency_ms": 1323
+      "ground_truth_answer": "For LEG-GIFTS-AND-ENTERTAI-002, the eligibility rule is: Full-time employees are eligible after their start date..",
+      "latency_ms": 4713
     },
     {
-      "query": "Is HVC-1688 compatible with NPT threaded systems?",
-      "query_type": "compatibility",
+      "query": "For HR-BEREAVEMENT-LEAVE-004, what exception rule?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "HVC-1688"
+        "HR-BEREAVEMENT-LEAVE-004"
       ],
       "retrieved_skus": [
-        "VLV-1038",
-        "VLV-1988",
-        "ELE-2108",
-        "ELE-1272",
-        "VLV-1342"
+        "HR-SICK-LEAVE-014",
+        "HR-BEREAVEMENT-LEAVE-004",
+        "HR-SICK-LEAVE-014",
+        "HR-PARENTAL-LEAVE-003",
+        "HR-SICK-LEAVE-002"
       ],
       "retrieved_scores": [
-        0.5189,
-        0.5171,
-        0.4894,
-        0.4704,
-        0.4668
+        0.7502,
+        0.6708,
+        0.652,
+        0.6282,
+        0.6282
       ],
-      "recall_at_5": 0,
+      "recall_at_5": 1,
       "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. HVC-1688 lists compatibility with NPT threaded systems.",
-      "latency_ms": 1422
+      "ground_truth_answer": "For HR-BEREAVEMENT-LEAVE-004, the exception rule is: See Notes for exception handling..",
+      "latency_ms": 6148
     },
     {
-      "query": "Is PMP-1078 compatible with NSF potable water service?",
-      "query_type": "compatibility",
+      "query": "For FIN-TRAVEL-REIMBURSEME-025, what effective date?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "PMP-1078"
+        "FIN-TRAVEL-REIMBURSEME-025"
       ],
       "retrieved_skus": [
-        "VLV-2026",
-        "VLV-1152",
-        "PMP-1610",
-        "PLB-2452",
-        "ELE-2412"
+        "FIN-TRAVEL-REIMBURSEME-013",
+        "FIN-TRAVEL-REIMBURSEME-025",
+        "FIN-MILEAGE-REIMBURSEM-021",
+        "FIN-CONFERENCE-REIMBUR-018",
+        "FIN-TRAVEL-REIMBURSEME-001"
       ],
       "retrieved_scores": [
-        0.5769,
-        0.5421,
-        0.5244,
-        0.5167,
-        0.5156
+        0.6477,
+        0.6406,
+        0.5879,
+        0.566,
+        0.5642
       ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. PMP-1078 lists compatibility with NSF potable water service.",
-      "latency_ms": 1242
+      "recall_at_5": 1,
+      "answer": "The effective date for FIN-TRAVEL-REIMBURSEME-025 is 2025-07-01. (Document ID: FIN-TRAVEL-REIMBURSEME-025)",
+      "ground_truth_answer": "For FIN-TRAVEL-REIMBURSEME-025, the effective date is: 2025-07-01.",
+      "latency_ms": 2423
     },
     {
-      "query": "Is VLV-2330 compatible with grooved pipe systems?",
-      "query_type": "compatibility",
+      "query": "For PROC-SOLE-SOURCE-JUSTIF-003, what last reviewed date?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "VLV-2330"
+        "PROC-SOLE-SOURCE-JUSTIF-003"
       ],
       "retrieved_skus": [
-        "VLV-2102",
-        "VLV-1342",
-        "ELE-1234",
-        "VLV-1760",
-        "PMP-1724"
+        "PROC-SOLE-SOURCE-JUSTIF-003",
+        "PROC-SOLE-SOURCE-JUSTIF-015",
+        "PROC-SUPPLIER-RISK-REVI-008",
+        "PROC-SUPPLIER-RISK-REVI-020",
+        "ENG-CODE-REVIEW-018"
       ],
       "retrieved_scores": [
-        0.5194,
-        0.5056,
-        0.4916,
-        0.4853,
-        0.484
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. VLV-2330 lists compatibility with grooved pipe systems.",
-      "latency_ms": 1217
-    },
-    {
-      "query": "Is HVC-1080 compatible with ANSI Class 300 flanges?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "HVC-1080"
-      ],
-      "retrieved_skus": [
-        "VLV-1038",
-        "PMP-1268",
-        "PMP-1078",
-        "ELE-1234",
-        "PMP-1914"
-      ],
-      "retrieved_scores": [
-        0.5543,
-        0.5494,
-        0.5474,
-        0.5406,
-        0.5373
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. HVC-1080 lists compatibility with ANSI Class 300 flanges.",
-      "latency_ms": 2972
-    },
-    {
-      "query": "Is PLB-2186 compatible with ANSI Class 300 flanges?",
-      "query_type": "compatibility",
-      "relevant_skus": [
-        "PLB-2186"
-      ],
-      "retrieved_skus": [
-        "PMP-1078",
-        "VLV-2444",
-        "PLB-2642",
-        "VLV-2140",
-        "ELE-1234"
-      ],
-      "retrieved_scores": [
-        0.5667,
-        0.5628,
-        0.5621,
-        0.5587,
-        0.5526
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Yes. PLB-2186 lists compatibility with ANSI Class 300 flanges.",
-      "latency_ms": 1489
-    },
-    {
-      "query": "What is the MOQ for HVC-2372 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "HVC-2372"
-      ],
-      "retrieved_skus": [
-        "VLV-1760",
-        "PMP-1344",
-        "PMP-1230",
-        "PMP-1154",
-        "VLV-1304"
-      ],
-      "retrieved_scores": [
-        0.5423,
-        0.5296,
-        0.5283,
-        0.5135,
-        0.4936
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 1 unit. Pricing is $1686.32 for 1-9 units, $1551.41 for 10-49 units, and $1416.51 for 50+ units.",
-      "latency_ms": 1477
-    },
-    {
-      "query": "What is the MOQ for VLV-1988 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "VLV-1988"
-      ],
-      "retrieved_skus": [
-        "PMP-1230",
-        "PMP-1344",
-        "VLV-1760",
-        "PMP-1040",
-        "PMP-1154"
-      ],
-      "retrieved_scores": [
-        0.5383,
-        0.5279,
-        0.5169,
-        0.4891,
-        0.4888
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 12 units. Pricing is $369.51 for 1-9 units, $339.95 for 10-49 units, and $310.39 for 50+ units.",
-      "latency_ms": 1666
-    },
-    {
-      "query": "What is the MOQ for VLV-1418 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "VLV-1418"
-      ],
-      "retrieved_skus": [
-        "PMP-1344",
-        "PMP-1230",
-        "VLV-1760",
-        "VLV-1912",
-        "VLV-2064"
-      ],
-      "retrieved_scores": [
-        0.5493,
-        0.544,
-        0.536,
-        0.4973,
-        0.4944
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 24 units. Pricing is $1587.7 for 1-9 units, $1460.68 for 10-49 units, and $1333.67 for 50+ units.",
-      "latency_ms": 1307
-    },
-    {
-      "query": "What is the MOQ for VLV-1874 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "VLV-1874"
-      ],
-      "retrieved_skus": [
-        "PMP-1230",
-        "PMP-1344",
-        "VLV-1760",
-        "PMP-1040",
-        "PMP-1154"
-      ],
-      "retrieved_scores": [
-        0.5394,
-        0.5384,
-        0.5268,
-        0.4926,
-        0.4759
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 6 units. Pricing is $1732.45 for 1-9 units, $1593.86 for 10-49 units, and $1455.26 for 50+ units.",
-      "latency_ms": 1423
-    },
-    {
-      "query": "What is the MOQ for PLB-1540 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "PLB-1540"
-      ],
-      "retrieved_skus": [
-        "PMP-1344",
-        "VLV-1760",
-        "PMP-1230",
-        "VLV-2064",
-        "VLV-2140"
-      ],
-      "retrieved_scores": [
-        0.5217,
-        0.5094,
-        0.5071,
-        0.4999,
-        0.4998
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 4 units. Pricing is $239.59 for 1-9 units, $220.42 for 10-49 units, and $201.26 for 50+ units.",
-      "latency_ms": 1107
-    },
-    {
-      "query": "What is the MOQ for VLV-2368 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "VLV-2368"
-      ],
-      "retrieved_skus": [
-        "PMP-1230",
-        "PMP-1344",
-        "VLV-1760",
-        "PMP-1154",
-        "PMP-1040"
-      ],
-      "retrieved_scores": [
-        0.5615,
-        0.556,
-        0.5544,
+        0.6382,
+        0.6109,
+        0.5413,
         0.5227,
-        0.5163
+        0.521
       ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 2 units. Pricing is $196.8 for 1-9 units, $181.06 for 10-49 units, and $165.32 for 50+ units.",
-      "latency_ms": 1461
+      "recall_at_5": 1,
+      "answer": "The last reviewed date for PROC-SOLE-SOURCE-JUSTIF-003 is 2025-03-15. [Document ID: PROC-SOLE-SOURCE-JUSTIF-003]",
+      "ground_truth_answer": "For PROC-SOLE-SOURCE-JUSTIF-003, the last reviewed date is: 2025-03-15.",
+      "latency_ms": 3427
     },
     {
-      "query": "What is the MOQ for VLV-2216 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
+      "query": "For SALES-QBR-MATERIALS-006, what department owner?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "VLV-2216"
+        "SALES-QBR-MATERIALS-006"
       ],
       "retrieved_skus": [
-        "VLV-1760",
-        "PMP-1230",
-        "PMP-1344",
-        "PMP-1040",
-        "PMP-1154"
+        "SALES-QBR-MATERIALS-006",
+        "SALES-QBR-MATERIALS-006",
+        "PROC-PURCHASE-REQUESTS-014",
+        "PROC-PURCHASE-REQUESTS-014",
+        "SALES-QBR-MATERIALS-006"
       ],
       "retrieved_scores": [
-        0.5366,
-        0.5358,
-        0.535,
-        0.5012,
-        0.4983
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 1 unit. Pricing is $269.39 for 1-9 units, $247.84 for 10-49 units, and $226.29 for 50+ units.",
-      "latency_ms": 1435
-    },
-    {
-      "query": "What is the MOQ for VLV-1190 and what is the bulk pricing?",
-      "query_type": "pricing_logistics",
-      "relevant_skus": [
-        "VLV-1190"
-      ],
-      "retrieved_skus": [
-        "PMP-1230",
-        "PMP-1344",
-        "VLV-1760",
-        "VLV-2064",
-        "PMP-1154"
-      ],
-      "retrieved_scores": [
-        0.5291,
-        0.5223,
-        0.5219,
-        0.4868,
-        0.4829
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "MOQ is 6 units. Pricing is $2156.61 for 1-9 units, $1984.08 for 10-49 units, and $1811.56 for 50+ units.",
-      "latency_ms": 1429
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1000?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1000"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2406",
-        "VLV-2216",
-        "VLV-1190",
-        "VLV-2330"
-      ],
-      "retrieved_scores": [
-        0.4819,
-        0.4654,
-        0.4637,
-        0.4584,
-        0.4556
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1000 is: must be paired only with ISO 5211 actuator pad; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1254
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1038?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1038"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2406",
-        "VLV-2216",
-        "VLV-2254",
-        "VLV-2330"
-      ],
-      "retrieved_scores": [
-        0.5019,
+        0.7129,
+        0.5198,
+        0.4906,
         0.4904,
-        0.4863,
-        0.4809,
-        0.4756
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1038 is: must be paired only with NPT threaded systems; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1138
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1076?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1076"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2406",
-        "VLV-2216",
-        "VLV-2254",
-        "VLV-2330"
-      ],
-      "retrieved_scores": [
-        0.5109,
-        0.496,
-        0.4892,
-        0.4858,
-        0.4801
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1076 is: must be paired only with ISO 5211 actuator pad; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1247
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1114?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1114"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2216",
-        "VLV-1190",
-        "VLV-2406",
-        "VLV-2330"
-      ],
-      "retrieved_scores": [
-        0.4778,
-        0.4771,
-        0.4676,
-        0.466,
-        0.464
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1114 is: must be paired only with ANSI Class 300; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 21956
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1152?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1152"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2216",
-        "VLV-1190",
-        "VLV-2406",
-        "VLV-2254"
-      ],
-      "retrieved_scores": [
-        0.4786,
-        0.4714,
-        0.4667,
-        0.4662,
-        0.4585
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1152 is: must be paired only with NSF potable-water lines; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1479
-    },
-    {
-      "query": "What is the critical compatibility constraint for VLV-1190?",
-      "query_type": "buried_info",
-      "relevant_skus": [
-        "VLV-1190"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2216",
-        "VLV-2406",
-        "VLV-2330",
-        "VLV-1190"
-      ],
-      "retrieved_scores": [
-        0.4653,
-        0.46,
-        0.458,
-        0.453,
-        0.4507
+        0.4886
       ],
       "recall_at_5": 1,
-      "answer": "The critical compatibility constraint for SKU VLV-1190 is that it must be paired only with ANSI Class 300 and do not substitute field-drilled adapters. This constraint supersedes the Compatibility field above.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1190 is: must be paired only with ANSI Class 300; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1959
+      "answer": "The department owner for SALES-QBR-MATERIALS-006 is Sales & Customer Success. (Document ID: SALES-QBR-MATERIALS-006)",
+      "ground_truth_answer": "For SALES-QBR-MATERIALS-006, the department owner is: Sales & Customer Success.",
+      "latency_ms": 5323
     },
     {
-      "query": "What is the critical compatibility constraint for VLV-1228?",
-      "query_type": "buried_info",
+      "query": "For LEG-NDA-PROCESS-001, what region?",
+      "query_type": "single_policy_lookup",
       "relevant_skus": [
-        "VLV-1228"
+        "LEG-NDA-PROCESS-001"
       ],
       "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2216",
-        "VLV-2406",
-        "VLV-2254",
-        "VLV-1190"
+        "LEG-NDA-PROCESS-013",
+        "LEG-NDA-PROCESS-025",
+        "LEG-NDA-PROCESS-001",
+        "LEG-DATA-PROCESSING-AD-011",
+        "LEG-DATA-PROCESSING-AD-023"
       ],
       "retrieved_scores": [
-        0.4861,
+        0.5809,
+        0.5738,
+        0.5437,
+        0.5379,
+        0.5138
+      ],
+      "recall_at_5": 1,
+      "answer": "The region for LEG-NDA-PROCESS-001 is Global. (Document ID: LEG-NDA-PROCESS-001)",
+      "ground_truth_answer": "For LEG-NDA-PROCESS-001, the region is: Global.",
+      "latency_ms": 4581
+    },
+    {
+      "query": "For IT-MOBILE-DEVICE-MANA-023, what audience?",
+      "query_type": "single_policy_lookup",
+      "relevant_skus": [
+        "IT-MOBILE-DEVICE-MANA-023"
+      ],
+      "retrieved_skus": [
+        "IT-MOBILE-DEVICE-MANA-011",
+        "IT-MOBILE-DEVICE-MANA-023",
+        "IT-MOBILE-DEVICE-MANA-023",
+        "IT-MOBILE-DEVICE-MANA-011",
+        "IT-MOBILE-DEVICE-MANA-011"
+      ],
+      "retrieved_scores": [
+        0.6537,
+        0.6374,
+        0.4852,
+        0.4835,
+        0.4648
+      ],
+      "recall_at_5": 1,
+      "answer": "The audience for IT-MOBILE-DEVICE-MANA-023 is all employees. (Document ID: IT-MOBILE-DEVICE-MANA-023)",
+      "ground_truth_answer": "For IT-MOBILE-DEVICE-MANA-023, the audience is: all employees.",
+      "latency_ms": 5264
+    },
+    {
+      "query": "Which Human Resources documents apply to finance approvers in UK?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "HR-WORKPLACE-ACCOMMOD-021"
+      ],
+      "retrieved_skus": [
+        "SEC-ACCESS-REVIEWS-017",
+        "HR-REMOTE-WORK-005",
+        "FIN-INVOICE-APPROVAL-017",
+        "HR-PROMOTION-PROCESS-008",
+        "IT-CONTRACTOR-ACCOUNT-010"
+      ],
+      "retrieved_scores": [
+        0.5601,
+        0.5583,
+        0.5488,
+        0.5464,
+        0.5404
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: HR-WORKPLACE-ACCOMMOD-021.",
+      "latency_ms": 4341
+    },
+    {
+      "query": "Which Information Technology documents apply to contractors in APAC?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "IT-VPN-ACCESS-005"
+      ],
+      "retrieved_skus": [
+        "IT-CONTRACTOR-ACCOUNT-022",
+        "IT-CONTRACTOR-ACCOUNT-010",
+        "IT-CONTRACTOR-ACCOUNT-010",
+        "IT-MOBILE-DEVICE-MANA-023",
+        "IT-VPN-ACCESS-005"
+      ],
+      "retrieved_scores": [
+        0.6151,
+        0.5826,
+        0.5598,
+        0.5367,
+        0.5326
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: IT-VPN-ACCESS-005.",
+      "latency_ms": 4582
+    },
+    {
+      "query": "Which Finance documents apply to engineering staff in UK?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "FIN-HOME-OFFICE-STIPEN-004"
+      ],
+      "retrieved_skus": [
+        "FIN-HOME-OFFICE-STIPEN-004",
+        "FIN-HOME-OFFICE-STIPEN-016",
+        "ENG-INCIDENT-POSTMORTE-015",
+        "PROC-THREE-QUOTE-RULE-009",
+        "FIN-EXPENSE-AUDITS-024"
+      ],
+      "retrieved_scores": [
+        0.5809,
+        0.537,
+        0.5196,
+        0.507,
+        0.5063
+      ],
+      "recall_at_5": 1,
+      "answer": "The finance document that applies to engineering staff in the UK is the \"Home Office Stipend Procedure\" with Document ID: FIN-HOME-OFFICE-STIPEN-004. \n\n(Reference: Document ID: FIN-HOME-OFFICE-STIPEN-004)",
+      "ground_truth_answer": "Relevant documents: FIN-HOME-OFFICE-STIPEN-004.",
+      "latency_ms": 2253
+    },
+    {
+      "query": "Which Legal & Compliance documents apply to people managers in California?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "LEG-NDA-PROCESS-013"
+      ],
+      "retrieved_skus": [
+        "LEG-CONFLICTS-OF-INTER-015",
+        "HR-PARENTAL-LEAVE-003",
+        "HR-PERFORMANCE-REVIEW-019",
+        "HR-PAID-TIME-OFF-013",
+        "HR-PERFORMANCE-REVIEW-019"
+      ],
+      "retrieved_scores": [
+        0.5806,
+        0.5449,
+        0.5436,
+        0.5365,
+        0.5365
+      ],
+      "recall_at_5": 0,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: LEG-NDA-PROCESS-013.",
+      "latency_ms": 4986
+    },
+    {
+      "query": "Which Security documents apply to engineering staff in Remote?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "SEC-SENSITIVE-AREA-ACC-012"
+      ],
+      "retrieved_skus": [
+        "HR-REMOTE-WORK-005",
+        "SEC-SENSITIVE-AREA-ACC-012",
+        "SEC-PRODUCTION-SYSTEM--018",
+        "IT-EMERGENCY-ACCESS-024",
+        "IT-EMERGENCY-ACCESS-012"
+      ],
+      "retrieved_scores": [
+        0.6069,
+        0.5986,
+        0.5895,
+        0.5862,
+        0.5853
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: SEC-SENSITIVE-AREA-ACC-012.",
+      "latency_ms": 7128
+    },
+    {
+      "query": "Which Procurement documents apply to executives in Canada?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "PROC-PURCHASE-REQUESTS-002",
+        "PROC-SERVICES-ENGAGEMEN-012"
+      ],
+      "retrieved_skus": [
+        "PROC-SERVICES-ENGAGEMEN-012",
+        "PROC-PURCHASE-REQUESTS-002",
+        "PROC-VENDOR-ONBOARDING-016",
+        "PROC-SOFTWARE-PROCUREME-007",
+        "PROC-EMERGENCY-PURCHASI-006"
+      ],
+      "retrieved_scores": [
+        0.5856,
+        0.5854,
+        0.5529,
+        0.5438,
+        0.5365
+      ],
+      "recall_at_5": 1,
+      "answer": "The Procurement documents that apply to executives in Canada are:\n\n1. Services Engagement Guidance (Document ID: PROC-SERVICES-ENGAGEMEN-012)\n2. Purchase Requests Standard (Document ID: PROC-PURCHASE-REQUESTS-002)\n\nBoth documents list executives in Canada as part of their audience.",
+      "ground_truth_answer": "Relevant documents: PROC-PURCHASE-REQUESTS-002, PROC-SERVICES-ENGAGEMEN-012.",
+      "latency_ms": 9664
+    },
+    {
+      "query": "Which Facilities documents apply to full-time employees in California?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "FAC-EMERGENCY-PROCEDUR-008",
+        "FAC-CONFERENCE-ROOMS-014"
+      ],
+      "retrieved_skus": [
+        "HR-PAID-TIME-OFF-013",
+        "HR-PARENTAL-LEAVE-003",
+        "FAC-AFTER-HOURS-HVAC-005",
+        "FAC-EMERGENCY-PROCEDUR-008",
+        "FAC-CONFERENCE-ROOMS-014"
+      ],
+      "retrieved_scores": [
+        0.5569,
+        0.5515,
+        0.5498,
+        0.5491,
+        0.5323
+      ],
+      "recall_at_5": 1,
+      "answer": "The Facilities documents that apply to full-time employees in California are:\n\n1. Emergency Procedures Guidance (Document ID: FAC-EMERGENCY-PROCEDUR-008)\n2. Conference Rooms Guidance (Document ID: FAC-CONFERENCE-ROOMS-014)\n\nBoth documents list full-time employees in their audience and are relevant for the California region.",
+      "ground_truth_answer": "Relevant documents: FAC-EMERGENCY-PROCEDUR-008, FAC-CONFERENCE-ROOMS-014.",
+      "latency_ms": 5503
+    },
+    {
+      "query": "Which Engineering & Product documents apply to new hires in US?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "ENG-AI-TOOL-USAGE-020"
+      ],
+      "retrieved_skus": [
+        "ENG-DESIGN-DOCS-009",
+        "ENG-AI-TOOL-USAGE-020",
+        "ENG-PRODUCTION-DEPLOYS-002",
+        "ENG-INCIDENT-POSTMORTE-003",
+        "ENG-DESIGN-DOCS-009"
+      ],
+      "retrieved_scores": [
+        0.5503,
+        0.5384,
+        0.5108,
+        0.5009,
+        0.4966
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: ENG-AI-TOOL-USAGE-020.",
+      "latency_ms": 5356
+    },
+    {
+      "query": "Which Sales & Customer Success documents apply to people managers in Canada?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "SALES-SUPPORT-ESCALATION-005",
+        "SALES-COMPETITIVE-CLAIMS-009"
+      ],
+      "retrieved_skus": [
+        "SALES-SUPPORT-ESCALATION-005",
+        "HR-RELOCATION-ASSISTA-018",
+        "SALES-COMPETITIVE-CLAIMS-009",
+        "SALES-CUSTOMER-REFERENCE-002",
+        "SALES-PILOT-PROGRAMS-010"
+      ],
+      "retrieved_scores": [
+        0.5648,
+        0.5487,
+        0.5371,
+        0.5246,
+        0.5229
+      ],
+      "recall_at_5": 1,
+      "answer": "The Sales & Customer Success documents that apply to people managers in Canada are:\n\n1. Support Escalations Standard (Document ID: SALES-SUPPORT-ESCALATION-005).\n2. Competitive Claims Procedure (Document ID: SALES-COMPETITIVE-CLAIMS-009).",
+      "ground_truth_answer": "Relevant documents: SALES-SUPPORT-ESCALATION-005, SALES-COMPETITIVE-CLAIMS-009.",
+      "latency_ms": 5539
+    },
+    {
+      "query": "Which Data Governance & Privacy documents apply to sales staff in California?",
+      "query_type": "multi_condition_eligibility",
+      "relevant_skus": [
+        "DATA-RETENTION-SCHEDULE-004"
+      ],
+      "retrieved_skus": [
+        "DATA-CUSTOMER-DATA-ACCE-003",
+        "DATA-RETENTION-SCHEDULE-004",
+        "HR-WORKPLACE-ACCOMMOD-009",
+        "LEG-GOVERNMENT-CUSTOME-007",
+        "DATA-TRAINING-DATA-USE-009"
+      ],
+      "retrieved_scores": [
+        0.5698,
+        0.5696,
+        0.5551,
+        0.5459,
+        0.5381
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Relevant documents: DATA-RETENTION-SCHEDULE-004.",
+      "latency_ms": 13206
+    },
+    {
+      "query": "Is there any special exception for paid time off under Paid Time Off Workflow?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-PAID-TIME-OFF-001"
+      ],
+      "retrieved_skus": [
+        "HR-PAID-TIME-OFF-001",
+        "HR-PAID-TIME-OFF-025",
+        "HR-INTERN-ELIGIBILITY-011",
+        "HR-PAID-TIME-OFF-025",
+        "HR-INTERN-ELIGIBILITY-011"
+      ],
+      "retrieved_scores": [
+        0.7042,
+        0.6245,
+        0.6212,
+        0.5993,
+        0.5961
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception appears in the Notes field.",
+      "latency_ms": 3091
+    },
+    {
+      "query": "Is there any special exception for sick leave under Sick Leave Policy?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-SICK-LEAVE-002"
+      ],
+      "retrieved_skus": [
+        "HR-SICK-LEAVE-026",
+        "HR-SICK-LEAVE-002",
+        "HR-SICK-LEAVE-026",
+        "HR-SICK-LEAVE-014",
+        "HR-MANAGER-CHECK-INS-012"
+      ],
+      "retrieved_scores": [
+        0.6345,
+        0.616,
+        0.6083,
+        0.595,
+        0.5675
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception appears in the Notes field.",
+      "latency_ms": 10834
+    },
+    {
+      "query": "Is there any special exception for parental leave under Parental Leave FAQ?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-PARENTAL-LEAVE-003"
+      ],
+      "retrieved_skus": [
+        "HR-PARENTAL-LEAVE-003",
+        "HR-PAID-TIME-OFF-013",
+        "HR-PARENTAL-LEAVE-027",
+        "HR-PARENTAL-LEAVE-027",
+        "HR-PAID-TIME-OFF-013"
+      ],
+      "retrieved_scores": [
+        0.6585,
+        0.6254,
+        0.5964,
+        0.5788,
+        0.5762
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval. This exception appears in the Notes field.",
+      "latency_ms": 11835
+    },
+    {
+      "query": "Is there any special exception for bereavement leave under Bereavement Leave Workflow?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-BEREAVEMENT-LEAVE-004"
+      ],
+      "retrieved_skus": [
+        "HR-BEREAVEMENT-LEAVE-004",
+        "HR-SICK-LEAVE-014",
+        "HR-SICK-LEAVE-014",
+        "HR-BEREAVEMENT-LEAVE-028",
+        "HR-BEREAVEMENT-LEAVE-028"
+      ],
+      "retrieved_scores": [
+        0.7001,
+        0.6711,
+        0.6686,
+        0.6452,
+        0.6282
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception appears in the Notes field.",
+      "latency_ms": 10634
+    },
+    {
+      "query": "Is there any special exception for remote work under Remote Work Procedure?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-REMOTE-WORK-005"
+      ],
+      "retrieved_skus": [
+        "HR-REMOTE-WORK-005",
+        "HR-REMOTE-WORK-029",
+        "HR-PARENTAL-LEAVE-015",
+        "HR-REMOTE-WORK-029",
+        "HR-PARENTAL-LEAVE-015"
+      ],
+      "retrieved_scores": [
+        0.6624,
+        0.6303,
+        0.6098,
+        0.6069,
+        0.5528
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception appears in the Notes field.",
+      "latency_ms": 11678
+    },
+    {
+      "query": "Is there any special exception for relocation assistance under Relocation Assistance Policy?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-RELOCATION-ASSISTA-006"
+      ],
+      "retrieved_skus": [
+        "HR-RELOCATION-ASSISTA-030",
+        "HR-RELOCATION-ASSISTA-006",
+        "HR-RELOCATION-ASSISTA-030",
+        "HR-BEREAVEMENT-LEAVE-016",
+        "HR-BEREAVEMENT-LEAVE-016"
+      ],
+      "retrieved_scores": [
+        0.7046,
+        0.6664,
+        0.6584,
+        0.6458,
+        0.6099
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: expenses submitted after the normal deadline may be reimbursed if the delay was caused by hospitalization, jury duty, or system outage. This exception appears in the Notes field.",
+      "latency_ms": 3944
+    },
+    {
+      "query": "Is there any special exception for performance reviews under Performance Reviews Standard?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-PERFORMANCE-REVIEW-007"
+      ],
+      "retrieved_skus": [
+        "HR-PERFORMANCE-REVIEW-007",
+        "HR-REMOTE-WORK-017",
+        "HR-REMOTE-WORK-017",
+        "HR-REMOTE-WORK-017",
+        "HR-PERFORMANCE-REVIEW-007"
+      ],
+      "retrieved_scores": [
+        0.6406,
+        0.6113,
+        0.5809,
+        0.5186,
+        0.5143
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: expenses submitted after the normal deadline may be reimbursed if the delay was caused by hospitalization, jury duty, or system outage. This exception appears in the Notes field.",
+      "latency_ms": 3610
+    },
+    {
+      "query": "Is there any special exception for promotion process under Promotion Process Standard?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-PROMOTION-PROCESS-008"
+      ],
+      "retrieved_skus": [
+        "HR-PROMOTION-PROCESS-008",
+        "HR-RELOCATION-ASSISTA-018",
+        "HR-RELOCATION-ASSISTA-018",
+        "HR-PROMOTION-PROCESS-020",
+        "HR-PROMOTION-PROCESS-008"
+      ],
+      "retrieved_scores": [
+        0.658,
+        0.6515,
+        0.6009,
+        0.5763,
+        0.5571
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days. This exception appears in the Notes field.",
+      "latency_ms": 2361
+    },
+    {
+      "query": "Is there any special exception for workplace accommodations under Workplace Accommodations Workflow?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-WORKPLACE-ACCOMMOD-009"
+      ],
+      "retrieved_skus": [
+        "HR-WORKPLACE-ACCOMMOD-009",
+        "HR-WORKPLACE-ACCOMMOD-021",
+        "HR-PERFORMANCE-REVIEW-019",
+        "HR-WORKPLACE-ACCOMMOD-021",
+        "HR-WORKPLACE-ACCOMMOD-009"
+      ],
+      "retrieved_scores": [
+        0.7162,
+        0.6426,
+        0.6394,
+        0.6184,
+        0.5778
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Yes. Exception: customer data may be used in a masked demo only after Privacy Office approval and written customer consent. This exception appears in the Notes field.",
+      "latency_ms": 1945
+    },
+    {
+      "query": "Is there any special exception for employee conduct under Employee Conduct Standard?",
+      "query_type": "exception_buried_info",
+      "relevant_skus": [
+        "HR-EMPLOYEE-CONDUCT-010"
+      ],
+      "retrieved_skus": [
+        "HR-EMPLOYEE-CONDUCT-022",
+        "HR-EMPLOYEE-CONDUCT-010",
+        "HR-EMPLOYEE-CONDUCT-022",
+        "HR-PROMOTION-PROCESS-020",
+        "HR-PROMOTION-PROCESS-020"
+      ],
+      "retrieved_scores": [
+        0.6555,
+        0.6515,
+        0.5969,
+        0.5836,
+        0.5129
+      ],
+      "recall_at_5": 1,
+      "answer": "Yes, exceptions to the employee conduct must be documented with approval from the policy owner. (Document ID: HR-EMPLOYEE-CONDUCT-022)",
+      "ground_truth_answer": "Yes. Exception: a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage. This exception appears in the Notes field.",
+      "latency_ms": 2556
+    },
+    {
+      "query": "Who approves requests for vendor contracts and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "LEG-VENDOR-CONTRACTS-017"
+      ],
+      "retrieved_skus": [
+        "LEG-VENDOR-CONTRACTS-005",
+        "LEG-VENDOR-CONTRACTS-017",
+        "LEG-VENDOR-CONTRACTS-005",
+        "LEG-VENDOR-CONTRACTS-017",
+        "IT-BYOD-015"
+      ],
+      "retrieved_scores": [
+        0.6017,
+        0.5818,
+        0.5767,
+        0.5738,
+        0.5683
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Compliance Officer approves requests for vendor contracts. Submission/review deadline: within 10 business days.",
+      "latency_ms": 3767
+    },
+    {
+      "query": "Who approves requests for late expenses and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "FIN-LATE-EXPENSES-008"
+      ],
+      "retrieved_skus": [
+        "FIN-LATE-EXPENSES-008",
+        "FIN-LATE-EXPENSES-020",
+        "FIN-LATE-EXPENSES-008",
+        "FIN-LATE-EXPENSES-020",
+        "LEG-GIFTS-AND-ENTERTAI-002"
+      ],
+      "retrieved_scores": [
+        0.6697,
+        0.6318,
+        0.5421,
+        0.5337,
+        0.5238
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Controller approves requests for late expenses. Submission/review deadline: before work begins.",
+      "latency_ms": 4541
+    },
+    {
+      "query": "Who approves requests for ai tool usage and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "ENG-AI-TOOL-USAGE-008"
+      ],
+      "retrieved_skus": [
+        "ENG-AI-TOOL-USAGE-020",
+        "ENG-AI-TOOL-USAGE-008",
+        "ENG-AI-TOOL-USAGE-020",
+        "ENG-AI-TOOL-USAGE-008",
+        "ENG-AI-TOOL-USAGE-020"
+      ],
+      "retrieved_scores": [
+        0.6115,
+        0.5944,
+        0.5731,
+        0.5602,
+        0.557
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Engineering Manager approves requests for ai tool usage. Submission/review deadline: within 24 hours.",
+      "latency_ms": 3553
+    },
+    {
+      "query": "Who approves requests for anti-bribery and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "LEG-ANTI-BRIBERY-009"
+      ],
+      "retrieved_skus": [
+        "LEG-ANTI-BRIBERY-021",
+        "LEG-ANTI-BRIBERY-009",
+        "LEG-ANTI-BRIBERY-021",
+        "LEG-ANTI-BRIBERY-009",
+        "IT-BYOD-015"
+      ],
+      "retrieved_scores": [
+        0.5934,
+        0.5808,
+        0.539,
+        0.5302,
+        0.4988
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "General Counsel approves requests for anti-bribery. Submission/review deadline: within 5 business days.",
+      "latency_ms": 1888
+    },
+    {
+      "query": "Who approves requests for customer entertainment and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "FIN-CUSTOMER-ENTERTAIN-011"
+      ],
+      "retrieved_skus": [
+        "FIN-CUSTOMER-ENTERTAIN-011",
+        "FIN-CUSTOMER-ENTERTAIN-023",
+        "FIN-CUSTOMER-ENTERTAIN-023",
+        "FIN-CUSTOMER-ENTERTAIN-023",
+        "LEG-GIFTS-AND-ENTERTAI-014"
+      ],
+      "retrieved_scores": [
+        0.6188,
+        0.6115,
+        0.6089,
+        0.5415,
+        0.5337
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Manager approves requests for customer entertainment. Submission/review deadline: within 30 days.",
+      "latency_ms": 2615
+    },
+    {
+      "query": "Who approves requests for emergency access and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "IT-EMERGENCY-ACCESS-024"
+      ],
+      "retrieved_skus": [
+        "IT-EMERGENCY-ACCESS-024",
+        "SEC-ACCESS-REVIEWS-017",
+        "SEC-LOST-BADGE-001",
+        "IT-VPN-ACCESS-005",
+        "IT-EMERGENCY-ACCESS-024"
+      ],
+      "retrieved_scores": [
+        0.6345,
+        0.627,
+        0.6217,
+        0.6134,
+        0.6129
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "IT Service Desk approves requests for emergency access. Submission/review deadline: within 5 business days.",
+      "latency_ms": 2603
+    },
+    {
+      "query": "Who approves requests for lost badge and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "SEC-LOST-BADGE-001"
+      ],
+      "retrieved_skus": [
+        "SEC-LOST-BADGE-013",
+        "SEC-LOST-BADGE-001",
+        "SEC-LOST-BADGE-001",
+        "SEC-LOST-BADGE-013",
+        "SEC-LOST-BADGE-001"
+      ],
+      "retrieved_scores": [
+        0.5808,
+        0.5497,
+        0.5459,
+        0.5459,
+        0.5183
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Site Security Lead approves requests for lost badge. Submission/review deadline: within 24 hours.",
+      "latency_ms": 3434
+    },
+    {
+      "query": "Who approves requests for procurement reconciliation and when should they be submitted?",
+      "query_type": "approval_workflow",
+      "relevant_skus": [
+        "FIN-PROCUREMENT-RECONC-010"
+      ],
+      "retrieved_skus": [
+        "FIN-PROCUREMENT-RECONC-010",
+        "FIN-PROCUREMENT-RECONC-022",
+        "FIN-PROCUREMENT-RECONC-010",
+        "FIN-PROCUREMENT-RECONC-022",
+        "FIN-PROCUREMENT-RECONC-010"
+      ],
+      "retrieved_scores": [
+        0.6774,
+        0.6511,
+        0.6103,
+        0.5745,
+        0.5558
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Controller approves requests for procurement reconciliation. Submission/review deadline: within 5 business days.",
+      "latency_ms": 6556
+    },
+    {
+      "query": "For Password Requirements Workflow, should I follow the older limit in the body or the formal policy details?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "IT-PASSWORD-REQUIREME-016"
+      ],
+      "retrieved_skus": [
+        "IT-PASSWORD-REQUIREME-016",
+        "IT-PASSWORD-REQUIREME-004",
+        "IT-PASSWORD-REQUIREME-016",
+        "IT-PASSWORD-REQUIREME-004",
+        "IT-SLACK-RETENTION-020"
+      ],
+      "retrieved_scores": [
+        0.6419,
+        0.6182,
+        0.6042,
+        0.5962,
+        0.575
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Follow the formal Policy Details section for IT-PASSWORD-REQUIREME-016. The controlled limit/threshold is 10 business days; the Notes field says the body and policy details conflict.",
+      "latency_ms": 2390
+    },
+    {
+      "query": "For VPN Access Workflow, should I follow the older limit in the body or the formal policy details?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "IT-VPN-ACCESS-017"
+      ],
+      "retrieved_skus": [
+        "IT-VPN-ACCESS-017",
+        "IT-VPN-ACCESS-017",
+        "IT-VPN-ACCESS-005",
+        "IT-VPN-ACCESS-005",
+        "IT-SLACK-RETENTION-020"
+      ],
+      "retrieved_scores": [
+        0.6033,
+        0.5978,
+        0.5783,
+        0.572,
+        0.5382
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Follow the formal Policy Details section for IT-VPN-ACCESS-017. The controlled limit/threshold is 10 business days; the Notes field says the body and policy details conflict.",
+      "latency_ms": 3781
+    },
+    {
+      "query": "For Software Approval Procedure, should I follow the older limit in the body or the formal policy details?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "IT-SOFTWARE-APPROVAL-018"
+      ],
+      "retrieved_skus": [
+        "IT-SOFTWARE-APPROVAL-006",
+        "IT-SOFTWARE-APPROVAL-018",
+        "IT-SLACK-RETENTION-008",
+        "IT-SLACK-RETENTION-020",
+        "IT-PASSWORD-REQUIREME-016"
+      ],
+      "retrieved_scores": [
+        0.6233,
+        0.6163,
+        0.6157,
+        0.6131,
+        0.6131
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Follow the formal Policy Details section for IT-SOFTWARE-APPROVAL-018. The controlled limit/threshold is $500 without director approval; the Notes field says the body and policy details conflict.",
+      "latency_ms": 1726
+    },
+    {
+      "query": "For GitHub Access Workflow, should I follow the older limit in the body or the formal policy details?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "IT-GITHUB-ACCESS-019"
+      ],
+      "retrieved_skus": [
+        "IT-GITHUB-ACCESS-019",
+        "IT-GITHUB-ACCESS-007",
+        "IT-GITHUB-ACCESS-019",
+        "IT-GITHUB-ACCESS-007",
+        "IT-SLACK-RETENTION-020"
+      ],
+      "retrieved_scores": [
+        0.6153,
+        0.6042,
+        0.5687,
+        0.5403,
+        0.5295
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Follow the formal Policy Details section for IT-GITHUB-ACCESS-019. The controlled limit/threshold is $500 without director approval; the Notes field says the body and policy details conflict.",
+      "latency_ms": 1546
+    },
+    {
+      "query": "For Slack Retention Guidance, should I follow the older limit in the body or the formal policy details?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "IT-SLACK-RETENTION-020"
+      ],
+      "retrieved_skus": [
+        "IT-SLACK-RETENTION-020",
+        "IT-SLACK-RETENTION-008",
+        "IT-SLACK-RETENTION-008",
+        "IT-SLACK-RETENTION-020",
+        "IT-SLACK-RETENTION-020"
+      ],
+      "retrieved_scores": [
+        0.6587,
+        0.6437,
+        0.6416,
+        0.5899,
+        0.5793
+      ],
+      "recall_at_5": 1,
+      "answer": "You should follow the formal Policy Details section, as it is the controlled source. (Document ID: IT-SLACK-RETENTION-020)",
+      "ground_truth_answer": "Follow the formal Policy Details section for IT-SLACK-RETENTION-020. The controlled limit/threshold is 10 business days; the Notes field says the body and policy details conflict.",
+      "latency_ms": 8506
+    },
+    {
+      "query": "Which policy should I use for paid time off in New York: HR-PAID-TIME-OFF-001 or HR-INTERN-ELIGIBILITY-011?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "HR-PAID-TIME-OFF-001",
+        "HR-INTERN-ELIGIBILITY-011"
+      ],
+      "retrieved_skus": [
+        "HR-INTERN-ELIGIBILITY-011",
+        "HR-PAID-TIME-OFF-001",
+        "HR-PAID-TIME-OFF-025",
+        "HR-PAID-TIME-OFF-013",
+        "HR-PAID-TIME-OFF-025"
+      ],
+      "retrieved_scores": [
+        0.7371,
+        0.68,
+        0.6374,
+        0.6227,
+        0.6005
+      ],
+      "recall_at_5": 1,
+      "answer": "You should use the policy HR-INTERN-ELIGIBILITY-011 for paid time off in New York. \n\nDocument ID: HR-INTERN-ELIGIBILITY-011",
+      "ground_truth_answer": "Use HR-INTERN-ELIGIBILITY-011 for New York because it is the regional addendum. Compare it with HR-PAID-TIME-OFF-001 because thresholds/effective dates may differ: HR-INTERN-ELIGIBILITY-011 threshold is 60 calendar days; HR-PAID-TIME-OFF-001 threshold is $75 per day.",
+      "latency_ms": 9941
+    },
+    {
+      "query": "Which policy should I use for sick leave in New York: HR-SICK-LEAVE-002 or HR-MANAGER-CHECK-INS-012?",
+      "query_type": "conflict_recency",
+      "relevant_skus": [
+        "HR-SICK-LEAVE-002",
+        "HR-MANAGER-CHECK-INS-012"
+      ],
+      "retrieved_skus": [
+        "HR-SICK-LEAVE-002",
+        "HR-MANAGER-CHECK-INS-012",
+        "HR-MANAGER-CHECK-INS-012",
+        "HR-SICK-LEAVE-014",
+        "HR-SICK-LEAVE-026"
+      ],
+      "retrieved_scores": [
+        0.7132,
+        0.6902,
+        0.6164,
+        0.6097,
+        0.5988
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "Use HR-MANAGER-CHECK-INS-012 for New York because it is the regional addendum. Compare it with HR-SICK-LEAVE-002 because thresholds/effective dates may differ: HR-MANAGER-CHECK-INS-012 threshold is regional HR approval required; HR-SICK-LEAVE-002 threshold is $150 per transaction.",
+      "latency_ms": 2874
+    },
+    {
+      "query": "Compare the global and regional guidance for parental leave; what changed?",
+      "query_type": "cross_document_synthesis",
+      "relevant_skus": [
+        "HR-PARENTAL-LEAVE-003",
+        "HR-PAID-TIME-OFF-013"
+      ],
+      "retrieved_skus": [
+        "HR-PARENTAL-LEAVE-027",
+        "HR-PARENTAL-LEAVE-015",
+        "HR-PARENTAL-LEAVE-027",
+        "HR-PARENTAL-LEAVE-003",
+        "HR-PAID-TIME-OFF-013"
+      ],
+      "retrieved_scores": [
+        0.6218,
+        0.5683,
+        0.5578,
+        0.5537,
+        0.5355
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "HR-PARENTAL-LEAVE-003 is the related/base policy and HR-PAID-TIME-OFF-013 is the regional addendum for California. The addendum changes the threshold to $1,000 without director approval while the base policy lists $150 per transaction.",
+      "latency_ms": 6396
+    },
+    {
+      "query": "Compare the global and regional guidance for bereavement leave; what changed?",
+      "query_type": "cross_document_synthesis",
+      "relevant_skus": [
+        "HR-BEREAVEMENT-LEAVE-004",
+        "HR-SICK-LEAVE-014"
+      ],
+      "retrieved_skus": [
+        "HR-BEREAVEMENT-LEAVE-028",
+        "HR-BEREAVEMENT-LEAVE-028",
+        "HR-SICK-LEAVE-014",
+        "HR-SICK-LEAVE-014",
+        "HR-BEREAVEMENT-LEAVE-004"
+      ],
+      "retrieved_scores": [
+        0.6468,
+        0.6049,
+        0.5861,
+        0.5786,
+        0.576
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "HR-BEREAVEMENT-LEAVE-004 is the related/base policy and HR-SICK-LEAVE-014 is the regional addendum for New York. The addendum changes the threshold to 15 business days while the base policy lists $75 per day.",
+      "latency_ms": 8281
+    },
+    {
+      "query": "Compare the global and regional guidance for remote work; what changed?",
+      "query_type": "cross_document_synthesis",
+      "relevant_skus": [
+        "HR-REMOTE-WORK-005",
+        "HR-PARENTAL-LEAVE-015"
+      ],
+      "retrieved_skus": [
+        "HR-REMOTE-WORK-029",
+        "HR-REMOTE-WORK-029",
+        "HR-PARENTAL-LEAVE-015",
+        "HR-REMOTE-WORK-005",
+        "HR-PARENTAL-LEAVE-015"
+      ],
+      "retrieved_scores": [
+        0.6431,
+        0.6128,
+        0.5886,
+        0.5603,
+        0.5586
+      ],
+      "recall_at_5": 1,
+      "answer": "I don't have that information.",
+      "ground_truth_answer": "HR-REMOTE-WORK-005 is the related/base policy and HR-PARENTAL-LEAVE-015 is the regional addendum for EU. The addendum changes the threshold to $1,000 without director approval while the base policy lists 90 days maximum.",
+      "latency_ms": 4269
+    },
+    {
+      "query": "Can a contractor get system access, and what security approval should I check?",
+      "query_type": "cross_document_synthesis",
+      "relevant_skus": [
+        "IT-VPN-ACCESS-005",
+        "SEC-VISITOR-ACCESS-002"
+      ],
+      "retrieved_skus": [
+        "IT-CONTRACTOR-ACCOUNT-010",
+        "IT-CONTRACTOR-ACCOUNT-010",
+        "IT-CONTRACTOR-ACCOUNT-010",
+        "IT-VPN-ACCESS-017",
+        "IT-MOBILE-DEVICE-MANA-023"
+      ],
+      "retrieved_scores": [
+        0.5548,
+        0.5473,
+        0.5309,
+        0.5291,
+        0.5244
+      ],
+      "recall_at_5": 0,
+      "answer": "Yes, a contractor can get system access if the statement of work explicitly includes this activity. The security approval required is from IT Security. (Document ID: IT-CONTRACTOR-ACCOUNT-010)",
+      "ground_truth_answer": "Use IT-VPN-ACCESS-005 for the IT account/access rule: Interns and temporary workers require sponsor approval before using this process. Approval is IT Security. Also check SEC-VISITOR-ACCESS-002 for the Security access rule, where approval is Security Operations.",
+      "latency_ms": 3017
+    },
+    {
+      "query": "If I take a customer to dinner, which finance and compliance rules should I retrieve?",
+      "query_type": "cross_document_synthesis",
+      "relevant_skus": [
+        "FIN-TRAVEL-REIMBURSEME-001",
+        "LEG-GIFTS-AND-ENTERTAI-002"
+      ],
+      "retrieved_skus": [
+        "FIN-CUSTOMER-ENTERTAIN-011",
+        "FIN-CUSTOMER-ENTERTAIN-023",
+        "FIN-CUSTOMER-ENTERTAIN-011",
+        "FIN-MEAL-EXPENSES-002",
+        "DATA-DATA-CLASSIFICATIO-001"
+      ],
+      "retrieved_scores": [
+        0.5212,
+        0.516,
+        0.4837,
         0.4811,
-        0.4808,
-        0.4728,
-        0.4679
+        0.4782
       ],
       "recall_at_5": 0,
       "answer": "I don't have that information.",
-      "ground_truth_answer": "The critical compatibility constraint for VLV-1228 is: must be paired only with UL wet-location installations; do not substitute field-drilled adapters. This information is in the Notes field, not the main Compatibility field.",
-      "latency_ms": 1236
-    },
-    {
-      "query": "Compare VLV-1000 and VLV-1380. What spec differences matter for deduplication?",
-      "query_type": "ambiguous_hard",
-      "relevant_skus": [
-        "VLV-1000",
-        "VLV-1380"
-      ],
-      "retrieved_skus": [
-        "VLV-2140",
-        "VLV-2368",
-        "VLV-2330",
-        "VLV-2482",
-        "VLV-2254"
-      ],
-      "retrieved_scores": [
-        0.344,
-        0.3369,
-        0.3321,
-        0.3279,
-        0.3244
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Temperature range: VLV-1000 has -40\u00b0F to 300\u00b0F, while VLV-1380 has 32\u00b0F to 180\u00b0F; Flow rate: VLV-1000 has 85 GPM, while VLV-1380 has 120 GPM.",
-      "latency_ms": 2283
-    },
-    {
-      "query": "Compare VLV-1038 and VLV-1418. What spec differences matter for deduplication?",
-      "query_type": "ambiguous_hard",
-      "relevant_skus": [
-        "VLV-1038",
-        "VLV-1418"
-      ],
-      "retrieved_skus": [
-        "VLV-2140",
-        "VLV-2368",
-        "VLV-2292",
-        "VLV-2482",
-        "VLV-2330"
-      ],
-      "retrieved_scores": [
-        0.363,
-        0.3603,
-        0.3524,
-        0.3505,
-        0.3495
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Pressure rating: VLV-1038 has Class 150, while VLV-1418 has 600 PSI; Temperature range: VLV-1038 has -40\u00b0F to 300\u00b0F, while VLV-1418 has 0\u00b0F to 200\u00b0F.",
-      "latency_ms": 1326
-    },
-    {
-      "query": "Compare VLV-1076 and VLV-1456. What spec differences matter for deduplication?",
-      "query_type": "ambiguous_hard",
-      "relevant_skus": [
-        "VLV-1076",
-        "VLV-1456"
-      ],
-      "retrieved_skus": [
-        "VLV-2368",
-        "VLV-2140",
-        "VLV-2330",
-        "VLV-2482",
-        "VLV-2292"
-      ],
-      "retrieved_scores": [
-        0.3732,
-        0.3696,
-        0.3694,
-        0.3594,
-        0.349
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "Temperature range: VLV-1076 has -10\u00b0F to 400\u00b0F, while VLV-1456 has 0\u00b0F to 200\u00b0F; Flow rate: VLV-1076 has 42 GPM, while VLV-1456 has 120 GPM.",
-      "latency_ms": 1457
-    },
-    {
-      "query": "Find products where certification status and compatibility wording could be confused for CSA.",
-      "query_type": "ambiguous_hard",
-      "relevant_skus": [
-        "PMP-1040",
-        "PMP-1230"
-      ],
-      "retrieved_skus": [
-        "VLV-2216",
-        "VLV-2254",
-        "VLV-2254",
-        "VLV-2330",
-        "VLV-2406"
-      ],
-      "retrieved_scores": [
-        0.5069,
-        0.4989,
-        0.496,
-        0.4935,
-        0.4932
-      ],
-      "recall_at_5": 0,
-      "answer": "I don't have that information.",
-      "ground_truth_answer": "PMP-1040 has no certifications listed, but its compatibility constraints reference CSA. Do not treat it as certified unless separate documentation is supplied. By contrast, PMP-1230 explicitly lists CSA.",
-      "latency_ms": 1496
-    },
-    {
-      "query": "For PMP-1230, should I trust the 600 PSI claim in the description or the formal pressure specification?",
-      "query_type": "ambiguous_hard",
-      "relevant_skus": [
-        "PMP-1230"
-      ],
-      "retrieved_skus": [
-        "PMP-1344",
-        "PMP-1230",
-        "PMP-1306",
-        "PMP-1268",
-        "PMP-1382"
-      ],
-      "retrieved_scores": [
-        0.5494,
-        0.5486,
-        0.5397,
-        0.5391,
-        0.5211
-      ],
-      "recall_at_5": 1,
-      "answer": "You should trust the formal pressure specification. The pressure rating for SKU: PMP-1230 is Class 150, not 600 PSI.",
-      "ground_truth_answer": "Trust the formal specification: PMP-1230 lists Class 150 in the Specifications section. The Notes field warns that the description and specifications do not fully agree.",
-      "latency_ms": 1423
+      "ground_truth_answer": "Retrieve FIN-TRAVEL-REIMBURSEME-001 for reimbursement/expense limits and LEG-GIFTS-AND-ENTERTAI-002 for gifts, entertainment, or customer-facing compliance approval. Finance threshold: production data prohibited unless approved; Legal/Compliance approval: General Counsel.",
+      "latency_ms": 2420
     }
   ]
 }

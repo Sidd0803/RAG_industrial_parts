@@ -8,6 +8,9 @@ from config import BASELINE_CONFIG, QDRANT_URL, QDRANT_API_KEY
 
 
 def retrieve(query: str, config: dict = BASELINE_CONFIG) -> list[dict]:
+    if not query.strip():
+        return []
+
     embedding = OpenAI().embeddings.create(
         model=config["embedding_model"],
         input=[query],
@@ -17,6 +20,7 @@ def retrieve(query: str, config: dict = BASELINE_CONFIG) -> list[dict]:
         collection_name=config["collection_name"],
         query=embedding,
         limit=config["retrieval_k"],
+        score_threshold=config["similarity_threshold"],
         with_payload=True,
     ).points
 

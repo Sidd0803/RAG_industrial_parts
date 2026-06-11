@@ -9,7 +9,8 @@
       {
         "sku": "FIN-MILEAGE-REIMBURSEM-0065",
         "anchor": "Standard Limit Or Threshold",
-        "value": "30 calendar days"
+        "value": "30 calendar days",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -23,7 +24,8 @@
       {
         "sku": "IT-LAPTOP-REQUESTS-0043",
         "anchor": "Standard Limit Or Threshold",
-        "value": "$2,500"
+        "value": "$2,500",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -37,7 +39,8 @@
       {
         "sku": "FIN-EXCHANGE-RATES-0021",
         "anchor": "Approval Required",
-        "value": "IT Security"
+        "value": "IT Security",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -51,7 +54,8 @@
       {
         "sku": "PROC-VENDOR-ONBOARDING-0046",
         "anchor": "Approval Required",
-        "value": "Privacy Office"
+        "value": "Privacy Office",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -65,7 +69,8 @@
       {
         "sku": "ENG-ARCHITECTURE-REVIE-0081",
         "anchor": "Standard Limit Or Threshold",
-        "value": "90 calendar days"
+        "value": "90 calendar days",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -79,7 +84,8 @@
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0016",
         "anchor": "Owner",
-        "value": "Supplier Risk Team"
+        "value": "Supplier Risk Team",
+        "source": "metadata_field"
       }
     ]
   },
@@ -93,7 +99,8 @@
       {
         "sku": "SALES-REFERENCE-CALL-APP-0026",
         "anchor": "Effective Date",
-        "value": "2026-03-08"
+        "value": "2026-03-08",
+        "source": "metadata_field"
       }
     ]
   },
@@ -107,7 +114,8 @@
       {
         "sku": "ENG-RELEASE-APPROVAL-0015",
         "anchor": "Approval Required",
-        "value": "Engineering Owner"
+        "value": "Engineering Owner",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -121,7 +129,8 @@
       {
         "sku": "FIN-LATE-EXPENSES-0036",
         "anchor": "System of Record",
-        "value": "Confluence"
+        "value": "Confluence",
+        "source": "metadata_field"
       }
     ]
   },
@@ -135,7 +144,8 @@
       {
         "sku": "PROC-PURCHASE-CARD-REST-0042",
         "anchor": "Standard Limit Or Threshold",
-        "value": "$75"
+        "value": "$75",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -149,7 +159,8 @@
       {
         "sku": "SEC-ACCESS-REVIEWS-0047",
         "anchor": "Standard Limit Or Threshold",
-        "value": "14 calendar days"
+        "value": "14 calendar days",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -163,7 +174,8 @@
       {
         "sku": "PROC-EMERGENCY-PURCHASI-0006",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       }
     ]
   },
@@ -177,7 +189,8 @@
       {
         "sku": "ENG-RELOCATION-ASSISTA-0094",
         "anchor": "Status",
-        "value": "current"
+        "value": "current",
+        "source": "metadata_field"
       }
     ]
   },
@@ -191,7 +204,8 @@
       {
         "sku": "SEC-VENDOR-REMOTE-ACCE-0068",
         "anchor": "Status",
-        "value": "draft"
+        "value": "draft",
+        "source": "metadata_field"
       }
     ]
   },
@@ -205,7 +219,8 @@
       {
         "sku": "DATA-DATA-DELETION-0061",
         "anchor": "System of Record",
-        "value": "Workday"
+        "value": "Workday",
+        "source": "metadata_field"
       }
     ]
   },
@@ -219,7 +234,8 @@
       {
         "sku": "DATA-CROSS-BORDER-TRANS-0038",
         "anchor": "Effective Date",
-        "value": "2025-04-17"
+        "value": "2025-04-17",
+        "source": "metadata_field"
       }
     ]
   },
@@ -233,7 +249,8 @@
       {
         "sku": "SALES-DISCOUNT-APPROVAL-0053",
         "anchor": "Owner",
-        "value": "Sales Owner"
+        "value": "Sales Owner",
+        "source": "metadata_field"
       }
     ]
   },
@@ -247,7 +264,8 @@
       {
         "sku": "DATA-CUSTOMER-DATA-ACCE-0031",
         "anchor": "Effective Date",
-        "value": "2026-04-26"
+        "value": "2026-04-26",
+        "source": "metadata_field"
       }
     ]
   },
@@ -261,7 +279,8 @@
       {
         "sku": "SEC-CAMERA-RESTRICTION-0093",
         "anchor": "System of Record",
-        "value": "Jira"
+        "value": "Jira",
+        "source": "metadata_field"
       }
     ]
   },
@@ -275,7 +294,8 @@
       {
         "sku": "DATA-ANALYTICS-EXPORTS-0034",
         "anchor": "Effective Date",
-        "value": "2026-03-29"
+        "value": "2026-03-29",
+        "source": "metadata_field"
       }
     ]
   },
@@ -289,7 +309,8 @@
       {
         "sku": "IT-VPN-ACCESS-0047",
         "anchor": "Approval Required",
-        "value": "Site Manager"
+        "value": "Site Manager",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -303,7 +324,8 @@
       {
         "sku": "IT-ENDPOINT-ENCRYPTIO-0069",
         "anchor": "Status",
-        "value": "draft"
+        "value": "draft",
+        "source": "metadata_field"
       }
     ]
   },
@@ -317,7 +339,8 @@
       {
         "sku": "HR-REMOTE-WORK-0019",
         "anchor": "Standard Limit Or Threshold",
-        "value": "$500"
+        "value": "$500",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -331,7 +354,8 @@
       {
         "sku": "SEC-CAMERA-RESTRICTION-0037",
         "anchor": "Standard Limit Or Threshold",
-        "value": "$500"
+        "value": "$500",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -345,7 +369,8 @@
       {
         "sku": "FAC-SICK-LEAVE-0005",
         "anchor": "Standard Limit Or Threshold",
-        "value": "60 calendar days"
+        "value": "60 calendar days",
+        "source": "policy_details_field"
       }
     ]
   },
@@ -360,22 +385,26 @@
       {
         "sku": "LEG-EXPORT-CONTROLS-0018",
         "anchor": "Topic",
-        "value": "Export Controls"
+        "value": "Export Controls",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-EXPORT-CONTROLS-0018",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       },
       {
         "sku": "LEG-EXPORT-CONTROLS-0032",
         "anchor": "Topic",
-        "value": "Export Controls"
+        "value": "Export Controls",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-EXPORT-CONTROLS-0032",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       }
     ]
   },
@@ -393,52 +422,62 @@
       {
         "sku": "LEG-DATA-PROCESSING-AD-0010",
         "anchor": "Topic",
-        "value": "Data Processing Addendum"
+        "value": "Data Processing Addendum",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0010",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0038",
         "anchor": "Topic",
-        "value": "Data Processing Addendum"
+        "value": "Data Processing Addendum",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0038",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0052",
         "anchor": "Topic",
-        "value": "Data Processing Addendum"
+        "value": "Data Processing Addendum",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0052",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0094",
         "anchor": "Topic",
-        "value": "Data Processing Addendum"
+        "value": "Data Processing Addendum",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0094",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0108",
         "anchor": "Topic",
-        "value": "Data Processing Addendum"
+        "value": "Data Processing Addendum",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-DATA-PROCESSING-AD-0108",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       }
     ]
   },
@@ -452,12 +491,14 @@
       {
         "sku": "IT-LEARNING-BUDGET-0098",
         "anchor": "Topic",
-        "value": "Learning Budget"
+        "value": "Learning Budget",
+        "source": "topic_field"
       },
       {
         "sku": "IT-LEARNING-BUDGET-0098",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       }
     ]
   },
@@ -471,12 +512,14 @@
       {
         "sku": "IT-PROMOTION-PROCESS-0086",
         "anchor": "Topic",
-        "value": "Promotion Process"
+        "value": "Promotion Process",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PROMOTION-PROCESS-0086",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       }
     ]
   },
@@ -490,12 +533,14 @@
       {
         "sku": "PROC-BYOD-0062",
         "anchor": "Topic",
-        "value": "BYOD"
+        "value": "BYOD",
+        "source": "topic_field"
       },
       {
         "sku": "PROC-BYOD-0062",
         "anchor": "Department",
-        "value": "Procurement"
+        "value": "Procurement",
+        "source": "department_field"
       }
     ]
   },
@@ -510,22 +555,26 @@
       {
         "sku": "SALES-CUSTOMER-RECORDING-0007",
         "anchor": "Topic",
-        "value": "Customer Recording"
+        "value": "Customer Recording",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-CUSTOMER-RECORDING-0007",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       },
       {
         "sku": "SALES-CUSTOMER-RECORDING-0020",
         "anchor": "Topic",
-        "value": "Customer Recording"
+        "value": "Customer Recording",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-CUSTOMER-RECORDING-0020",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       }
     ]
   },
@@ -539,12 +588,14 @@
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0058",
         "anchor": "Topic",
-        "value": "Gifts and Entertainment"
+        "value": "Gifts and Entertainment",
+        "source": "topic_field"
       },
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0058",
         "anchor": "Department",
-        "value": "Legal & Compliance"
+        "value": "Legal & Compliance",
+        "source": "department_field"
       }
     ]
   },
@@ -562,52 +613,62 @@
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0006",
         "anchor": "Topic",
-        "value": "Conference Reimbursement"
+        "value": "Conference Reimbursement",
+        "source": "topic_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0006",
         "anchor": "Department",
-        "value": "Finance"
+        "value": "Finance",
+        "source": "department_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0034",
         "anchor": "Topic",
-        "value": "Conference Reimbursement"
+        "value": "Conference Reimbursement",
+        "source": "topic_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0034",
         "anchor": "Department",
-        "value": "Finance"
+        "value": "Finance",
+        "source": "department_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0076",
         "anchor": "Topic",
-        "value": "Conference Reimbursement"
+        "value": "Conference Reimbursement",
+        "source": "topic_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0076",
         "anchor": "Department",
-        "value": "Finance"
+        "value": "Finance",
+        "source": "department_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0090",
         "anchor": "Topic",
-        "value": "Conference Reimbursement"
+        "value": "Conference Reimbursement",
+        "source": "topic_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0090",
         "anchor": "Department",
-        "value": "Finance"
+        "value": "Finance",
+        "source": "department_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0104",
         "anchor": "Topic",
-        "value": "Conference Reimbursement"
+        "value": "Conference Reimbursement",
+        "source": "topic_field"
       },
       {
         "sku": "FIN-CONFERENCE-REIMBUR-0104",
         "anchor": "Department",
-        "value": "Finance"
+        "value": "Finance",
+        "source": "department_field"
       }
     ]
   },
@@ -623,32 +684,38 @@
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0013",
         "anchor": "Topic",
-        "value": "Open Source Contributions"
+        "value": "Open Source Contributions",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0013",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       },
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0083",
         "anchor": "Topic",
-        "value": "Open Source Contributions"
+        "value": "Open Source Contributions",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0083",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       },
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0097",
         "anchor": "Topic",
-        "value": "Open Source Contributions"
+        "value": "Open Source Contributions",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-OPEN-SOURCE-CONTRI-0097",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       }
     ]
   },
@@ -663,22 +730,26 @@
       {
         "sku": "SEC-VENDOR-REMOTE-ACCE-0026",
         "anchor": "Topic",
-        "value": "Vendor Remote Access"
+        "value": "Vendor Remote Access",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-VENDOR-REMOTE-ACCE-0026",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-VENDOR-REMOTE-ACCE-0096",
         "anchor": "Topic",
-        "value": "Vendor Remote Access"
+        "value": "Vendor Remote Access",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-VENDOR-REMOTE-ACCE-0096",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       }
     ]
   },
@@ -694,32 +765,38 @@
       {
         "sku": "DATA-ANONYMIZATION-STAN-0012",
         "anchor": "Topic",
-        "value": "Anonymization Standards"
+        "value": "Anonymization Standards",
+        "source": "topic_field"
       },
       {
         "sku": "DATA-ANONYMIZATION-STAN-0012",
         "anchor": "Department",
-        "value": "Data Governance & Privacy"
+        "value": "Data Governance & Privacy",
+        "source": "department_field"
       },
       {
         "sku": "DATA-ANONYMIZATION-STAN-0026",
         "anchor": "Topic",
-        "value": "Anonymization Standards"
+        "value": "Anonymization Standards",
+        "source": "topic_field"
       },
       {
         "sku": "DATA-ANONYMIZATION-STAN-0026",
         "anchor": "Department",
-        "value": "Data Governance & Privacy"
+        "value": "Data Governance & Privacy",
+        "source": "department_field"
       },
       {
         "sku": "DATA-ANONYMIZATION-STAN-0054",
         "anchor": "Topic",
-        "value": "Anonymization Standards"
+        "value": "Anonymization Standards",
+        "source": "topic_field"
       },
       {
         "sku": "DATA-ANONYMIZATION-STAN-0054",
         "anchor": "Department",
-        "value": "Data Governance & Privacy"
+        "value": "Data Governance & Privacy",
+        "source": "department_field"
       }
     ]
   },
@@ -734,22 +811,26 @@
       {
         "sku": "FAC-MAILROOM-0021",
         "anchor": "Topic",
-        "value": "Mailroom"
+        "value": "Mailroom",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-MAILROOM-0021",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       },
       {
         "sku": "FAC-MAILROOM-0035",
         "anchor": "Topic",
-        "value": "Mailroom"
+        "value": "Mailroom",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-MAILROOM-0035",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       }
     ]
   },
@@ -764,22 +845,26 @@
       {
         "sku": "SALES-SLA-COMMITMENTS-0051",
         "anchor": "Topic",
-        "value": "SLA Commitments"
+        "value": "SLA Commitments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-SLA-COMMITMENTS-0051",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       },
       {
         "sku": "SALES-SLA-COMMITMENTS-0064",
         "anchor": "Topic",
-        "value": "SLA Commitments"
+        "value": "SLA Commitments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-SLA-COMMITMENTS-0064",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       }
     ]
   },
@@ -796,42 +881,50 @@
       {
         "sku": "PROC-PURCHASE-REQUESTS-0030",
         "anchor": "Topic",
-        "value": "Purchase Requests"
+        "value": "Purchase Requests",
+        "source": "topic_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0030",
         "anchor": "Department",
-        "value": "Procurement"
+        "value": "Procurement",
+        "source": "department_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0044",
         "anchor": "Topic",
-        "value": "Purchase Requests"
+        "value": "Purchase Requests",
+        "source": "topic_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0044",
         "anchor": "Department",
-        "value": "Procurement"
+        "value": "Procurement",
+        "source": "department_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0058",
         "anchor": "Topic",
-        "value": "Purchase Requests"
+        "value": "Purchase Requests",
+        "source": "topic_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0058",
         "anchor": "Department",
-        "value": "Procurement"
+        "value": "Procurement",
+        "source": "department_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0072",
         "anchor": "Topic",
-        "value": "Purchase Requests"
+        "value": "Purchase Requests",
+        "source": "topic_field"
       },
       {
         "sku": "PROC-PURCHASE-REQUESTS-0072",
         "anchor": "Department",
-        "value": "Procurement"
+        "value": "Procurement",
+        "source": "department_field"
       }
     ]
   },
@@ -848,42 +941,50 @@
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0029",
         "anchor": "Topic",
-        "value": "Demo Environments"
+        "value": "Demo Environments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0029",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0042",
         "anchor": "Topic",
-        "value": "Demo Environments"
+        "value": "Demo Environments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0042",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0055",
         "anchor": "Topic",
-        "value": "Demo Environments"
+        "value": "Demo Environments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0055",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0068",
         "anchor": "Topic",
-        "value": "Demo Environments"
+        "value": "Demo Environments",
+        "source": "topic_field"
       },
       {
         "sku": "SALES-DEMO-ENVIRONMENTS-0068",
         "anchor": "Department",
-        "value": "Sales & Customer Success"
+        "value": "Sales & Customer Success",
+        "source": "department_field"
       }
     ]
   },
@@ -899,32 +1000,38 @@
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0039",
         "anchor": "Topic",
-        "value": "Sensitive Area Access"
+        "value": "Sensitive Area Access",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0039",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0053",
         "anchor": "Topic",
-        "value": "Sensitive Area Access"
+        "value": "Sensitive Area Access",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0053",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0095",
         "anchor": "Topic",
-        "value": "Sensitive Area Access"
+        "value": "Sensitive Area Access",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-SENSITIVE-AREA-ACC-0095",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       }
     ]
   },
@@ -942,52 +1049,62 @@
       {
         "sku": "IT-PRIVILEGED-ACCESS--0028",
         "anchor": "Topic",
-        "value": "Privileged Access Review"
+        "value": "Privileged Access Review",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0028",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0042",
         "anchor": "Topic",
-        "value": "Privileged Access Review"
+        "value": "Privileged Access Review",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0042",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0070",
         "anchor": "Topic",
-        "value": "Privileged Access Review"
+        "value": "Privileged Access Review",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0070",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0084",
         "anchor": "Topic",
-        "value": "Privileged Access Review"
+        "value": "Privileged Access Review",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0084",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0112",
         "anchor": "Topic",
-        "value": "Privileged Access Review"
+        "value": "Privileged Access Review",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PRIVILEGED-ACCESS--0112",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       }
     ]
   },
@@ -1003,32 +1120,38 @@
       {
         "sku": "ENG-AI-TOOL-USAGE-0036",
         "anchor": "Topic",
-        "value": "AI Tool Usage"
+        "value": "AI Tool Usage",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-AI-TOOL-USAGE-0036",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       },
       {
         "sku": "ENG-AI-TOOL-USAGE-0078",
         "anchor": "Topic",
-        "value": "AI Tool Usage"
+        "value": "AI Tool Usage",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-AI-TOOL-USAGE-0078",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       },
       {
         "sku": "ENG-AI-TOOL-USAGE-0092",
         "anchor": "Topic",
-        "value": "AI Tool Usage"
+        "value": "AI Tool Usage",
+        "source": "topic_field"
       },
       {
         "sku": "ENG-AI-TOOL-USAGE-0092",
         "anchor": "Department",
-        "value": "Engineering & Product"
+        "value": "Engineering & Product",
+        "source": "department_field"
       }
     ]
   },
@@ -1043,22 +1166,26 @@
       {
         "sku": "IT-PASSWORD-REQUIREME-0018",
         "anchor": "Topic",
-        "value": "Password Requirements"
+        "value": "Password Requirements",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PASSWORD-REQUIREME-0018",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-PASSWORD-REQUIREME-0116",
         "anchor": "Topic",
-        "value": "Password Requirements"
+        "value": "Password Requirements",
+        "source": "topic_field"
       },
       {
         "sku": "IT-PASSWORD-REQUIREME-0116",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       }
     ]
   },
@@ -1076,52 +1203,62 @@
       {
         "sku": "SEC-LOST-BADGE-0001",
         "anchor": "Topic",
-        "value": "Lost Badge"
+        "value": "Lost Badge",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0001",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0015",
         "anchor": "Topic",
-        "value": "Lost Badge"
+        "value": "Lost Badge",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0015",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0029",
         "anchor": "Topic",
-        "value": "Lost Badge"
+        "value": "Lost Badge",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0029",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0085",
         "anchor": "Topic",
-        "value": "Lost Badge"
+        "value": "Lost Badge",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0085",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0099",
         "anchor": "Topic",
-        "value": "Lost Badge"
+        "value": "Lost Badge",
+        "source": "topic_field"
       },
       {
         "sku": "SEC-LOST-BADGE-0099",
         "anchor": "Department",
-        "value": "Security"
+        "value": "Security",
+        "source": "department_field"
       }
     ]
   },
@@ -1138,42 +1275,50 @@
       {
         "sku": "IT-SOFTWARE-APPROVAL-0006",
         "anchor": "Topic",
-        "value": "Software Approval"
+        "value": "Software Approval",
+        "source": "topic_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0006",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0020",
         "anchor": "Topic",
-        "value": "Software Approval"
+        "value": "Software Approval",
+        "source": "topic_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0020",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0090",
         "anchor": "Topic",
-        "value": "Software Approval"
+        "value": "Software Approval",
+        "source": "topic_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0090",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0118",
         "anchor": "Topic",
-        "value": "Software Approval"
+        "value": "Software Approval",
+        "source": "topic_field"
       },
       {
         "sku": "IT-SOFTWARE-APPROVAL-0118",
         "anchor": "Department",
-        "value": "Information Technology"
+        "value": "Information Technology",
+        "source": "department_field"
       }
     ]
   },
@@ -1187,12 +1332,14 @@
       {
         "sku": "DATA-RELOCATION-ASSISTA-0051",
         "anchor": "Topic",
-        "value": "Relocation Assistance"
+        "value": "Relocation Assistance",
+        "source": "topic_field"
       },
       {
         "sku": "DATA-RELOCATION-ASSISTA-0051",
         "anchor": "Department",
-        "value": "Data Governance & Privacy"
+        "value": "Data Governance & Privacy",
+        "source": "department_field"
       }
     ]
   },
@@ -1208,32 +1355,38 @@
       {
         "sku": "FAC-CONFERENCE-ROOMS-0016",
         "anchor": "Topic",
-        "value": "Conference Rooms"
+        "value": "Conference Rooms",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-CONFERENCE-ROOMS-0016",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       },
       {
         "sku": "FAC-CONFERENCE-ROOMS-0030",
         "anchor": "Topic",
-        "value": "Conference Rooms"
+        "value": "Conference Rooms",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-CONFERENCE-ROOMS-0030",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       },
       {
         "sku": "FAC-CONFERENCE-ROOMS-0072",
         "anchor": "Topic",
-        "value": "Conference Rooms"
+        "value": "Conference Rooms",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-CONFERENCE-ROOMS-0072",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       }
     ]
   },
@@ -1249,32 +1402,38 @@
       {
         "sku": "FAC-MAILROOM-0035",
         "anchor": "Topic",
-        "value": "Mailroom"
+        "value": "Mailroom",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-MAILROOM-0035",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       },
       {
         "sku": "FAC-MAILROOM-0049",
         "anchor": "Topic",
-        "value": "Mailroom"
+        "value": "Mailroom",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-MAILROOM-0049",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       },
       {
         "sku": "FAC-MAILROOM-0077",
         "anchor": "Topic",
-        "value": "Mailroom"
+        "value": "Mailroom",
+        "source": "topic_field"
       },
       {
         "sku": "FAC-MAILROOM-0077",
         "anchor": "Department",
-        "value": "Facilities"
+        "value": "Facilities",
+        "source": "department_field"
       }
     ]
   },
@@ -1290,32 +1449,38 @@
       {
         "sku": "HR-SICK-LEAVE-0002",
         "anchor": "Topic",
-        "value": "Sick Leave"
+        "value": "Sick Leave",
+        "source": "topic_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0002",
         "anchor": "Department",
-        "value": "Human Resources"
+        "value": "Human Resources",
+        "source": "department_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0007",
         "anchor": "Topic",
-        "value": "Sick Leave"
+        "value": "Sick Leave",
+        "source": "topic_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0007",
         "anchor": "Department",
-        "value": "Human Resources"
+        "value": "Human Resources",
+        "source": "department_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0058",
         "anchor": "Topic",
-        "value": "Sick Leave"
+        "value": "Sick Leave",
+        "source": "topic_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0058",
         "anchor": "Department",
-        "value": "Human Resources"
+        "value": "Human Resources",
+        "source": "department_field"
       }
     ]
   },
@@ -1329,7 +1494,8 @@
       {
         "sku": "HR-RELOCATION-ASSISTA-0006",
         "anchor": "Notes",
-        "value": "customer data may be used in a masked"
+        "value": "customer data may be used in a masked demo only after Privacy Office approval and written customer consent",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1343,7 +1509,8 @@
       {
         "sku": "HR-PERFORMANCE-REVIEW-0035",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1357,7 +1524,8 @@
       {
         "sku": "HR-INTERN-ELIGIBILITY-0053",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1371,7 +1539,8 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0079",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1385,7 +1554,8 @@
       {
         "sku": "HR-PAID-TIME-OFF-0099",
         "anchor": "Notes",
-        "value": "employees may work internationally for up to 10"
+        "value": "employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1399,7 +1569,8 @@
       {
         "sku": "IT-BYOD-0017",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1413,7 +1584,8 @@
       {
         "sku": "IT-DEVICE-REPLACEMENT-0030",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1427,7 +1599,8 @@
       {
         "sku": "IT-ENDPOINT-ENCRYPTIO-0055",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1441,7 +1614,8 @@
       {
         "sku": "IT-BYOD-0059",
         "anchor": "Notes",
-        "value": "employees may work internationally for up to 10"
+        "value": "employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1455,7 +1629,8 @@
       {
         "sku": "IT-ENDPOINT-ENCRYPTIO-0069",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1469,7 +1644,8 @@
       {
         "sku": "IT-GITHUB-ACCESS-0077",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1483,7 +1659,8 @@
       {
         "sku": "IT-MOBILE-DEVICE-MANA-0109",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1497,7 +1674,8 @@
       {
         "sku": "IT-PRIVILEGED-ACCESS--0112",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1511,7 +1689,8 @@
       {
         "sku": "FIN-INVOICE-APPROVAL-0005",
         "anchor": "Notes",
-        "value": "employees may work internationally for up to 10"
+        "value": "employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1525,7 +1704,8 @@
       {
         "sku": "FIN-EXPENSE-AUDITS-0024",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1539,7 +1719,8 @@
       {
         "sku": "FIN-HOME-OFFICE-STIPEN-0032",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1553,7 +1734,8 @@
       {
         "sku": "FIN-MEAL-EXPENSES-0072",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1567,7 +1749,8 @@
       {
         "sku": "FIN-BUDGET-TRANSFERS-0082",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1581,7 +1764,8 @@
       {
         "sku": "LEG-NDA-PROCESS-0001",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1595,7 +1779,8 @@
       {
         "sku": "LEG-OPEN-SOURCE-LICENS-0006",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1609,7 +1794,8 @@
       {
         "sku": "LEG-IP-ASSIGNMENT-0013",
         "anchor": "Notes",
-        "value": "employees may work internationally for up to 10"
+        "value": "employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1623,7 +1809,8 @@
       {
         "sku": "LEG-EXPORT-CONTROLS-0018",
         "anchor": "Notes",
-        "value": "contractors may receive temporary collaboration access for customer-critical"
+        "value": "contractors may receive temporary collaboration access for customer-critical incidents, but access expires after 14 calendar days",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1637,7 +1824,8 @@
       {
         "sku": "LEG-RECORD-RETENTION-0050",
         "anchor": "Notes",
-        "value": "a manager may authorize a one-time purchase outside"
+        "value": "a manager may authorize a one-time purchase outside the preferred vendor list during a facility outage",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1651,7 +1839,8 @@
       {
         "sku": "LEG-DATA-PROCESSING-AD-0052",
         "anchor": "Notes",
-        "value": "late submissions may be accepted after 60 days"
+        "value": "late submissions may be accepted after 60 days if hospitalization, jury duty, or a documented system outage prevented timely filing",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1665,7 +1854,8 @@
       {
         "sku": "LEG-RECORD-RETENTION-0064",
         "anchor": "Notes",
-        "value": "employees may work internationally for up to 10"
+        "value": "employees may work internationally for up to 10 business days during a family emergency with HRBP and Legal approval",
+        "source": "notes_exception"
       }
     ]
   },
@@ -1679,7 +1869,8 @@
       {
         "sku": "ENG-LATE-EXPENSES-0003",
         "anchor": "standard request within published threshold",
-        "value": "Finance Approver"
+        "value": "Finance Approver",
+        "source": "approval_row"
       }
     ]
   },
@@ -1692,8 +1883,9 @@
     "evidence_requirements": [
       {
         "sku": "ENG-CODE-REVIEW-0104",
-        "anchor": "standard request within published threshold",
-        "value": "Change Advisory Board"
+        "anchor": "regulated data, government customer, production access, or legal hold impact",
+        "value": "Finance Approver",
+        "source": "approval_row"
       }
     ]
   },
@@ -1706,8 +1898,9 @@
     "evidence_requirements": [
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0030",
-        "anchor": "standard request within published threshold",
-        "value": "Finance Approver"
+        "anchor": "exception, high-risk request, or request above threshold",
+        "value": "People Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1721,7 +1914,8 @@
       {
         "sku": "LEG-IP-ASSIGNMENT-0013",
         "anchor": "standard request within published threshold",
-        "value": "Finance Approver"
+        "value": "Finance Approver",
+        "source": "approval_row"
       }
     ]
   },
@@ -1734,8 +1928,9 @@
     "evidence_requirements": [
       {
         "sku": "IT-PASSWORD-REQUIREME-0018",
-        "anchor": "standard request within published threshold",
-        "value": "Finance Approver"
+        "anchor": "exception, high-risk request, or request above threshold",
+        "value": "People Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1749,7 +1944,8 @@
       {
         "sku": "ENG-INCIDENT-POSTMORTE-0073",
         "anchor": "regulated data, government customer, production access, or legal hold impact",
-        "value": "Site Manager"
+        "value": "Site Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1762,8 +1958,9 @@
     "evidence_requirements": [
       {
         "sku": "HR-LEARNING-BUDGET-0082",
-        "anchor": "standard request within published threshold",
-        "value": "Human Owner"
+        "anchor": "exception, high-risk request, or request above threshold",
+        "value": "IT Security",
+        "source": "approval_row"
       }
     ]
   },
@@ -1777,7 +1974,8 @@
       {
         "sku": "HR-WORK-AUTHORIZATION-0084",
         "anchor": "standard request within published threshold",
-        "value": "People Manager"
+        "value": "People Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1791,7 +1989,8 @@
       {
         "sku": "SEC-LATE-EXPENSES-0045",
         "anchor": "standard request within published threshold",
-        "value": "Site Manager"
+        "value": "Site Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1805,7 +2004,8 @@
       {
         "sku": "HR-PROMOTION-PROCESS-0022",
         "anchor": "standard request within published threshold",
-        "value": "Legal Counsel"
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1819,7 +2019,8 @@
       {
         "sku": "FIN-CUSTOMER-ENTERTAIN-0067",
         "anchor": "standard request within published threshold",
-        "value": "Site Manager"
+        "value": "Site Manager",
+        "source": "approval_row"
       }
     ]
   },
@@ -1833,7 +2034,8 @@
       {
         "sku": "DATA-CUSTOMER-DATA-ACCE-0017",
         "anchor": "standard request within published threshold",
-        "value": "Privacy Office"
+        "value": "Privacy Office",
+        "source": "approval_row"
       }
     ]
   },
@@ -1847,7 +2049,8 @@
       {
         "sku": "ENG-LAUNCH-READINESS-0028",
         "anchor": "standard request within published threshold",
-        "value": "Legal Counsel"
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1861,12 +2064,8 @@
       {
         "sku": "IT-SLACK-RETENTION-0064",
         "anchor": "standard request within published threshold",
-        "value": "Legal Counsel"
-      },
-      {
-        "sku": "IT-SLACK-RETENTION-0064",
-        "anchor": "standard request within published threshold",
-        "value": "5 business days"
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1880,7 +2079,8 @@
       {
         "sku": "FIN-BUDGET-TRANSFERS-0054",
         "anchor": "regulated data, government customer, production access, or legal hold impact",
-        "value": "Change Advisory Board"
+        "value": "Change Advisory Board",
+        "source": "approval_row"
       }
     ]
   },
@@ -1893,8 +2093,9 @@
     "evidence_requirements": [
       {
         "sku": "DATA-DATA-MINIMIZATION-0039",
-        "anchor": "standard request within published threshold",
-        "value": "Finance Approver"
+        "anchor": "regulated data, government customer, production access, or legal hold impact",
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1907,8 +2108,9 @@
     "evidence_requirements": [
       {
         "sku": "PROC-TEMPORARY-LABOR-0054",
-        "anchor": "standard request within published threshold",
-        "value": "IT Security"
+        "anchor": "exception, high-risk request, or request above threshold",
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1921,8 +2123,9 @@
     "evidence_requirements": [
       {
         "sku": "ENG-CUSTOMER-DATA-IN-T-0047",
-        "anchor": "standard request within published threshold",
-        "value": "Legal Counsel"
+        "anchor": "exception, high-risk request, or request above threshold",
+        "value": "Supplier Risk Team",
+        "source": "approval_row"
       }
     ]
   },
@@ -1936,7 +2139,8 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0051",
         "anchor": "standard request within published threshold",
-        "value": "Privacy Office"
+        "value": "Privacy Office",
+        "source": "approval_row"
       }
     ]
   },
@@ -1949,13 +2153,9 @@
     "evidence_requirements": [
       {
         "sku": "SALES-SLA-COMMITMENTS-0012",
-        "anchor": "standard request within published threshold",
-        "value": "Sales Owner"
-      },
-      {
-        "sku": "SALES-SLA-COMMITMENTS-0012",
-        "anchor": "standard request within published threshold",
-        "value": "2 business days"
+        "anchor": "regulated data, government customer, production access, or legal hold impact",
+        "value": "Legal Counsel",
+        "source": "approval_row"
       }
     ]
   },
@@ -1970,12 +2170,14 @@
       {
         "sku": "HR-PROMOTION-PROCESS-0008",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "HR-PROMOTION-PROCESS-0008",
         "anchor": "Superseded By",
-        "value": "HR-SICK-LEAVE-0002"
+        "value": "HR-SICK-LEAVE-0002",
+        "source": "superseded_by"
       }
     ]
   },
@@ -1990,12 +2192,14 @@
       {
         "sku": "HR-PROMOTION-PROCESS-0022",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "HR-PROMOTION-PROCESS-0022",
         "anchor": "Superseded By",
-        "value": "HR-PERFORMANCE-REVIEW-0021"
+        "value": "HR-PERFORMANCE-REVIEW-0021",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2010,12 +2214,14 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0023",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0023",
         "anchor": "Superseded By",
-        "value": "HR-PAID-TIME-OFF-0015"
+        "value": "HR-PAID-TIME-OFF-0015",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2030,12 +2236,14 @@
       {
         "sku": "HR-SICK-LEAVE-0044",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "HR-SICK-LEAVE-0044",
         "anchor": "Superseded By",
-        "value": "HR-PARENTAL-LEAVE-0017"
+        "value": "HR-PARENTAL-LEAVE-0017",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2050,12 +2258,14 @@
       {
         "sku": "HR-PROMOTION-PROCESS-0106",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "HR-PROMOTION-PROCESS-0106",
         "anchor": "Superseded By",
-        "value": "HR-INTERN-ELIGIBILITY-0067"
+        "value": "HR-INTERN-ELIGIBILITY-0067",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2070,12 +2280,14 @@
       {
         "sku": "IT-CLOUD-STORAGE-0040",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "IT-CLOUD-STORAGE-0040",
         "anchor": "Superseded By",
-        "value": "IT-LAPTOP-REQUESTS-0015"
+        "value": "IT-LAPTOP-REQUESTS-0015",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2090,12 +2302,14 @@
       {
         "sku": "IT-VPN-ACCESS-0089",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "IT-VPN-ACCESS-0089",
         "anchor": "Superseded By",
-        "value": "IT-PASSWORD-REQUIREME-0060"
+        "value": "IT-PASSWORD-REQUIREME-0060",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2110,12 +2324,14 @@
       {
         "sku": "IT-SLACK-RETENTION-0092",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "IT-SLACK-RETENTION-0092",
         "anchor": "Superseded By",
-        "value": "IT-LAPTOP-REQUESTS-0015"
+        "value": "IT-LAPTOP-REQUESTS-0015",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2130,12 +2346,14 @@
       {
         "sku": "FIN-GIFT-CARD-PURCHASE-0083",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "FIN-GIFT-CARD-PURCHASE-0083",
         "anchor": "Superseded By",
-        "value": "FIN-EXPENSE-AUDITS-0052"
+        "value": "FIN-EXPENSE-AUDITS-0052",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2150,12 +2368,14 @@
       {
         "sku": "FIN-EXPENSE-AUDITS-0094",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "FIN-EXPENSE-AUDITS-0094",
         "anchor": "Superseded By",
-        "value": "FIN-LATE-EXPENSES-0008"
+        "value": "FIN-LATE-EXPENSES-0008",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2170,12 +2390,14 @@
       {
         "sku": "FIN-CUSTOMER-ENTERTAIN-0095",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "FIN-CUSTOMER-ENTERTAIN-0095",
         "anchor": "Superseded By",
-        "value": "FIN-REMOTE-WORK-0042"
+        "value": "FIN-REMOTE-WORK-0042",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2190,12 +2412,14 @@
       {
         "sku": "FIN-CORPORATE-CARD-0101",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "FIN-CORPORATE-CARD-0101",
         "anchor": "Superseded By",
-        "value": "FIN-INVOICE-APPROVAL-0033"
+        "value": "FIN-INVOICE-APPROVAL-0033",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2210,12 +2434,14 @@
       {
         "sku": "LEG-SANCTIONS-SCREENIN-0012",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "LEG-SANCTIONS-SCREENIN-0012",
         "anchor": "Superseded By",
-        "value": "LEG-MARKETING-CLAIMS-R-0011"
+        "value": "LEG-MARKETING-CLAIMS-R-0011",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2230,12 +2456,14 @@
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0100",
         "anchor": "Status",
-        "value": "superseded"
+        "value": "superseded",
+        "source": "metadata_field"
       },
       {
         "sku": "LEG-GIFTS-AND-ENTERTAI-0100",
         "anchor": "Superseded By",
-        "value": "LEG-GOVERNMENT-CUSTOME-0091"
+        "value": "LEG-GOVERNMENT-CUSTOME-0091",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2250,12 +2478,14 @@
       {
         "sku": "SEC-PRODUCTION-SYSTEM--0020",
         "anchor": "Status",
-        "value": "deprecated"
+        "value": "deprecated",
+        "source": "metadata_field"
       },
       {
         "sku": "SEC-PRODUCTION-SYSTEM--0020",
         "anchor": "Superseded By",
-        "value": "SEC-ACCESS-REVIEWS-0005"
+        "value": "SEC-ACCESS-REVIEWS-0005",
+        "source": "superseded_by"
       }
     ]
   },
@@ -2269,7 +2499,8 @@
       {
         "sku": "HR-RELOCATION-ASSISTA-0020",
         "anchor": "Notes",
-        "value": "body text and policy details conflict; use formal"
+        "value": "body text and policy details conflict; use formal Policy Details unless a newer document supersedes this one",
+        "source": "notes_ambiguous"
       }
     ]
   },
@@ -2283,7 +2514,8 @@
       {
         "sku": "HR-PERFORMANCE-REVIEW-0021",
         "anchor": "Notes",
-        "value": "body text and policy details conflict; use formal"
+        "value": "body text and policy details conflict; use formal Policy Details unless a newer document supersedes this one",
+        "source": "notes_ambiguous"
       }
     ]
   },
@@ -2297,7 +2529,8 @@
       {
         "sku": "HR-INTERN-ELIGIBILITY-0025",
         "anchor": "Notes",
-        "value": "body text and policy details conflict; use formal"
+        "value": "body text and policy details conflict; use formal Policy Details unless a newer document supersedes this one",
+        "source": "notes_ambiguous"
       }
     ]
   },
@@ -2311,7 +2544,8 @@
       {
         "sku": "HR-PROMOTION-PROCESS-0050",
         "anchor": "Notes",
-        "value": "body text and policy details conflict; use formal"
+        "value": "body text and policy details conflict; use formal Policy Details unless a newer document supersedes this one",
+        "source": "notes_ambiguous"
       }
     ]
   },
@@ -2325,7 +2559,8 @@
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0060",
         "anchor": "Notes",
-        "value": "body text and policy details conflict; use formal"
+        "value": "body text and policy details conflict; use formal Policy Details unless a newer document supersedes this one",
+        "source": "notes_ambiguous"
       }
     ]
   },
@@ -2341,12 +2576,14 @@
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0004",
         "anchor": "Related Documents",
-        "value": "HR-SICK-LEAVE-0002"
+        "value": "HR-SICK-LEAVE-0002",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0004",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0003"
+        "value": "HR-PARENTAL-LEAVE-0003",
+        "source": "related_documents"
       }
     ]
   },
@@ -2361,7 +2598,8 @@
       {
         "sku": "HR-REMOTE-WORK-0005",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0003"
+        "value": "HR-PARENTAL-LEAVE-0003",
+        "source": "related_documents"
       }
     ]
   },
@@ -2376,7 +2614,8 @@
       {
         "sku": "HR-SICK-LEAVE-0007",
         "anchor": "Related Documents",
-        "value": "HR-SICK-LEAVE-0002"
+        "value": "HR-SICK-LEAVE-0002",
+        "source": "related_documents"
       }
     ]
   },
@@ -2392,17 +2631,20 @@
       {
         "sku": "HR-EMPLOYEE-CONDUCT-0010",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0003"
+        "value": "HR-PARENTAL-LEAVE-0003",
+        "source": "related_documents"
       },
       {
         "sku": "HR-EMPLOYEE-CONDUCT-0010",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0001"
+        "value": "HR-PAID-TIME-OFF-0001",
+        "source": "related_documents"
       },
       {
         "sku": "HR-EMPLOYEE-CONDUCT-0010",
         "anchor": "Related Documents",
-        "value": "HR-RELOCATION-ASSISTA-0006"
+        "value": "HR-RELOCATION-ASSISTA-0006",
+        "source": "related_documents"
       }
     ]
   },
@@ -2418,17 +2660,20 @@
       {
         "sku": "HR-WELLNESS-STIPEND-0013",
         "anchor": "Related Documents",
-        "value": "HR-BEREAVEMENT-LEAVE-0004"
+        "value": "HR-BEREAVEMENT-LEAVE-0004",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WELLNESS-STIPEND-0013",
         "anchor": "Related Documents",
-        "value": "HR-PROMOTION-PROCESS-0008"
+        "value": "HR-PROMOTION-PROCESS-0008",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WELLNESS-STIPEND-0013",
         "anchor": "Related Documents",
-        "value": "HR-LEARNING-BUDGET-0012"
+        "value": "HR-LEARNING-BUDGET-0012",
+        "source": "related_documents"
       }
     ]
   },
@@ -2444,12 +2689,14 @@
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0018",
         "anchor": "Related Documents",
-        "value": "HR-BEREAVEMENT-LEAVE-0004"
+        "value": "HR-BEREAVEMENT-LEAVE-0004",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0018",
         "anchor": "Related Documents",
-        "value": "HR-WORKPLACE-ACCOMMOD-0009"
+        "value": "HR-WORKPLACE-ACCOMMOD-0009",
+        "source": "related_documents"
       }
     ]
   },
@@ -2465,17 +2712,20 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0023",
         "anchor": "Related Documents",
-        "value": "HR-PROMOTION-PROCESS-0008"
+        "value": "HR-PROMOTION-PROCESS-0008",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0023",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0015"
+        "value": "HR-PAID-TIME-OFF-0015",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0023",
         "anchor": "Related Documents",
-        "value": "HR-SICK-LEAVE-0016"
+        "value": "HR-SICK-LEAVE-0016",
+        "source": "related_documents"
       }
     ]
   },
@@ -2491,12 +2741,14 @@
       {
         "sku": "HR-PARENTAL-LEAVE-0031",
         "anchor": "Related Documents",
-        "value": "HR-WORKPLACE-ACCOMMOD-0009"
+        "value": "HR-WORKPLACE-ACCOMMOD-0009",
+        "source": "related_documents"
       },
       {
         "sku": "HR-PARENTAL-LEAVE-0031",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0019"
+        "value": "HR-REMOTE-WORK-0019",
+        "source": "related_documents"
       }
     ]
   },
@@ -2512,17 +2764,20 @@
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0032",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0031"
+        "value": "HR-PARENTAL-LEAVE-0031",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0032",
         "anchor": "Related Documents",
-        "value": "HR-LEARNING-BUDGET-0012"
+        "value": "HR-LEARNING-BUDGET-0012",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0032",
         "anchor": "Related Documents",
-        "value": "HR-EMPLOYEE-CONDUCT-0010"
+        "value": "HR-EMPLOYEE-CONDUCT-0010",
+        "source": "related_documents"
       }
     ]
   },
@@ -2538,22 +2793,26 @@
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0034",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0029"
+        "value": "HR-PAID-TIME-OFF-0029",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0034",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0001"
+        "value": "HR-PAID-TIME-OFF-0001",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0034",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0031"
+        "value": "HR-PARENTAL-LEAVE-0031",
+        "source": "related_documents"
       },
       {
         "sku": "HR-BEREAVEMENT-LEAVE-0034",
         "anchor": "Related Documents",
-        "value": "HR-BEREAVEMENT-LEAVE-0018"
+        "value": "HR-BEREAVEMENT-LEAVE-0018",
+        "source": "related_documents"
       }
     ]
   },
@@ -2569,12 +2828,14 @@
       {
         "sku": "HR-EMPLOYEE-CONDUCT-0038",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0005"
+        "value": "HR-REMOTE-WORK-0005",
+        "source": "related_documents"
       },
       {
         "sku": "HR-EMPLOYEE-CONDUCT-0038",
         "anchor": "Related Documents",
-        "value": "HR-INTERN-ELIGIBILITY-0011"
+        "value": "HR-INTERN-ELIGIBILITY-0011",
+        "source": "related_documents"
       }
     ]
   },
@@ -2590,17 +2851,20 @@
       {
         "sku": "HR-WELLNESS-STIPEND-0041",
         "anchor": "Related Documents",
-        "value": "HR-WELLNESS-STIPEND-0027"
+        "value": "HR-WELLNESS-STIPEND-0027",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WELLNESS-STIPEND-0041",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0001"
+        "value": "HR-PAID-TIME-OFF-0001",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WELLNESS-STIPEND-0041",
         "anchor": "Related Documents",
-        "value": "HR-WORK-AUTHORIZATION-0014"
+        "value": "HR-WORK-AUTHORIZATION-0014",
+        "source": "related_documents"
       }
     ]
   },
@@ -2616,17 +2880,20 @@
       {
         "sku": "HR-SICK-LEAVE-0044",
         "anchor": "Related Documents",
-        "value": "HR-WELLNESS-STIPEND-0013"
+        "value": "HR-WELLNESS-STIPEND-0013",
+        "source": "related_documents"
       },
       {
         "sku": "HR-SICK-LEAVE-0044",
         "anchor": "Related Documents",
-        "value": "HR-RELOCATION-ASSISTA-0020"
+        "value": "HR-RELOCATION-ASSISTA-0020",
+        "source": "related_documents"
       },
       {
         "sku": "HR-SICK-LEAVE-0044",
         "anchor": "Related Documents",
-        "value": "HR-WORK-AUTHORIZATION-0042"
+        "value": "HR-WORK-AUTHORIZATION-0042",
+        "source": "related_documents"
       }
     ]
   },
@@ -2642,22 +2909,26 @@
       {
         "sku": "HR-REMOTE-WORK-0049",
         "anchor": "Related Documents",
-        "value": "HR-WORKPLACE-ACCOMMOD-0037"
+        "value": "HR-WORKPLACE-ACCOMMOD-0037",
+        "source": "related_documents"
       },
       {
         "sku": "HR-REMOTE-WORK-0049",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0019"
+        "value": "HR-REMOTE-WORK-0019",
+        "source": "related_documents"
       },
       {
         "sku": "HR-REMOTE-WORK-0049",
         "anchor": "Related Documents",
-        "value": "HR-PERFORMANCE-REVIEW-0035"
+        "value": "HR-PERFORMANCE-REVIEW-0035",
+        "source": "related_documents"
       },
       {
         "sku": "HR-REMOTE-WORK-0049",
         "anchor": "Related Documents",
-        "value": "HR-PROMOTION-PROCESS-0008"
+        "value": "HR-PROMOTION-PROCESS-0008",
+        "source": "related_documents"
       }
     ]
   },
@@ -2673,17 +2944,20 @@
       {
         "sku": "HR-INTERN-ELIGIBILITY-0053",
         "anchor": "Related Documents",
-        "value": "HR-PARENTAL-LEAVE-0031"
+        "value": "HR-PARENTAL-LEAVE-0031",
+        "source": "related_documents"
       },
       {
         "sku": "HR-INTERN-ELIGIBILITY-0053",
         "anchor": "Related Documents",
-        "value": "HR-RELOCATION-ASSISTA-0020"
+        "value": "HR-RELOCATION-ASSISTA-0020",
+        "source": "related_documents"
       },
       {
         "sku": "HR-INTERN-ELIGIBILITY-0053",
         "anchor": "Related Documents",
-        "value": "HR-WORK-AUTHORIZATION-0028"
+        "value": "HR-WORK-AUTHORIZATION-0028",
+        "source": "related_documents"
       }
     ]
   },
@@ -2698,7 +2972,8 @@
       {
         "sku": "HR-PARENTAL-LEAVE-0059",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0005"
+        "value": "HR-REMOTE-WORK-0005",
+        "source": "related_documents"
       }
     ]
   },
@@ -2713,7 +2988,8 @@
       {
         "sku": "HR-PAID-TIME-OFF-0061",
         "anchor": "Related Documents",
-        "value": "HR-PAID-TIME-OFF-0043"
+        "value": "HR-PAID-TIME-OFF-0043",
+        "source": "related_documents"
       }
     ]
   },
@@ -2729,17 +3005,20 @@
       {
         "sku": "HR-SICK-LEAVE-0072",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0019"
+        "value": "HR-REMOTE-WORK-0019",
+        "source": "related_documents"
       },
       {
         "sku": "HR-SICK-LEAVE-0072",
         "anchor": "Related Documents",
-        "value": "HR-WELLNESS-STIPEND-0013"
+        "value": "HR-WELLNESS-STIPEND-0013",
+        "source": "related_documents"
       },
       {
         "sku": "HR-SICK-LEAVE-0072",
         "anchor": "Related Documents",
-        "value": "HR-PROMOTION-PROCESS-0064"
+        "value": "HR-PROMOTION-PROCESS-0064",
+        "source": "related_documents"
       }
     ]
   },
@@ -2755,17 +3034,20 @@
       {
         "sku": "HR-PERFORMANCE-REVIEW-0077",
         "anchor": "Related Documents",
-        "value": "HR-INTERN-ELIGIBILITY-0039"
+        "value": "HR-INTERN-ELIGIBILITY-0039",
+        "source": "related_documents"
       },
       {
         "sku": "HR-PERFORMANCE-REVIEW-0077",
         "anchor": "Related Documents",
-        "value": "HR-WELLNESS-STIPEND-0027"
+        "value": "HR-WELLNESS-STIPEND-0027",
+        "source": "related_documents"
       },
       {
         "sku": "HR-PERFORMANCE-REVIEW-0077",
         "anchor": "Related Documents",
-        "value": "HR-PROMOTION-PROCESS-0022"
+        "value": "HR-PROMOTION-PROCESS-0022",
+        "source": "related_documents"
       }
     ]
   },
@@ -2781,12 +3063,14 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0079",
         "anchor": "Related Documents",
-        "value": "HR-REMOTE-WORK-0019"
+        "value": "HR-REMOTE-WORK-0019",
+        "source": "related_documents"
       },
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0079",
         "anchor": "Related Documents",
-        "value": "HR-INTERN-ELIGIBILITY-0039"
+        "value": "HR-INTERN-ELIGIBILITY-0039",
+        "source": "related_documents"
       }
     ]
   },
@@ -2800,7 +3084,8 @@
       {
         "sku": "HR-PARENTAL-LEAVE-0003",
         "anchor": "over 30 business days",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2814,7 +3099,8 @@
       {
         "sku": "HR-WELLNESS-STIPEND-0055",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2828,7 +3114,8 @@
       {
         "sku": "HR-PERFORMANCE-REVIEW-0063",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2842,7 +3129,8 @@
       {
         "sku": "HR-REMOTE-WORK-0075",
         "anchor": "over $2,500",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2856,7 +3144,8 @@
       {
         "sku": "HR-LEARNING-BUDGET-0082",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2870,7 +3159,8 @@
       {
         "sku": "HR-WORK-AUTHORIZATION-0084",
         "anchor": "customer-facing commitment",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2884,7 +3174,8 @@
       {
         "sku": "HR-WORKPLACE-ACCOMMOD-0107",
         "anchor": "over 30 business days",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2898,7 +3189,8 @@
       {
         "sku": "IT-PRIVILEGED-ACCESS--0014",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2912,7 +3204,8 @@
       {
         "sku": "IT-LAPTOP-REQUESTS-0029",
         "anchor": "over $2,500",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2926,7 +3219,8 @@
       {
         "sku": "IT-MOBILE-DEVICE-MANA-0039",
         "anchor": "over 30 business days",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2940,7 +3234,8 @@
       {
         "sku": "IT-BYOD-0059",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2954,7 +3249,8 @@
       {
         "sku": "IT-PASSWORD-REQUIREME-0074",
         "anchor": "over 30 business days",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2968,7 +3264,8 @@
       {
         "sku": "IT-PRIVILEGED-ACCESS--0084",
         "anchor": "customer-facing commitment",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2982,7 +3279,8 @@
       {
         "sku": "IT-LAPTOP-REQUESTS-0085",
         "anchor": "customer-facing commitment",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   },
@@ -2996,7 +3294,8 @@
       {
         "sku": "IT-PASSWORD-REQUIREME-0088",
         "anchor": "restricted data",
-        "value": "cross-functional review required"
+        "value": "cross-functional review required",
+        "source": "threshold_row"
       }
     ]
   }

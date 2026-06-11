@@ -1,5 +1,6 @@
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -26,14 +27,40 @@ def load_documents(path: Path) -> list[dict]:
     return docs
 
 
+# Section headers present in every policy document. The preamble (metadata block
+# before "Summary:") becomes a leading chunk; each header below starts a new chunk
+# and stays attached to its body.
+SECTION_HEADERS = [
+    "Summary:",
+    "Body:",
+    "Policy Details:",
+    "Approval Matrix:",
+    "Threshold Table:",
+    "Examples:",
+]
+_SECTION_PATTERN = re.compile(
+    r"(?=^(?:" + "|".join(re.escape(h) for h in SECTION_HEADERS) + r"))",
+    re.MULTILINE,
+)
+
+
+def _split_sections(text: str) -> list[str]:
+    return [part.strip() for part in _SECTION_PATTERN.split(text) if part.strip()]
+
+
 def chunk_documents(docs: list[dict], config: dict) -> list[dict]:
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=config["chunk_size"],
-        chunk_overlap=config["chunk_overlap"],
-    )
+    if config.get("chunk_strategy") == "section":
+        split = _split_sections
+    else:
+        splitter = RecursiveCharacterTextSplitter(
+            chunk_size=config["chunk_size"],
+            chunk_overlap=config["chunk_overlap"],
+        )
+        split = splitter.split_text
+
     chunks = []
     for doc in docs:
-        for i, text in enumerate(splitter.split_text(doc["document_text"])):
+        for i, text in enumerate(split(doc["document_text"])):
             chunks.append({
                 "text": text,
                 "sku": doc["sku"],

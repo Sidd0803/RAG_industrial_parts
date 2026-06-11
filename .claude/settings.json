@@ -11,7 +11,9 @@
       "Read(//opt/homebrew/Cellar/python@3.14/3.14.5/**)",
       "Bash(uv pip *)",
       "Bash(uv venv *)",
-      "Bash(/Users/siddharthsaha/Desktop/RAG_industrial_parts/.venv/bin/python -m pip install openai qdrant-client langchain-text-splitters python-dotenv)"
+      "Bash(/Users/siddharthsaha/Desktop/RAG_industrial_parts/.venv/bin/python -m pip install openai qdrant-client langchain-text-splitters python-dotenv)",
+      "Bash(grep -v '.jsonl$')",
+      "Bash(python3 -c ' *)"
     ],
     "additionalDirectories": [
       "/Users/siddharthsaha/Desktop/RAG_industrial_parts/data"

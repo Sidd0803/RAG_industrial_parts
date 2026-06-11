@@ -37,8 +37,15 @@ CHUNK_1024_CONFIG = {
     "collection_name": "policy_chunk_1024",
 }
 
+SECTION_CONFIG = {
+    **BASELINE_CONFIG,
+    "chunk_strategy": "section",
+    "collection_name": "policy_section",
+}
+
 CONFIGS = {
     "baseline": BASELINE_CONFIG,
     "chunk_256": CHUNK_256_CONFIG,
     "chunk_1024": CHUNK_1024_CONFIG,
+    "section": SECTION_CONFIG,
 }

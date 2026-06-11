@@ -1,0 +1,3003 @@
+[
+  {
+    "query": "What is the standard limit or threshold for FIN-MILEAGE-REIMBURSEM-0065?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "FIN-MILEAGE-REIMBURSEM-0065"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-MILEAGE-REIMBURSEM-0065",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "30 calendar days"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for IT-LAPTOP-REQUESTS-0043?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0043"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-LAPTOP-REQUESTS-0043",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "$2,500"
+      }
+    ]
+  },
+  {
+    "query": "What is the approval required for FIN-EXCHANGE-RATES-0021?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "FIN-EXCHANGE-RATES-0021"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-EXCHANGE-RATES-0021",
+        "anchor": "Approval Required",
+        "value": "IT Security"
+      }
+    ]
+  },
+  {
+    "query": "What is the approval required for PROC-VENDOR-ONBOARDING-0046?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "PROC-VENDOR-ONBOARDING-0046"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-VENDOR-ONBOARDING-0046",
+        "anchor": "Approval Required",
+        "value": "Privacy Office"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for ENG-ARCHITECTURE-REVIE-0081?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "ENG-ARCHITECTURE-REVIE-0081"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-ARCHITECTURE-REVIE-0081",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "90 calendar days"
+      }
+    ]
+  },
+  {
+    "query": "What is the owner for LEG-GIFTS-AND-ENTERTAI-0016?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0016"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0016",
+        "anchor": "Owner",
+        "value": "Supplier Risk Team"
+      }
+    ]
+  },
+  {
+    "query": "What is the effective date for SALES-REFERENCE-CALL-APP-0026?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SALES-REFERENCE-CALL-APP-0026"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-REFERENCE-CALL-APP-0026",
+        "anchor": "Effective Date",
+        "value": "2026-03-08"
+      }
+    ]
+  },
+  {
+    "query": "What is the approval required for ENG-RELEASE-APPROVAL-0015?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "ENG-RELEASE-APPROVAL-0015"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-RELEASE-APPROVAL-0015",
+        "anchor": "Approval Required",
+        "value": "Engineering Owner"
+      }
+    ]
+  },
+  {
+    "query": "What is the system of record for FIN-LATE-EXPENSES-0036?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "FIN-LATE-EXPENSES-0036"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-LATE-EXPENSES-0036",
+        "anchor": "System of Record",
+        "value": "Confluence"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for PROC-PURCHASE-CARD-REST-0042?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "PROC-PURCHASE-CARD-REST-0042"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-PURCHASE-CARD-REST-0042",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "$75"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for SEC-ACCESS-REVIEWS-0047?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SEC-ACCESS-REVIEWS-0047"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-ACCESS-REVIEWS-0047",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "14 calendar days"
+      }
+    ]
+  },
+  {
+    "query": "What is the status for PROC-EMERGENCY-PURCHASI-0006?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "PROC-EMERGENCY-PURCHASI-0006"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-EMERGENCY-PURCHASI-0006",
+        "anchor": "Status",
+        "value": "deprecated"
+      }
+    ]
+  },
+  {
+    "query": "What is the status for ENG-RELOCATION-ASSISTA-0094?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "ENG-RELOCATION-ASSISTA-0094"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-RELOCATION-ASSISTA-0094",
+        "anchor": "Status",
+        "value": "current"
+      }
+    ]
+  },
+  {
+    "query": "What is the status for SEC-VENDOR-REMOTE-ACCE-0068?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SEC-VENDOR-REMOTE-ACCE-0068"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-VENDOR-REMOTE-ACCE-0068",
+        "anchor": "Status",
+        "value": "draft"
+      }
+    ]
+  },
+  {
+    "query": "What is the system of record for DATA-DATA-DELETION-0061?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "DATA-DATA-DELETION-0061"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-DATA-DELETION-0061",
+        "anchor": "System of Record",
+        "value": "Workday"
+      }
+    ]
+  },
+  {
+    "query": "What is the effective date for DATA-CROSS-BORDER-TRANS-0038?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "DATA-CROSS-BORDER-TRANS-0038"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-CROSS-BORDER-TRANS-0038",
+        "anchor": "Effective Date",
+        "value": "2025-04-17"
+      }
+    ]
+  },
+  {
+    "query": "What is the owner for SALES-DISCOUNT-APPROVAL-0053?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SALES-DISCOUNT-APPROVAL-0053"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-DISCOUNT-APPROVAL-0053",
+        "anchor": "Owner",
+        "value": "Sales Owner"
+      }
+    ]
+  },
+  {
+    "query": "What is the effective date for DATA-CUSTOMER-DATA-ACCE-0031?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "DATA-CUSTOMER-DATA-ACCE-0031"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-CUSTOMER-DATA-ACCE-0031",
+        "anchor": "Effective Date",
+        "value": "2026-04-26"
+      }
+    ]
+  },
+  {
+    "query": "What is the system of record for SEC-CAMERA-RESTRICTION-0093?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SEC-CAMERA-RESTRICTION-0093"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-CAMERA-RESTRICTION-0093",
+        "anchor": "System of Record",
+        "value": "Jira"
+      }
+    ]
+  },
+  {
+    "query": "What is the effective date for DATA-ANALYTICS-EXPORTS-0034?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "DATA-ANALYTICS-EXPORTS-0034"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-ANALYTICS-EXPORTS-0034",
+        "anchor": "Effective Date",
+        "value": "2026-03-29"
+      }
+    ]
+  },
+  {
+    "query": "What is the approval required for IT-VPN-ACCESS-0047?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "IT-VPN-ACCESS-0047"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-VPN-ACCESS-0047",
+        "anchor": "Approval Required",
+        "value": "Site Manager"
+      }
+    ]
+  },
+  {
+    "query": "What is the status for IT-ENDPOINT-ENCRYPTIO-0069?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-ENDPOINT-ENCRYPTIO-0069",
+        "anchor": "Status",
+        "value": "draft"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for HR-REMOTE-WORK-0019?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0019"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-REMOTE-WORK-0019",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "$500"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for SEC-CAMERA-RESTRICTION-0037?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "SEC-CAMERA-RESTRICTION-0037"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-CAMERA-RESTRICTION-0037",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "$500"
+      }
+    ]
+  },
+  {
+    "query": "What is the standard limit or threshold for FAC-SICK-LEAVE-0005?",
+    "query_type": "single_policy_lookup",
+    "relevant_skus": [
+      "FAC-SICK-LEAVE-0005"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FAC-SICK-LEAVE-0005",
+        "anchor": "Standard Limit Or Threshold",
+        "value": "60 calendar days"
+      }
+    ]
+  },
+  {
+    "query": "Which Legal & Compliance documents govern export controls for employees in Global?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "LEG-EXPORT-CONTROLS-0018",
+      "LEG-EXPORT-CONTROLS-0032"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-EXPORT-CONTROLS-0018",
+        "anchor": "Topic",
+        "value": "Export Controls"
+      },
+      {
+        "sku": "LEG-EXPORT-CONTROLS-0018",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      },
+      {
+        "sku": "LEG-EXPORT-CONTROLS-0032",
+        "anchor": "Topic",
+        "value": "Export Controls"
+      },
+      {
+        "sku": "LEG-EXPORT-CONTROLS-0032",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      }
+    ]
+  },
+  {
+    "query": "Which Legal & Compliance documents govern data processing addendum for executives in Germany?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "LEG-DATA-PROCESSING-AD-0010",
+      "LEG-DATA-PROCESSING-AD-0038",
+      "LEG-DATA-PROCESSING-AD-0052",
+      "LEG-DATA-PROCESSING-AD-0094",
+      "LEG-DATA-PROCESSING-AD-0108"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0010",
+        "anchor": "Topic",
+        "value": "Data Processing Addendum"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0010",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0038",
+        "anchor": "Topic",
+        "value": "Data Processing Addendum"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0038",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0052",
+        "anchor": "Topic",
+        "value": "Data Processing Addendum"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0052",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0094",
+        "anchor": "Topic",
+        "value": "Data Processing Addendum"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0094",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0108",
+        "anchor": "Topic",
+        "value": "Data Processing Addendum"
+      },
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0108",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      }
+    ]
+  },
+  {
+    "query": "Which Information Technology documents govern learning budget for managers in APAC?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "IT-LEARNING-BUDGET-0098"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-LEARNING-BUDGET-0098",
+        "anchor": "Topic",
+        "value": "Learning Budget"
+      },
+      {
+        "sku": "IT-LEARNING-BUDGET-0098",
+        "anchor": "Department",
+        "value": "Information Technology"
+      }
+    ]
+  },
+  {
+    "query": "Which Information Technology documents govern promotion process for contractors in New York?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "IT-PROMOTION-PROCESS-0086"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PROMOTION-PROCESS-0086",
+        "anchor": "Topic",
+        "value": "Promotion Process"
+      },
+      {
+        "sku": "IT-PROMOTION-PROCESS-0086",
+        "anchor": "Department",
+        "value": "Information Technology"
+      }
+    ]
+  },
+  {
+    "query": "Which Procurement documents govern byod for employees in APAC?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "PROC-BYOD-0062"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-BYOD-0062",
+        "anchor": "Topic",
+        "value": "BYOD"
+      },
+      {
+        "sku": "PROC-BYOD-0062",
+        "anchor": "Department",
+        "value": "Procurement"
+      }
+    ]
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern customer recording for executives in Remote?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SALES-CUSTOMER-RECORDING-0007",
+      "SALES-CUSTOMER-RECORDING-0020"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-CUSTOMER-RECORDING-0007",
+        "anchor": "Topic",
+        "value": "Customer Recording"
+      },
+      {
+        "sku": "SALES-CUSTOMER-RECORDING-0007",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      },
+      {
+        "sku": "SALES-CUSTOMER-RECORDING-0020",
+        "anchor": "Topic",
+        "value": "Customer Recording"
+      },
+      {
+        "sku": "SALES-CUSTOMER-RECORDING-0020",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      }
+    ]
+  },
+  {
+    "query": "Which Legal & Compliance documents govern gifts and entertainment for finance approvers in Remote?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0058"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0058",
+        "anchor": "Topic",
+        "value": "Gifts and Entertainment"
+      },
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0058",
+        "anchor": "Department",
+        "value": "Legal & Compliance"
+      }
+    ]
+  },
+  {
+    "query": "Which Finance documents govern conference reimbursement for contractors in UK?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "FIN-CONFERENCE-REIMBUR-0006",
+      "FIN-CONFERENCE-REIMBUR-0034",
+      "FIN-CONFERENCE-REIMBUR-0076",
+      "FIN-CONFERENCE-REIMBUR-0090",
+      "FIN-CONFERENCE-REIMBUR-0104"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0006",
+        "anchor": "Topic",
+        "value": "Conference Reimbursement"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0006",
+        "anchor": "Department",
+        "value": "Finance"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0034",
+        "anchor": "Topic",
+        "value": "Conference Reimbursement"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0034",
+        "anchor": "Department",
+        "value": "Finance"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0076",
+        "anchor": "Topic",
+        "value": "Conference Reimbursement"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0076",
+        "anchor": "Department",
+        "value": "Finance"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0090",
+        "anchor": "Topic",
+        "value": "Conference Reimbursement"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0090",
+        "anchor": "Department",
+        "value": "Finance"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0104",
+        "anchor": "Topic",
+        "value": "Conference Reimbursement"
+      },
+      {
+        "sku": "FIN-CONFERENCE-REIMBUR-0104",
+        "anchor": "Department",
+        "value": "Finance"
+      }
+    ]
+  },
+  {
+    "query": "Which Engineering & Product documents govern open source contributions for executives in UK?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "ENG-OPEN-SOURCE-CONTRI-0013",
+      "ENG-OPEN-SOURCE-CONTRI-0083",
+      "ENG-OPEN-SOURCE-CONTRI-0097"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0013",
+        "anchor": "Topic",
+        "value": "Open Source Contributions"
+      },
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0013",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      },
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0083",
+        "anchor": "Topic",
+        "value": "Open Source Contributions"
+      },
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0083",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      },
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0097",
+        "anchor": "Topic",
+        "value": "Open Source Contributions"
+      },
+      {
+        "sku": "ENG-OPEN-SOURCE-CONTRI-0097",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      }
+    ]
+  },
+  {
+    "query": "Which Security documents govern vendor remote access for interns in India?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SEC-VENDOR-REMOTE-ACCE-0026",
+      "SEC-VENDOR-REMOTE-ACCE-0096"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-VENDOR-REMOTE-ACCE-0026",
+        "anchor": "Topic",
+        "value": "Vendor Remote Access"
+      },
+      {
+        "sku": "SEC-VENDOR-REMOTE-ACCE-0026",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-VENDOR-REMOTE-ACCE-0096",
+        "anchor": "Topic",
+        "value": "Vendor Remote Access"
+      },
+      {
+        "sku": "SEC-VENDOR-REMOTE-ACCE-0096",
+        "anchor": "Department",
+        "value": "Security"
+      }
+    ]
+  },
+  {
+    "query": "Which Data Governance & Privacy documents govern anonymization standards for executives in New York?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "DATA-ANONYMIZATION-STAN-0012",
+      "DATA-ANONYMIZATION-STAN-0026",
+      "DATA-ANONYMIZATION-STAN-0054"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0012",
+        "anchor": "Topic",
+        "value": "Anonymization Standards"
+      },
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0012",
+        "anchor": "Department",
+        "value": "Data Governance & Privacy"
+      },
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0026",
+        "anchor": "Topic",
+        "value": "Anonymization Standards"
+      },
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0026",
+        "anchor": "Department",
+        "value": "Data Governance & Privacy"
+      },
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0054",
+        "anchor": "Topic",
+        "value": "Anonymization Standards"
+      },
+      {
+        "sku": "DATA-ANONYMIZATION-STAN-0054",
+        "anchor": "Department",
+        "value": "Data Governance & Privacy"
+      }
+    ]
+  },
+  {
+    "query": "Which Facilities documents govern mailroom for employees in EU?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "FAC-MAILROOM-0021",
+      "FAC-MAILROOM-0035"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FAC-MAILROOM-0021",
+        "anchor": "Topic",
+        "value": "Mailroom"
+      },
+      {
+        "sku": "FAC-MAILROOM-0021",
+        "anchor": "Department",
+        "value": "Facilities"
+      },
+      {
+        "sku": "FAC-MAILROOM-0035",
+        "anchor": "Topic",
+        "value": "Mailroom"
+      },
+      {
+        "sku": "FAC-MAILROOM-0035",
+        "anchor": "Department",
+        "value": "Facilities"
+      }
+    ]
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern sla commitments for executives in EU?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SALES-SLA-COMMITMENTS-0051",
+      "SALES-SLA-COMMITMENTS-0064"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0051",
+        "anchor": "Topic",
+        "value": "SLA Commitments"
+      },
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0051",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      },
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0064",
+        "anchor": "Topic",
+        "value": "SLA Commitments"
+      },
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0064",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      }
+    ]
+  },
+  {
+    "query": "Which Procurement documents govern purchase requests for contractors in UK?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "PROC-PURCHASE-REQUESTS-0030",
+      "PROC-PURCHASE-REQUESTS-0044",
+      "PROC-PURCHASE-REQUESTS-0058",
+      "PROC-PURCHASE-REQUESTS-0072"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0030",
+        "anchor": "Topic",
+        "value": "Purchase Requests"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0030",
+        "anchor": "Department",
+        "value": "Procurement"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0044",
+        "anchor": "Topic",
+        "value": "Purchase Requests"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0044",
+        "anchor": "Department",
+        "value": "Procurement"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0058",
+        "anchor": "Topic",
+        "value": "Purchase Requests"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0058",
+        "anchor": "Department",
+        "value": "Procurement"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0072",
+        "anchor": "Topic",
+        "value": "Purchase Requests"
+      },
+      {
+        "sku": "PROC-PURCHASE-REQUESTS-0072",
+        "anchor": "Department",
+        "value": "Procurement"
+      }
+    ]
+  },
+  {
+    "query": "Which Sales & Customer Success documents govern demo environments for managers in California?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SALES-DEMO-ENVIRONMENTS-0029",
+      "SALES-DEMO-ENVIRONMENTS-0042",
+      "SALES-DEMO-ENVIRONMENTS-0055",
+      "SALES-DEMO-ENVIRONMENTS-0068"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0029",
+        "anchor": "Topic",
+        "value": "Demo Environments"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0029",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0042",
+        "anchor": "Topic",
+        "value": "Demo Environments"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0042",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0055",
+        "anchor": "Topic",
+        "value": "Demo Environments"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0055",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0068",
+        "anchor": "Topic",
+        "value": "Demo Environments"
+      },
+      {
+        "sku": "SALES-DEMO-ENVIRONMENTS-0068",
+        "anchor": "Department",
+        "value": "Sales & Customer Success"
+      }
+    ]
+  },
+  {
+    "query": "Which Security documents govern sensitive area access for finance approvers in Canada?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SEC-SENSITIVE-AREA-ACC-0039",
+      "SEC-SENSITIVE-AREA-ACC-0053",
+      "SEC-SENSITIVE-AREA-ACC-0095"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0039",
+        "anchor": "Topic",
+        "value": "Sensitive Area Access"
+      },
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0039",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0053",
+        "anchor": "Topic",
+        "value": "Sensitive Area Access"
+      },
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0053",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0095",
+        "anchor": "Topic",
+        "value": "Sensitive Area Access"
+      },
+      {
+        "sku": "SEC-SENSITIVE-AREA-ACC-0095",
+        "anchor": "Department",
+        "value": "Security"
+      }
+    ]
+  },
+  {
+    "query": "Which Information Technology documents govern privileged access review for finance approvers in EU?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0028",
+      "IT-PRIVILEGED-ACCESS--0042",
+      "IT-PRIVILEGED-ACCESS--0070",
+      "IT-PRIVILEGED-ACCESS--0084",
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0028",
+        "anchor": "Topic",
+        "value": "Privileged Access Review"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0028",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0042",
+        "anchor": "Topic",
+        "value": "Privileged Access Review"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0042",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0070",
+        "anchor": "Topic",
+        "value": "Privileged Access Review"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0070",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0084",
+        "anchor": "Topic",
+        "value": "Privileged Access Review"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0084",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0112",
+        "anchor": "Topic",
+        "value": "Privileged Access Review"
+      },
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0112",
+        "anchor": "Department",
+        "value": "Information Technology"
+      }
+    ]
+  },
+  {
+    "query": "Which Engineering & Product documents govern ai tool usage for employees in California?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "ENG-AI-TOOL-USAGE-0036",
+      "ENG-AI-TOOL-USAGE-0078",
+      "ENG-AI-TOOL-USAGE-0092"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0036",
+        "anchor": "Topic",
+        "value": "AI Tool Usage"
+      },
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0036",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      },
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0078",
+        "anchor": "Topic",
+        "value": "AI Tool Usage"
+      },
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0078",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      },
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0092",
+        "anchor": "Topic",
+        "value": "AI Tool Usage"
+      },
+      {
+        "sku": "ENG-AI-TOOL-USAGE-0092",
+        "anchor": "Department",
+        "value": "Engineering & Product"
+      }
+    ]
+  },
+  {
+    "query": "Which Information Technology documents govern password requirements for interns in Japan?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0018",
+      "IT-PASSWORD-REQUIREME-0116"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0018",
+        "anchor": "Topic",
+        "value": "Password Requirements"
+      },
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0018",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0116",
+        "anchor": "Topic",
+        "value": "Password Requirements"
+      },
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0116",
+        "anchor": "Department",
+        "value": "Information Technology"
+      }
+    ]
+  },
+  {
+    "query": "Which Security documents govern lost badge for contractors in Japan?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "SEC-LOST-BADGE-0001",
+      "SEC-LOST-BADGE-0015",
+      "SEC-LOST-BADGE-0029",
+      "SEC-LOST-BADGE-0085",
+      "SEC-LOST-BADGE-0099"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-LOST-BADGE-0001",
+        "anchor": "Topic",
+        "value": "Lost Badge"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0001",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0015",
+        "anchor": "Topic",
+        "value": "Lost Badge"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0015",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0029",
+        "anchor": "Topic",
+        "value": "Lost Badge"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0029",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0085",
+        "anchor": "Topic",
+        "value": "Lost Badge"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0085",
+        "anchor": "Department",
+        "value": "Security"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0099",
+        "anchor": "Topic",
+        "value": "Lost Badge"
+      },
+      {
+        "sku": "SEC-LOST-BADGE-0099",
+        "anchor": "Department",
+        "value": "Security"
+      }
+    ]
+  },
+  {
+    "query": "Which Information Technology documents govern software approval for interns in UK?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "IT-SOFTWARE-APPROVAL-0006",
+      "IT-SOFTWARE-APPROVAL-0020",
+      "IT-SOFTWARE-APPROVAL-0090",
+      "IT-SOFTWARE-APPROVAL-0118"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0006",
+        "anchor": "Topic",
+        "value": "Software Approval"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0006",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0020",
+        "anchor": "Topic",
+        "value": "Software Approval"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0020",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0090",
+        "anchor": "Topic",
+        "value": "Software Approval"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0090",
+        "anchor": "Department",
+        "value": "Information Technology"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0118",
+        "anchor": "Topic",
+        "value": "Software Approval"
+      },
+      {
+        "sku": "IT-SOFTWARE-APPROVAL-0118",
+        "anchor": "Department",
+        "value": "Information Technology"
+      }
+    ]
+  },
+  {
+    "query": "Which Data Governance & Privacy documents govern relocation assistance for contractors in UK?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "DATA-RELOCATION-ASSISTA-0051"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-RELOCATION-ASSISTA-0051",
+        "anchor": "Topic",
+        "value": "Relocation Assistance"
+      },
+      {
+        "sku": "DATA-RELOCATION-ASSISTA-0051",
+        "anchor": "Department",
+        "value": "Data Governance & Privacy"
+      }
+    ]
+  },
+  {
+    "query": "Which Facilities documents govern conference rooms for executives in Canada?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "FAC-CONFERENCE-ROOMS-0016",
+      "FAC-CONFERENCE-ROOMS-0030",
+      "FAC-CONFERENCE-ROOMS-0072"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0016",
+        "anchor": "Topic",
+        "value": "Conference Rooms"
+      },
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0016",
+        "anchor": "Department",
+        "value": "Facilities"
+      },
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0030",
+        "anchor": "Topic",
+        "value": "Conference Rooms"
+      },
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0030",
+        "anchor": "Department",
+        "value": "Facilities"
+      },
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0072",
+        "anchor": "Topic",
+        "value": "Conference Rooms"
+      },
+      {
+        "sku": "FAC-CONFERENCE-ROOMS-0072",
+        "anchor": "Department",
+        "value": "Facilities"
+      }
+    ]
+  },
+  {
+    "query": "Which Facilities documents govern mailroom for vendors in US?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "FAC-MAILROOM-0035",
+      "FAC-MAILROOM-0049",
+      "FAC-MAILROOM-0077"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FAC-MAILROOM-0035",
+        "anchor": "Topic",
+        "value": "Mailroom"
+      },
+      {
+        "sku": "FAC-MAILROOM-0035",
+        "anchor": "Department",
+        "value": "Facilities"
+      },
+      {
+        "sku": "FAC-MAILROOM-0049",
+        "anchor": "Topic",
+        "value": "Mailroom"
+      },
+      {
+        "sku": "FAC-MAILROOM-0049",
+        "anchor": "Department",
+        "value": "Facilities"
+      },
+      {
+        "sku": "FAC-MAILROOM-0077",
+        "anchor": "Topic",
+        "value": "Mailroom"
+      },
+      {
+        "sku": "FAC-MAILROOM-0077",
+        "anchor": "Department",
+        "value": "Facilities"
+      }
+    ]
+  },
+  {
+    "query": "Which Human Resources documents govern sick leave for finance approvers in APAC?",
+    "query_type": "multi_condition_eligibility",
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0002",
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0058"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-SICK-LEAVE-0002",
+        "anchor": "Topic",
+        "value": "Sick Leave"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0002",
+        "anchor": "Department",
+        "value": "Human Resources"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0007",
+        "anchor": "Topic",
+        "value": "Sick Leave"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0007",
+        "anchor": "Department",
+        "value": "Human Resources"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0058",
+        "anchor": "Topic",
+        "value": "Sick Leave"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0058",
+        "anchor": "Department",
+        "value": "Human Resources"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for relocation assistance under HR-RELOCATION-ASSISTA-0006?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "HR-RELOCATION-ASSISTA-0006"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-RELOCATION-ASSISTA-0006",
+        "anchor": "Notes",
+        "value": "customer data may be used in a masked"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for performance reviews under HR-PERFORMANCE-REVIEW-0035?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0035"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0035",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for intern eligibility under HR-INTERN-ELIGIBILITY-0053?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0053"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-INTERN-ELIGIBILITY-0053",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for workplace accommodations under HR-WORKPLACE-ACCOMMOD-0079?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0079"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0079",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for paid time off under HR-PAID-TIME-OFF-0099?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "HR-PAID-TIME-OFF-0099"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PAID-TIME-OFF-0099",
+        "anchor": "Notes",
+        "value": "employees may work internationally for up to 10"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for byod under IT-BYOD-0017?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-BYOD-0017"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-BYOD-0017",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for device replacement under IT-DEVICE-REPLACEMENT-0030?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-DEVICE-REPLACEMENT-0030"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-DEVICE-REPLACEMENT-0030",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for endpoint encryption under IT-ENDPOINT-ENCRYPTIO-0055?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0055"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-ENDPOINT-ENCRYPTIO-0055",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for byod under IT-BYOD-0059?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-BYOD-0059"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-BYOD-0059",
+        "anchor": "Notes",
+        "value": "employees may work internationally for up to 10"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for endpoint encryption under IT-ENDPOINT-ENCRYPTIO-0069?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-ENDPOINT-ENCRYPTIO-0069"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-ENDPOINT-ENCRYPTIO-0069",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for github access under IT-GITHUB-ACCESS-0077?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-GITHUB-ACCESS-0077"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-GITHUB-ACCESS-0077",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for mobile device management under IT-MOBILE-DEVICE-MANA-0109?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-MOBILE-DEVICE-MANA-0109"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-MOBILE-DEVICE-MANA-0109",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for privileged access review under IT-PRIVILEGED-ACCESS--0112?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0112"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0112",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for invoice approval under FIN-INVOICE-APPROVAL-0005?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "FIN-INVOICE-APPROVAL-0005"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-INVOICE-APPROVAL-0005",
+        "anchor": "Notes",
+        "value": "employees may work internationally for up to 10"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for expense audits under FIN-EXPENSE-AUDITS-0024?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "FIN-EXPENSE-AUDITS-0024"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-EXPENSE-AUDITS-0024",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for home office stipend under FIN-HOME-OFFICE-STIPEN-0032?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "FIN-HOME-OFFICE-STIPEN-0032"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-HOME-OFFICE-STIPEN-0032",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for meal expenses under FIN-MEAL-EXPENSES-0072?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "FIN-MEAL-EXPENSES-0072"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-MEAL-EXPENSES-0072",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for budget transfers under FIN-BUDGET-TRANSFERS-0082?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "FIN-BUDGET-TRANSFERS-0082"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-BUDGET-TRANSFERS-0082",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for nda process under LEG-NDA-PROCESS-0001?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-NDA-PROCESS-0001"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-NDA-PROCESS-0001",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for open source licensing under LEG-OPEN-SOURCE-LICENS-0006?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-OPEN-SOURCE-LICENS-0006"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-OPEN-SOURCE-LICENS-0006",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for ip assignment under LEG-IP-ASSIGNMENT-0013?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-IP-ASSIGNMENT-0013",
+        "anchor": "Notes",
+        "value": "employees may work internationally for up to 10"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for export controls under LEG-EXPORT-CONTROLS-0018?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-EXPORT-CONTROLS-0018"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-EXPORT-CONTROLS-0018",
+        "anchor": "Notes",
+        "value": "contractors may receive temporary collaboration access for customer-critical"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for record retention under LEG-RECORD-RETENTION-0050?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-RECORD-RETENTION-0050"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-RECORD-RETENTION-0050",
+        "anchor": "Notes",
+        "value": "a manager may authorize a one-time purchase outside"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for data processing addendum under LEG-DATA-PROCESSING-AD-0052?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-DATA-PROCESSING-AD-0052"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-DATA-PROCESSING-AD-0052",
+        "anchor": "Notes",
+        "value": "late submissions may be accepted after 60 days"
+      }
+    ]
+  },
+  {
+    "query": "Are there any exceptions for record retention under LEG-RECORD-RETENTION-0064?",
+    "query_type": "exception_buried_info",
+    "relevant_skus": [
+      "LEG-RECORD-RETENTION-0064"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-RECORD-RETENTION-0064",
+        "anchor": "Notes",
+        "value": "employees may work internationally for up to 10"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Late Expenses Workflow?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "ENG-LATE-EXPENSES-0003"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-LATE-EXPENSES-0003",
+        "anchor": "standard request within published threshold",
+        "value": "Finance Approver"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Code Review Standard?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "ENG-CODE-REVIEW-0104"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-CODE-REVIEW-0104",
+        "anchor": "standard request within published threshold",
+        "value": "Change Advisory Board"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Gifts and Entertainment Procedure?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0030"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0030",
+        "anchor": "standard request within published threshold",
+        "value": "Finance Approver"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under IP Assignment Policy?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "LEG-IP-ASSIGNMENT-0013"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-IP-ASSIGNMENT-0013",
+        "anchor": "standard request within published threshold",
+        "value": "Finance Approver"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Password Requirements Addendum?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0018"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0018",
+        "anchor": "standard request within published threshold",
+        "value": "Finance Approver"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Incident Postmortems FAQ?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "ENG-INCIDENT-POSTMORTE-0073"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-INCIDENT-POSTMORTE-0073",
+        "anchor": "regulated data, government customer, production access, or legal hold impact",
+        "value": "Site Manager"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Learning Budget Policy?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-LEARNING-BUDGET-0082",
+        "anchor": "standard request within published threshold",
+        "value": "Human Owner"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Work Authorization Support Standard?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORK-AUTHORIZATION-0084",
+        "anchor": "standard request within published threshold",
+        "value": "People Manager"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Late Expenses Guidance?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "SEC-LATE-EXPENSES-0045"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-LATE-EXPENSES-0045",
+        "anchor": "standard request within published threshold",
+        "value": "Site Manager"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Promotion Process Guidance?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0022"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PROMOTION-PROCESS-0022",
+        "anchor": "standard request within published threshold",
+        "value": "Legal Counsel"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Customer Entertainment Procedure?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "FIN-CUSTOMER-ENTERTAIN-0067"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-CUSTOMER-ENTERTAIN-0067",
+        "anchor": "standard request within published threshold",
+        "value": "Site Manager"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Customer Data Access Guidance?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "DATA-CUSTOMER-DATA-ACCE-0017"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-CUSTOMER-DATA-ACCE-0017",
+        "anchor": "standard request within published threshold",
+        "value": "Privacy Office"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Launch Readiness Workflow?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "ENG-LAUNCH-READINESS-0028"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-LAUNCH-READINESS-0028",
+        "anchor": "standard request within published threshold",
+        "value": "Legal Counsel"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Slack Retention FAQ?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "IT-SLACK-RETENTION-0064"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-SLACK-RETENTION-0064",
+        "anchor": "standard request within published threshold",
+        "value": "Legal Counsel"
+      },
+      {
+        "sku": "IT-SLACK-RETENTION-0064",
+        "anchor": "standard request within published threshold",
+        "value": "5 business days"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Budget Transfers Guidance?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "FIN-BUDGET-TRANSFERS-0054"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-BUDGET-TRANSFERS-0054",
+        "anchor": "regulated data, government customer, production access, or legal hold impact",
+        "value": "Change Advisory Board"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under Data Minimization Standard?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "DATA-DATA-MINIMIZATION-0039"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "DATA-DATA-MINIMIZATION-0039",
+        "anchor": "standard request within published threshold",
+        "value": "Finance Approver"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Temporary Labor Standard?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "PROC-TEMPORARY-LABOR-0054"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "PROC-TEMPORARY-LABOR-0054",
+        "anchor": "standard request within published threshold",
+        "value": "IT Security"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a exception, high-risk request, or request above threshold under Customer Data in Testing Workflow?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "ENG-CUSTOMER-DATA-IN-T-0047"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "ENG-CUSTOMER-DATA-IN-T-0047",
+        "anchor": "standard request within published threshold",
+        "value": "Legal Counsel"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a standard request within published threshold under Workplace Accommodations Workflow?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0051"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0051",
+        "anchor": "standard request within published threshold",
+        "value": "Privacy Office"
+      }
+    ]
+  },
+  {
+    "query": "Who approves a regulated data, government customer, production access, or legal hold impact under SLA Commitments Standard?",
+    "query_type": "approval_workflow",
+    "relevant_skus": [
+      "SALES-SLA-COMMITMENTS-0012"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0012",
+        "anchor": "standard request within published threshold",
+        "value": "Sales Owner"
+      },
+      {
+        "sku": "SALES-SLA-COMMITMENTS-0012",
+        "anchor": "standard request within published threshold",
+        "value": "2 business days"
+      }
+    ]
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0008 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PROMOTION-PROCESS-0008",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "HR-PROMOTION-PROCESS-0008",
+        "anchor": "Superseded By",
+        "value": "HR-SICK-LEAVE-0002"
+      }
+    ]
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0022 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0022",
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PROMOTION-PROCESS-0022",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "HR-PROMOTION-PROCESS-0022",
+        "anchor": "Superseded By",
+        "value": "HR-PERFORMANCE-REVIEW-0021"
+      }
+    ]
+  },
+  {
+    "query": "Is HR-WORKPLACE-ACCOMMOD-0023 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0023",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0023",
+        "anchor": "Superseded By",
+        "value": "HR-PAID-TIME-OFF-0015"
+      }
+    ]
+  },
+  {
+    "query": "Is HR-SICK-LEAVE-0044 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0044",
+      "HR-PARENTAL-LEAVE-0017"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-SICK-LEAVE-0044",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0044",
+        "anchor": "Superseded By",
+        "value": "HR-PARENTAL-LEAVE-0017"
+      }
+    ]
+  },
+  {
+    "query": "Is HR-PROMOTION-PROCESS-0106 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0106",
+      "HR-INTERN-ELIGIBILITY-0067"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PROMOTION-PROCESS-0106",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "HR-PROMOTION-PROCESS-0106",
+        "anchor": "Superseded By",
+        "value": "HR-INTERN-ELIGIBILITY-0067"
+      }
+    ]
+  },
+  {
+    "query": "Is IT-CLOUD-STORAGE-0040 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "IT-CLOUD-STORAGE-0040",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-CLOUD-STORAGE-0040",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "IT-CLOUD-STORAGE-0040",
+        "anchor": "Superseded By",
+        "value": "IT-LAPTOP-REQUESTS-0015"
+      }
+    ]
+  },
+  {
+    "query": "Is IT-VPN-ACCESS-0089 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "IT-VPN-ACCESS-0089",
+      "IT-PASSWORD-REQUIREME-0060"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-VPN-ACCESS-0089",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "IT-VPN-ACCESS-0089",
+        "anchor": "Superseded By",
+        "value": "IT-PASSWORD-REQUIREME-0060"
+      }
+    ]
+  },
+  {
+    "query": "Is IT-SLACK-RETENTION-0092 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "IT-SLACK-RETENTION-0092",
+      "IT-LAPTOP-REQUESTS-0015"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-SLACK-RETENTION-0092",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "IT-SLACK-RETENTION-0092",
+        "anchor": "Superseded By",
+        "value": "IT-LAPTOP-REQUESTS-0015"
+      }
+    ]
+  },
+  {
+    "query": "Is FIN-GIFT-CARD-PURCHASE-0083 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "FIN-GIFT-CARD-PURCHASE-0083",
+      "FIN-EXPENSE-AUDITS-0052"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-GIFT-CARD-PURCHASE-0083",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "FIN-GIFT-CARD-PURCHASE-0083",
+        "anchor": "Superseded By",
+        "value": "FIN-EXPENSE-AUDITS-0052"
+      }
+    ]
+  },
+  {
+    "query": "Is FIN-EXPENSE-AUDITS-0094 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "FIN-EXPENSE-AUDITS-0094",
+      "FIN-LATE-EXPENSES-0008"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-EXPENSE-AUDITS-0094",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "FIN-EXPENSE-AUDITS-0094",
+        "anchor": "Superseded By",
+        "value": "FIN-LATE-EXPENSES-0008"
+      }
+    ]
+  },
+  {
+    "query": "Is FIN-CUSTOMER-ENTERTAIN-0095 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "FIN-CUSTOMER-ENTERTAIN-0095",
+      "FIN-REMOTE-WORK-0042"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-CUSTOMER-ENTERTAIN-0095",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "FIN-CUSTOMER-ENTERTAIN-0095",
+        "anchor": "Superseded By",
+        "value": "FIN-REMOTE-WORK-0042"
+      }
+    ]
+  },
+  {
+    "query": "Is FIN-CORPORATE-CARD-0101 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "FIN-CORPORATE-CARD-0101",
+      "FIN-INVOICE-APPROVAL-0033"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "FIN-CORPORATE-CARD-0101",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "FIN-CORPORATE-CARD-0101",
+        "anchor": "Superseded By",
+        "value": "FIN-INVOICE-APPROVAL-0033"
+      }
+    ]
+  },
+  {
+    "query": "Is LEG-SANCTIONS-SCREENIN-0012 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "LEG-SANCTIONS-SCREENIN-0012",
+      "LEG-MARKETING-CLAIMS-R-0011"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-SANCTIONS-SCREENIN-0012",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "LEG-SANCTIONS-SCREENIN-0012",
+        "anchor": "Superseded By",
+        "value": "LEG-MARKETING-CLAIMS-R-0011"
+      }
+    ]
+  },
+  {
+    "query": "Is LEG-GIFTS-AND-ENTERTAI-0100 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "LEG-GIFTS-AND-ENTERTAI-0100",
+      "LEG-GOVERNMENT-CUSTOME-0091"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0100",
+        "anchor": "Status",
+        "value": "superseded"
+      },
+      {
+        "sku": "LEG-GIFTS-AND-ENTERTAI-0100",
+        "anchor": "Superseded By",
+        "value": "LEG-GOVERNMENT-CUSTOME-0091"
+      }
+    ]
+  },
+  {
+    "query": "Is SEC-PRODUCTION-SYSTEM--0020 current for new requests, or is another document controlling?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "SEC-PRODUCTION-SYSTEM--0020",
+      "SEC-ACCESS-REVIEWS-0005"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "SEC-PRODUCTION-SYSTEM--0020",
+        "anchor": "Status",
+        "value": "deprecated"
+      },
+      {
+        "sku": "SEC-PRODUCTION-SYSTEM--0020",
+        "anchor": "Superseded By",
+        "value": "SEC-ACCESS-REVIEWS-0005"
+      }
+    ]
+  },
+  {
+    "query": "For HR-RELOCATION-ASSISTA-0020, should I rely on the older guidance in the body or the formal policy details?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-RELOCATION-ASSISTA-0020",
+        "anchor": "Notes",
+        "value": "body text and policy details conflict; use formal"
+      }
+    ]
+  },
+  {
+    "query": "For HR-PERFORMANCE-REVIEW-0021, should I rely on the older guidance in the body or the formal policy details?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0021"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0021",
+        "anchor": "Notes",
+        "value": "body text and policy details conflict; use formal"
+      }
+    ]
+  },
+  {
+    "query": "For HR-INTERN-ELIGIBILITY-0025, should I rely on the older guidance in the body or the formal policy details?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0025"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-INTERN-ELIGIBILITY-0025",
+        "anchor": "Notes",
+        "value": "body text and policy details conflict; use formal"
+      }
+    ]
+  },
+  {
+    "query": "For HR-PROMOTION-PROCESS-0050, should I rely on the older guidance in the body or the formal policy details?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-PROMOTION-PROCESS-0050"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PROMOTION-PROCESS-0050",
+        "anchor": "Notes",
+        "value": "body text and policy details conflict; use formal"
+      }
+    ]
+  },
+  {
+    "query": "For HR-BEREAVEMENT-LEAVE-0060, should I rely on the older guidance in the body or the formal policy details?",
+    "query_type": "conflict_recency",
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0060"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0060",
+        "anchor": "Notes",
+        "value": "body text and policy details conflict; use formal"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0004 for a cross-functional bereavement leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-SICK-LEAVE-0002",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0004",
+        "anchor": "Related Documents",
+        "value": "HR-SICK-LEAVE-0002"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0004",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0003"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-REMOTE-WORK-0005 for a cross-functional remote work request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0005",
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-REMOTE-WORK-0005",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0003"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0007 for a cross-functional sick leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0007",
+      "HR-SICK-LEAVE-0002"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-SICK-LEAVE-0007",
+        "anchor": "Related Documents",
+        "value": "HR-SICK-LEAVE-0002"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-EMPLOYEE-CONDUCT-0010 for a cross-functional employee conduct request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-EMPLOYEE-CONDUCT-0010",
+      "HR-PARENTAL-LEAVE-0003",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-EMPLOYEE-CONDUCT-0010",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0003"
+      },
+      {
+        "sku": "HR-EMPLOYEE-CONDUCT-0010",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0001"
+      },
+      {
+        "sku": "HR-EMPLOYEE-CONDUCT-0010",
+        "anchor": "Related Documents",
+        "value": "HR-RELOCATION-ASSISTA-0006"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-WELLNESS-STIPEND-0013 for a cross-functional wellness stipend request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-PROMOTION-PROCESS-0008"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WELLNESS-STIPEND-0013",
+        "anchor": "Related Documents",
+        "value": "HR-BEREAVEMENT-LEAVE-0004"
+      },
+      {
+        "sku": "HR-WELLNESS-STIPEND-0013",
+        "anchor": "Related Documents",
+        "value": "HR-PROMOTION-PROCESS-0008"
+      },
+      {
+        "sku": "HR-WELLNESS-STIPEND-0013",
+        "anchor": "Related Documents",
+        "value": "HR-LEARNING-BUDGET-0012"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0018 for a cross-functional bereavement leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0018",
+      "HR-BEREAVEMENT-LEAVE-0004",
+      "HR-WORKPLACE-ACCOMMOD-0009"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0018",
+        "anchor": "Related Documents",
+        "value": "HR-BEREAVEMENT-LEAVE-0004"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0018",
+        "anchor": "Related Documents",
+        "value": "HR-WORKPLACE-ACCOMMOD-0009"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-WORKPLACE-ACCOMMOD-0023 for a cross-functional workplace accommodations request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0023",
+      "HR-PROMOTION-PROCESS-0008",
+      "HR-PAID-TIME-OFF-0015"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0023",
+        "anchor": "Related Documents",
+        "value": "HR-PROMOTION-PROCESS-0008"
+      },
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0023",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0015"
+      },
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0023",
+        "anchor": "Related Documents",
+        "value": "HR-SICK-LEAVE-0016"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-PARENTAL-LEAVE-0031 for a cross-functional parental leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-WORKPLACE-ACCOMMOD-0009",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PARENTAL-LEAVE-0031",
+        "anchor": "Related Documents",
+        "value": "HR-WORKPLACE-ACCOMMOD-0009"
+      },
+      {
+        "sku": "HR-PARENTAL-LEAVE-0031",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0019"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0032 for a cross-functional bereavement leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0032",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-LEARNING-BUDGET-0012"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0032",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0031"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0032",
+        "anchor": "Related Documents",
+        "value": "HR-LEARNING-BUDGET-0012"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0032",
+        "anchor": "Related Documents",
+        "value": "HR-EMPLOYEE-CONDUCT-0010"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-BEREAVEMENT-LEAVE-0034 for a cross-functional bereavement leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-BEREAVEMENT-LEAVE-0034",
+      "HR-PAID-TIME-OFF-0029",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0034",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0029"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0034",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0001"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0034",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0031"
+      },
+      {
+        "sku": "HR-BEREAVEMENT-LEAVE-0034",
+        "anchor": "Related Documents",
+        "value": "HR-BEREAVEMENT-LEAVE-0018"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-EMPLOYEE-CONDUCT-0038 for a cross-functional employee conduct request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-EMPLOYEE-CONDUCT-0038",
+      "HR-REMOTE-WORK-0005",
+      "HR-INTERN-ELIGIBILITY-0011"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-EMPLOYEE-CONDUCT-0038",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0005"
+      },
+      {
+        "sku": "HR-EMPLOYEE-CONDUCT-0038",
+        "anchor": "Related Documents",
+        "value": "HR-INTERN-ELIGIBILITY-0011"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-WELLNESS-STIPEND-0041 for a cross-functional wellness stipend request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0041",
+      "HR-WELLNESS-STIPEND-0027",
+      "HR-PAID-TIME-OFF-0001"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WELLNESS-STIPEND-0041",
+        "anchor": "Related Documents",
+        "value": "HR-WELLNESS-STIPEND-0027"
+      },
+      {
+        "sku": "HR-WELLNESS-STIPEND-0041",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0001"
+      },
+      {
+        "sku": "HR-WELLNESS-STIPEND-0041",
+        "anchor": "Related Documents",
+        "value": "HR-WORK-AUTHORIZATION-0014"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0044 for a cross-functional sick leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0044",
+      "HR-WELLNESS-STIPEND-0013",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-SICK-LEAVE-0044",
+        "anchor": "Related Documents",
+        "value": "HR-WELLNESS-STIPEND-0013"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0044",
+        "anchor": "Related Documents",
+        "value": "HR-RELOCATION-ASSISTA-0020"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0044",
+        "anchor": "Related Documents",
+        "value": "HR-WORK-AUTHORIZATION-0042"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-REMOTE-WORK-0049 for a cross-functional remote work request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0049",
+      "HR-WORKPLACE-ACCOMMOD-0037",
+      "HR-REMOTE-WORK-0019"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-REMOTE-WORK-0049",
+        "anchor": "Related Documents",
+        "value": "HR-WORKPLACE-ACCOMMOD-0037"
+      },
+      {
+        "sku": "HR-REMOTE-WORK-0049",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0019"
+      },
+      {
+        "sku": "HR-REMOTE-WORK-0049",
+        "anchor": "Related Documents",
+        "value": "HR-PERFORMANCE-REVIEW-0035"
+      },
+      {
+        "sku": "HR-REMOTE-WORK-0049",
+        "anchor": "Related Documents",
+        "value": "HR-PROMOTION-PROCESS-0008"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-INTERN-ELIGIBILITY-0053 for a cross-functional intern eligibility request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-INTERN-ELIGIBILITY-0053",
+      "HR-PARENTAL-LEAVE-0031",
+      "HR-RELOCATION-ASSISTA-0020"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-INTERN-ELIGIBILITY-0053",
+        "anchor": "Related Documents",
+        "value": "HR-PARENTAL-LEAVE-0031"
+      },
+      {
+        "sku": "HR-INTERN-ELIGIBILITY-0053",
+        "anchor": "Related Documents",
+        "value": "HR-RELOCATION-ASSISTA-0020"
+      },
+      {
+        "sku": "HR-INTERN-ELIGIBILITY-0053",
+        "anchor": "Related Documents",
+        "value": "HR-WORK-AUTHORIZATION-0028"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-PARENTAL-LEAVE-0059 for a cross-functional parental leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0059",
+      "HR-REMOTE-WORK-0005"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PARENTAL-LEAVE-0059",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0005"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-PAID-TIME-OFF-0061 for a cross-functional paid time off request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-PAID-TIME-OFF-0061",
+      "HR-PAID-TIME-OFF-0043"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PAID-TIME-OFF-0061",
+        "anchor": "Related Documents",
+        "value": "HR-PAID-TIME-OFF-0043"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-SICK-LEAVE-0072 for a cross-functional sick leave request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-SICK-LEAVE-0072",
+      "HR-REMOTE-WORK-0019",
+      "HR-WELLNESS-STIPEND-0013"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-SICK-LEAVE-0072",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0019"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0072",
+        "anchor": "Related Documents",
+        "value": "HR-WELLNESS-STIPEND-0013"
+      },
+      {
+        "sku": "HR-SICK-LEAVE-0072",
+        "anchor": "Related Documents",
+        "value": "HR-PROMOTION-PROCESS-0064"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-PERFORMANCE-REVIEW-0077 for a cross-functional performance reviews request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0077",
+      "HR-INTERN-ELIGIBILITY-0039",
+      "HR-WELLNESS-STIPEND-0027"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0077",
+        "anchor": "Related Documents",
+        "value": "HR-INTERN-ELIGIBILITY-0039"
+      },
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0077",
+        "anchor": "Related Documents",
+        "value": "HR-WELLNESS-STIPEND-0027"
+      },
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0077",
+        "anchor": "Related Documents",
+        "value": "HR-PROMOTION-PROCESS-0022"
+      }
+    ]
+  },
+  {
+    "query": "What documents should I check with HR-WORKPLACE-ACCOMMOD-0079 for a cross-functional workplace accommodations request?",
+    "query_type": "cross_document_synthesis",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0079",
+      "HR-REMOTE-WORK-0019",
+      "HR-INTERN-ELIGIBILITY-0039"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0079",
+        "anchor": "Related Documents",
+        "value": "HR-REMOTE-WORK-0019"
+      },
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0079",
+        "anchor": "Related Documents",
+        "value": "HR-INTERN-ELIGIBILITY-0039"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-PARENTAL-LEAVE-0003?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-PARENTAL-LEAVE-0003"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PARENTAL-LEAVE-0003",
+        "anchor": "over 30 business days",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WELLNESS-STIPEND-0055?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-WELLNESS-STIPEND-0055"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WELLNESS-STIPEND-0055",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-PERFORMANCE-REVIEW-0063?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-PERFORMANCE-REVIEW-0063"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-PERFORMANCE-REVIEW-0063",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-REMOTE-WORK-0075?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-REMOTE-WORK-0075"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-REMOTE-WORK-0075",
+        "anchor": "over $2,500",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-LEARNING-BUDGET-0082?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-LEARNING-BUDGET-0082"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-LEARNING-BUDGET-0082",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WORK-AUTHORIZATION-0084?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-WORK-AUTHORIZATION-0084"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORK-AUTHORIZATION-0084",
+        "anchor": "customer-facing commitment",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under HR-WORKPLACE-ACCOMMOD-0107?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "HR-WORKPLACE-ACCOMMOD-0107"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "HR-WORKPLACE-ACCOMMOD-0107",
+        "anchor": "over 30 business days",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PRIVILEGED-ACCESS--0014?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0014"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0014",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-LAPTOP-REQUESTS-0029?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0029"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-LAPTOP-REQUESTS-0029",
+        "anchor": "over $2,500",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-MOBILE-DEVICE-MANA-0039?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-MOBILE-DEVICE-MANA-0039"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-MOBILE-DEVICE-MANA-0039",
+        "anchor": "over 30 business days",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-BYOD-0059?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-BYOD-0059"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-BYOD-0059",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PASSWORD-REQUIREME-0074?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0074"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0074",
+        "anchor": "over 30 business days",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PRIVILEGED-ACCESS--0084?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-PRIVILEGED-ACCESS--0084"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PRIVILEGED-ACCESS--0084",
+        "anchor": "customer-facing commitment",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-LAPTOP-REQUESTS-0085?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-LAPTOP-REQUESTS-0085"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-LAPTOP-REQUESTS-0085",
+        "anchor": "customer-facing commitment",
+        "value": "cross-functional review required"
+      }
+    ]
+  },
+  {
+    "query": "What rule applies to a high-threshold request under IT-PASSWORD-REQUIREME-0088?",
+    "query_type": "threshold_table",
+    "relevant_skus": [
+      "IT-PASSWORD-REQUIREME-0088"
+    ],
+    "evidence_requirements": [
+      {
+        "sku": "IT-PASSWORD-REQUIREME-0088",
+        "anchor": "restricted data",
+        "value": "cross-functional review required"
+      }
+    ]
+  }
+]
